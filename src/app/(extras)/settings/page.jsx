@@ -1,5 +1,6 @@
 'use client'
 import { useState } from "react";
+import Link from "next/link";
 import { Button } from "@/components/ui/button"
 import { resetAllProgress, resetLevelProgress } from "@/lib/db";
 import { resetAppStorage } from "@/lib/settingsStorage";
@@ -195,6 +196,17 @@ function Settings(){
                </label>
             </div>
 
+         </div>
+
+         <div className="w-full flex flex-col pt-5 gap-1">
+            <div className="font-bold text-start text-gray-500 text-xs border-b-2 border-gray-300">NOTIFICATIONS</div>
+            <Link href="/notifications" className="w-full flex justify-between items-center rounded-lg p-2 hover:bg-foreground/5 z-1">
+               <span className="flex flex-col">
+                  <span className="font-medium">Compose notification</span>
+                  <span className="text-xs text-muted-foreground">Create and display a notification on this device</span>
+               </span>
+               <span aria-hidden="true">›</span>
+            </Link>
          </div>
 
          <div className="w-full flex flex-col pt-5 gap-1">

@@ -1,0 +1,123 @@
+'use client';
+
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { ArrowLeft, Bell, Eye, Send } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Textarea } from '@/components/ui/textarea';
+
+export default function NotificationsPage() {
+   const [title, setTitle] = useState('');
+   const [body, setBody] = useState('');
+   const [destination, setDestination] = useState('/home');
+   const [permission, setPermission] = useState(null);
+   const [sending, setSending] = useState(false);
+   const [message, setMessage] = useState('');
+
+   useEffect(() => {
+      setPermission('Notification' in window ? Notification.permission : 'unsupported');
+   }, []);
+
+   async function displayNotification(event) {
+      event.preventDefault();
+      const cleanTitle = title.trim();
+      const cleanBody = body.trim();
+      if (!cleanTitle || !cleanBody || sending) return;
+
+      setMessage('');
+      setSending(true);
+      try {
+         if (!('Notification' in window)) {
+            setMessage('Notifications are unavailable in this browser.');
+            return;
+         }
+         const currentPermission = Notification.permission === 'default'
+            ? await Notification.requestPermission()
+            : Notification.permission;
+         setPermission(currentPermission);
+         if (currentPermission !== 'granted') {
+            setMessage('Allow notifications in your browser to display this message.');
+            return;
+         }
+
+         const options = { body: cleanBody, icon: '/logo-192.png', data: { url: destination } };
+         const registration = 'serviceWorker' in navigator
+            ? await navigator.serviceWorker.getRegistration()
+            : null;
+         if (registration?.active) {
+            await registration.showNotification(cleanTitle, options);
+         } else {
+            const notification = new Notification(cleanTitle, options);
+            notification.onclick = () => {
+               window.focus();
+               window.location.assign(destination);
+               notification.close();
+            };
+         }
+         setMessage('Notification displayed on this device.');
+      } catch (error) {
+         setMessage(`Could not display notification. ${error.message}`);
+      } finally {
+         setSending(false);
+      }
+   }
+
+   return (
+      <main className="absolute w-full min-h-dvh bg-background px-5 py-8 text-foreground sm:px-8">
+         <div className="mx-auto flex max-w-2xl flex-col gap-6">
+            <Link href="/settings" className="inline-flex w-fit items-center gap-2 text-sm text-muted-foreground hover:text-foreground">
+               <ArrowLeft size={16} aria-hidden="true" /> Settings
+            </Link>
+            <header className="flex items-start gap-4">
+               <div className="rounded-2xl bg-primary/10 p-3 text-primary"><Bell size={24} aria-hidden="true" /></div>
+               <div>
+                  <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Compose notification</h1>
+                  <p className="mt-1 text-sm text-muted-foreground">Write a message and display it on this device.</p>
+               </div>
+            </header>
+
+            <form onSubmit={displayNotification} className="flex flex-col gap-5 rounded-2xl border border-border bg-card p-5 text-card-foreground sm:p-6">
+               <div className="flex flex-col gap-2">
+                  <label htmlFor="notification-title" className="text-sm font-medium">Title</label>
+                  <Input id="notification-title" value={title} onChange={(event) => setTitle(event.target.value)} placeholder="e.g. Your lesson is ready" maxLength={100} required className="h-10" />
+                  <span className="text-right text-xs text-muted-foreground">{title.length}/100</span>
+               </div>
+               <div className="flex flex-col gap-2">
+                  <label htmlFor="notification-body" className="text-sm font-medium">Body</label>
+                  <Textarea id="notification-body" value={body} onChange={(event) => setBody(event.target.value)} placeholder="Write your notification message…" maxLength={500} required rows={4} />
+                  <span className="text-right text-xs text-muted-foreground">{body.length}/500</span>
+               </div>
+               <div className="flex flex-col gap-2">
+                  <label htmlFor="notification-destination" className="text-sm font-medium">Open when clicked</label>
+                  <select id="notification-destination" value={destination} onChange={(event) => setDestination(event.target.value)} className="h-10 rounded-lg border border-input bg-background px-3 text-sm">
+                     <option value="/home">Home</option>
+                     <option value="/reading">Reading</option>
+                     <option value="/listening">Listening</option>
+                     <option value="/speaking">Speaking</option>
+                     <option value="/writing">Writing</option>
+                     <option value="/settings">Settings</option>
+                  </select>
+               </div>
+               <Button type="submit" size="lg" disabled={!title.trim() || !body.trim() || sending || permission === 'unsupported'} className="self-start">
+                  <Send aria-hidden="true" /> {sending ? 'Displaying…' : 'Display notification'}
+               </Button>
+               {permission === 'unsupported' && <p className="text-sm text-muted-foreground">Notifications are unavailable in this browser.</p>}
+               {permission === 'denied' && <p className="text-sm text-muted-foreground">Notifications are blocked in your browser settings.</p>}
+               <p role="status" aria-live="polite" className="text-sm text-muted-foreground">{message}</p>
+            </form>
+
+            <section aria-label="Notification preview" className="flex flex-col gap-3">
+               <h2 className="flex items-center gap-2 text-sm font-medium"><Eye size={16} aria-hidden="true" /> Preview</h2>
+               <div className="flex items-start gap-3 rounded-2xl border border-border bg-muted/50 p-4">
+                  <div className="rounded-xl bg-background p-2"><Bell size={18} aria-hidden="true" /></div>
+                  <div className="min-w-0 flex-1">
+                     <p className="break-words text-sm font-semibold">{title.trim() || 'Notification title'}</p>
+                     <p className="mt-1 whitespace-pre-wrap break-words text-sm text-muted-foreground">{body.trim() || 'Your notification body will appear here.'}</p>
+                  </div>
+               </div>
+            </section>
+         </div>
+      </main>
+   );
+}
