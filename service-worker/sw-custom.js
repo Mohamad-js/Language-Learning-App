@@ -80,33 +80,6 @@ self.addEventListener('push', (event) => {
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-
-  const targetUrl = event.notification.data?.url || '/';
-  const absoluteUrl = new URL(targetUrl, self.location.origin).href;
-
-  event.waitUntil(
-    clients
-      .matchAll({ type: 'window', includeUncontrolled: true })
-      .then(async (clientList) => {
-        for (const client of clientList) {
-          if (client.url === absoluteUrl && 'focus' in client) {
-            return client.focus();
-          }
-        }
-
-        const existing = clientList.find((client) => client.focused && 'navigate' in client)
-          || clientList.find((client) => client.visibilityState === 'visible' && 'navigate' in client)
-          || clientList.find((client) => 'navigate' in client);
-        if (existing) {
-          try {
-            const navigated = await existing.navigate(absoluteUrl);
-            if (navigated && 'focus' in navigated) return navigated.focus();
-          } catch (error) {
-            console.error('Could not navigate to notification destination:', error);
-          }
-        }
-        if (clients.openWindow) return clients.openWindow(absoluteUrl);
-        return null;
-      })
-  );
+  event.waitUntil(self.openNotificationDestination(event.notification.data?.url || '/'));
 });
+import '../public/notification-navigation.js';

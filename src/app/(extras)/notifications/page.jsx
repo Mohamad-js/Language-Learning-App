@@ -7,21 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
-async function getActiveNotificationWorker() {
-   if (!window.isSecureContext) {
-      throw new Error('Open the app over HTTPS to display notifications.');
-   }
-   if (!('serviceWorker' in navigator)) {
-      throw new Error('This browser does not support service workers.');
-   }
-
-   const appWorker = await navigator.serviceWorker.getRegistration('/');
-   if (appWorker?.active) return appWorker;
-
-   // This static worker is also available when the generated PWA worker is missing.
-   const registration = await navigator.serviceWorker.register('/notification-worker.js', {
-      scope: '/notification-worker/',
-   });
+async function waitForNotificationWorker(registration) {
    if (registration.active) return registration;
 
    const worker = registration.installing || registration.waiting;
@@ -43,6 +29,31 @@ async function getActiveNotificationWorker() {
       checkState();
    });
    return registration;
+}
+
+async function getActiveNotificationWorker() {
+   if (!window.isSecureContext) {
+      throw new Error('Open the app over HTTPS to display notifications.');
+   }
+   if (!('serviceWorker' in navigator)) {
+      throw new Error('This browser does not support service workers.');
+   }
+
+   const appWorker = await navigator.serviceWorker.getRegistration('/');
+   if (appWorker?.active) return appWorker;
+
+   // Prefer the worker covering the installed app's scope.
+   try {
+      const registration = appWorker || await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      return await waitForNotificationWorker(registration);
+   } catch (error) {
+      console.warn('App worker unavailable, using notification worker:', error);
+   }
+
+   const fallback = await navigator.serviceWorker.register('/notification-worker.js', {
+      scope: '/notification-worker/',
+   });
+   return waitForNotificationWorker(fallback);
 }
 
 export default function NotificationsPage() {
