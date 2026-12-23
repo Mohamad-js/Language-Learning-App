@@ -63,9 +63,12 @@ export default function NotificationsPage() {
    const [permission, setPermission] = useState(null);
    const [sending, setSending] = useState(false);
    const [message, setMessage] = useState('');
+   const [displayMode, setDisplayMode] = useState('');
 
    useEffect(() => {
       setPermission('Notification' in window ? Notification.permission : 'unsupported');
+      setDisplayMode(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true
+         ? 'Installed PWA' : 'Browser tab');
    }, []);
 
    async function displayNotification(event) {
@@ -93,7 +96,9 @@ export default function NotificationsPage() {
          const options = { body: cleanBody, icon: '/logo-192.png', data: { url: destination } };
          const registration = await getActiveNotificationWorker();
          await registration.showNotification(cleanTitle, options);
-         setMessage('Notification displayed on this device.');
+         const workerType = new URL(registration.scope).pathname === '/'
+            ? 'app worker' : 'fallback worker';
+         setMessage(`Notification displayed using the ${workerType}.`);
       } catch (error) {
          setMessage(`Could not display notification. ${error.message}`);
       } finally {
@@ -112,6 +117,7 @@ export default function NotificationsPage() {
                <div>
                   <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Compose notification</h1>
                   <p className="mt-1 text-sm text-muted-foreground">Write a message and display it on this device.</p>
+                  {displayMode && <p className="mt-2 text-xs text-muted-foreground">Opened in {displayMode}</p>}
                </div>
             </header>
 

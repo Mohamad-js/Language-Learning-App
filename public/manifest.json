@@ -3,7 +3,9 @@
   "short_name": "Seleno",
   "description": "A Progressive English Learning App",
   "start_url": "/?v=1.0.0",
+  "scope": "/",
   "display": "standalone",
+  "launch_handler": { "client_mode": "navigate-existing" },
   "background_color": "#000000",
   "theme_color": "#000000",
   "icons": [
