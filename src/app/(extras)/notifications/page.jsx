@@ -56,6 +56,29 @@ async function getActiveNotificationWorker() {
    return waitForNotificationWorker(fallback);
 }
 
+async function showAppNotification(registration, details) {
+   const channel = new MessageChannel();
+   return new Promise((resolve, reject) => {
+      const timeout = setTimeout(() => {
+         channel.port1.close();
+         reject(new Error('The app worker is out of date. Reopen the app and try again.'));
+      }, 10000);
+      channel.port1.onmessage = (event) => {
+         clearTimeout(timeout);
+         channel.port1.close();
+         if (event.data?.success) resolve();
+         else reject(new Error(event.data?.error || 'The notification could not be displayed.'));
+      };
+      try {
+         registration.active.postMessage({ type: 'SHOW_APP_NOTIFICATION', ...details }, [channel.port2]);
+      } catch (error) {
+         clearTimeout(timeout);
+         channel.port1.close();
+         reject(error);
+      }
+   });
+}
+
 export default function NotificationsPage() {
    const [title, setTitle] = useState('');
    const [body, setBody] = useState('');
@@ -93,9 +116,13 @@ export default function NotificationsPage() {
             return;
          }
 
-         const options = { body: cleanBody, icon: '/logo-192.png', data: { url: destination } };
          const registration = await getActiveNotificationWorker();
-         await registration.showNotification(cleanTitle, options);
+         await showAppNotification(registration, {
+            title: cleanTitle,
+            body: cleanBody,
+            url: destination,
+            standalone: window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true,
+         });
          const workerType = new URL(registration.scope).pathname === '/'
             ? 'app worker' : 'fallback worker';
          setMessage(`Notification displayed using the ${workerType}.`);

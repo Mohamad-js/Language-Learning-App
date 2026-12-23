@@ -24,6 +24,7 @@ export default function NotificationNavigation() {
       }
 
       navigator.serviceWorker.addEventListener('message', handleMessage);
+      navigator.serviceWorker.startMessages?.();
       return () => navigator.serviceWorker.removeEventListener('message', handleMessage);
    }, [router]);
 
