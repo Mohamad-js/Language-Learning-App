@@ -65,7 +65,7 @@ function Ham(){
    const navFromHam = (msg) => {
 
       const routes = {
-         home: '/',
+         home: '/home',
          saved: '/saved',
          progress: '/progress',
          review: '/review',
@@ -285,7 +285,7 @@ function Ham(){
 
                   <div className='w-full  flex flex-col'>
 
-                     <div className={`ham-styles ${activeTab('/')}`} onClick={() => navFromHam('home')}>
+                     <div className={`ham-styles ${activeTab('/home')}`} onClick={() => navFromHam('home')}>
                         <div className="ham-icons">
                            <GoHomeFill />
                         </div>

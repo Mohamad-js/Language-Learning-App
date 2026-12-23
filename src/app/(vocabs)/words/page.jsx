@@ -43,7 +43,7 @@ function Words() {
    useEffect(() => {
       const handleDefaultBack = (event) => {
          event.preventDefault();
-         router.push('/');
+         router.push('/home');
       };
 
       window.addEventListener('popstate', handleDefaultBack);
@@ -214,7 +214,7 @@ function Words() {
    return (
       <div className={`fixed top-0 overflow-hidden w-full min-h-dvh flex flex-col justify-center items-center bg-background`}>
 
-         <Back to='/' />
+         <Back to='/home' />
 
          <motion.div
             ref={scrollRef}

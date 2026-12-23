@@ -5105,8 +5105,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know when ___.",
                         "options": [
-                           "does he go to school",
                            "he goes to school",
+                           "does he go to school",
                            "goes he to school"
                         ]
                      },
@@ -5125,8 +5125,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "They know what ___.",
                         "options": [
-                           "does he eat for lunch",
                            "he eats for lunch",
+                           "does he eat for lunch",
                            "eats he for lunch"
                         ]
                      },
@@ -5135,8 +5135,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know why ___.",
                         "options": [
-                           "does he go to bed early",
                            "he goes to bed early",
+                           "does he go to bed early",
                            "goes he to bed early"
                         ]
                      },
@@ -5145,8 +5145,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I know how ___.",
                         "options": [
-                           "does he go to school",
                            "he goes to school",
+                           "does he go to school",
                            "goes he to school"
                         ]
                      },
@@ -5166,8 +5166,8 @@
                         "question": "Hide it if ___.",
                         "options": [
                            "does he have a car",
-                           "he has a car",
-                           "has he a car"
+                           "has he a car",
+                           "he has a car"
                         ]
                      },
                      {
@@ -5176,8 +5176,8 @@
                         "question": "Do you know where ___",
                         "options": [
                            "does he live",
-                           "he lives?",
-                           "he lives."
+                           "he lives.",
+                           "he lives?"
                         ]
                      },
                      {
@@ -5185,8 +5185,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Do you know who ___",
                         "options": [
-                           "does he live with?",
                            "he lives with?",
+                           "does he live with?",
                            "he lives with."
                         ]
                      },
@@ -5196,8 +5196,8 @@
                         "question": "I don't know what ___.",
                         "options": [
                            "does he need",
-                           "he needs",
-                           "needs he"
+                           "needs he",
+                           "he needs"
                         ]
                      },
                      {
@@ -5226,8 +5226,8 @@
                         "question": "I like to know ___.",
                         "options": [
                            "how does he go to school",
-                           "how he goes to school",
-                           "how goes he to school"
+                           "how goes he to school",
+                           "how he goes to school"
                         ]
                      },
                      {
@@ -5236,8 +5236,8 @@
                         "question": "Tell me ___.",
                         "options": [
                            "how does she come to work",
-                           "how she comes to work",
-                           "how comes she to work"
+                           "how comes she to work",
+                           "how she comes to work"
                         ]
                      },
                      {
@@ -5245,8 +5245,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "how does the cat drink water",
                            "how the cat drinks water",
+                           "how does the cat drink water",
                            "how drinks the cat water"
                         ]
                      },
@@ -5275,8 +5275,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I know ___.",
                         "options": [
-                           "if does he have a car",
                            "if he has a car",
+                           "if does he have a car",
                            "if has he a car"
                         ]
                      },
@@ -5296,8 +5296,8 @@
                         "question": "I wonder ___.",
                         "options": [
                            "if do people like this food",
-                           "if people like this food",
-                           "if people likes this food"
+                           "if people likes this food",
+                           "if people like this food"
                         ]
                      },
                      {
@@ -5305,8 +5305,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Tell me ___.",
                         "options": [
-                           "if does she drink coffee",
                            "if she drinks coffee",
+                           "if does she drink coffee",
                            "if drinks she coffee"
                         ]
                      },
@@ -5315,8 +5315,8 @@
                         "hint": "Indirect question is not a question. Make it 'Sub + Verb'.",
                         "question": "I know ___.",
                         "options": [
-                           "if is the advice good",
                            "if the advice is good",
+                           "if is the advice good",
                            "if the advice are good"
                         ]
                      },
@@ -5326,8 +5326,8 @@
                         "question": "I don't know ___.",
                         "options": [
                            "if is the bread fresh",
-                           "if the bread is fresh",
-                           "if the bread are fresh"
+                           "if the bread are fresh",
+                           "if the bread is fresh"
                         ]
                      },
                      {
@@ -5365,8 +5365,8 @@
                         "hint": "Indirect question is not a question. Make it 'Sub + Verb'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "if is the homework easy",
                            "if the homework is easy",
+                           "if is the homework easy",
                            "if the homework are easy"
                         ]
                      },
@@ -5376,8 +5376,8 @@
                         "question": "I don't know ___.",
                         "options": [
                            "if is the information correct",
-                           "if the information is correct",
-                           "if the information are correct"
+                           "if the information are correct",
+                           "if the information is correct"
                         ]
                      },
                      {
@@ -5386,8 +5386,8 @@
                         "question": "I check ___.",
                         "options": [
                            "if do the mice live here",
-                           "if the mice live here",
-                           "if the mice lives here"
+                           "if the mice lives here",
+                           "if the mice live here"
                         ]
                      },
                      {
@@ -5396,8 +5396,8 @@
                         "question": "I don't know ___.",
                         "options": [
                            "if is the news good",
-                           "if the news is good",
-                           "if the news are good"
+                           "if the news are good",
+                           "if the news is good"
                         ]
                      },
                      {
@@ -5416,8 +5416,8 @@
                         "question": "I don't know ___.",
                         "options": [
                            "if is the water clean",
-                           "if the water is clean",
-                           "if the water are clean"
+                           "if the water are clean",
+                           "if the water is clean"
                         ]
                      },
                      {
@@ -5425,8 +5425,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Call me ___.",
                         "options": [
-                           "if do the women have a car",
                            "if the women have a car",
+                           "if do the women have a car",
                            "if the women has a car"
                         ]
                      },
@@ -5435,8 +5435,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know ___.",
                         "options": [
-                           "if do they go to school",
                            "if they go to school",
+                           "if do they go to school",
                            "if go they to school"
                         ]
                      },
@@ -5446,8 +5446,8 @@
                         "question": "I wonder what ___.",
                         "options": [
                            "do people eat here",
-                           "people eat here",
-                           "eat people here"
+                           "eat people here",
+                           "people eat here"
                         ]
                      },
                      {
@@ -5456,8 +5456,8 @@
                         "question": "Check how ___.",
                         "options": [
                            "does she come to work",
-                           "she comes to work",
-                           "comes she to work"
+                           "comes she to work",
+                           "she comes to work"
                         ]
                      },
                      {
@@ -5466,8 +5466,8 @@
                         "question": "Check what ___ after gym.",
                         "options": [
                            "does she drink",
-                           "she drinks",
-                           "drinks she"
+                           "drinks she",
+                           "she drinks"
                         ]
                      },
                      {
@@ -5516,8 +5516,8 @@
                         "question": "I need to know whether ___.",
                         "options": [
                            "does she have a dog",
-                           "she has a dog",
-                           "has she a dog"
+                           "has she a dog",
+                           "she has a dog"
                         ]
                      },
                      {
@@ -5525,9 +5525,9 @@
                         "hint": "This is an indirect question inside a real question. Remove 'do / does' but keep the '?'.",
                         "question": "Do you know when ___",
                         "options": [
-                           "she has breakfast?",
                            "does she have breakfast?",
-                           "she has breakfast."
+                           "she has breakfast.",
+                           "she has breakfast?"
                         ]
                      },
                      {
@@ -5536,8 +5536,8 @@
                         "question": "Tell me what ___.",
                         "options": [
                            "does she like",
-                           "she likes",
-                           "likes she"
+                           "likes she",
+                           "she likes"
                         ]
                      },
                      {
@@ -5545,8 +5545,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Tell me why ___.",
                         "options": [
-                           "does she like tea",
                            "she likes tea",
+                           "does she like tea",
                            "likes she tea"
                         ]
                      },
@@ -5575,8 +5575,8 @@
                         "hint": "Indirect question is not a question. Make it 'Sub + Verb'.",
                         "question": "I like to know if ___.",
                         "options": [
-                           "is the bread fresh",
                            "the bread is fresh",
+                           "is the bread fresh",
                            "the bread are fresh"
                         ]
                      },
@@ -5586,8 +5586,8 @@
                         "question": "I wonder how ___.",
                         "options": [
                            "does the cat drink water",
-                           "the cat drinks water",
-                           "drinks the cat water"
+                           "drinks the cat water",
+                           "the cat drinks water"
                         ]
                      },
                      {
@@ -5615,8 +5615,8 @@
                         "hint": "Indirect question is not a question. Make it 'Sub + Verb'.",
                         "question": "I wonder whether ___.",
                         "options": [
-                           "is the homework easy",
                            "the homework is easy",
+                           "is the homework easy",
                            "the homework are easy"
                         ]
                      },
@@ -5625,8 +5625,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Tell me where ___.",
                         "options": [
-                           "do the men work",
                            "the men work",
+                           "do the men work",
                            "work the men"
                         ]
                      },
@@ -5636,8 +5636,8 @@
                         "question": "You must know if ___.",
                         "options": [
                            "is the news good",
-                           "the news is good",
-                           "the news are good"
+                           "the news are good",
+                           "the news is good"
                         ]
                      },
                      {
@@ -5646,8 +5646,8 @@
                         "question": "I don't know whether ___.",
                         "options": [
                            "do the police work here",
-                           "the police work here",
-                           "works the police here"
+                           "works the police here",
+                           "the police work here"
                         ]
                      },
                      {
@@ -5655,8 +5655,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know when ___.",
                         "options": [
-                           "do they come home",
                            "they come home",
+                           "do they come home",
                            "come they home"
                         ]
                      },
@@ -5666,8 +5666,8 @@
                         "question": "Can you tell me what ___",
                         "options": [
                            "do they eat?",
-                           "they eat?",
-                           "they eat."
+                           "they eat.",
+                           "they eat?"
                         ]
                      },
                      {
@@ -5685,8 +5685,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know who ___.",
                         "options": [
-                           "do they eat with",
                            "they eat with",
+                           "do they eat with",
                            "eat they with"
                         ]
                      },
@@ -5695,8 +5695,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I want to know how ___.",
                         "options": [
-                           "do they go home",
                            "they go home",
+                           "do they go home",
                            "go they home"
                         ]
                      },
@@ -5706,8 +5706,8 @@
                         "question": "I don't know if ___.",
                         "options": [
                            "do they go to school",
-                           "they go to school",
-                           "go they to school"
+                           "go they to school",
+                           "they go to school"
                         ]
                      },
                      {
@@ -5735,8 +5735,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know ___.",
                         "options": [
-                           "what does he need",
                            "what he needs",
+                           "what does he need",
                            "what needs he"
                         ]
                      },
@@ -5756,8 +5756,8 @@
                         "question": "I like to know ___.",
                         "options": [
                            "what does she drink",
-                           "what she drinks",
-                           "what drinks she"
+                           "what drinks she",
+                           "what she drinks"
                         ]
                      },
                      {
@@ -5765,8 +5765,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "what does she have for breakfast",
                            "what she has for breakfast",
+                           "what does she have for breakfast",
                            "what has she for breakfast"
                         ]
                      },
@@ -5775,8 +5775,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Tell me ___.",
                         "options": [
-                           "what does she like",
                            "what she likes",
+                           "what does she like",
                            "what likes she"
                         ]
                      },
@@ -5786,8 +5786,8 @@
                         "question": "Do you know ___",
                         "options": [
                            "what do the children drink?",
-                           "what the children drink.",
-                           "what the children drink?"
+                           "what the children drink?",
+                           "what the children drink."
                         ]
                      },
                      {
@@ -5815,8 +5815,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "when does he sleep",
                            "when he sleeps",
+                           "when does he sleep",
                            "when sleeps he"
                         ]
                      },
@@ -5835,8 +5835,8 @@
                         "hint": "This is an indirect question inside a real question. Remove 'do / does' but keep the '?'.",
                         "question": "Do you know ___",
                         "options": [
-                           "when she has breakfast?",
                            "when does she have breakfast.",
+                           "when she has breakfast?",
                            "when she has breakfast."
                         ]
                      },
@@ -5845,8 +5845,8 @@
                         "hint": "This is an indirect question inside a real question. Remove 'do / does' but keep the '?'.",
                         "question": "Can you tell me ___",
                         "options": [
-                           "when the children go to bed?",
                            "when do the children go to bed.",
+                           "when the children go to bed?",
                            "when the children go to bed."
                         ]
                      },
@@ -5855,8 +5855,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know ___.",
                         "options": [
-                           "when do they come home",
                            "when they come home",
+                           "when do they come home",
                            "when come they home"
                         ]
                      },
@@ -5865,8 +5865,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "where does he go",
                            "where he goes",
+                           "where does he go",
                            "where go he"
                         ]
                      },
@@ -5895,9 +5895,9 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "Can you tell me ___",
                         "options": [
+                           "where she works?",
                            "where does she work?",
-                           "where she works.",
-                           "where she works?"
+                           "where she works."
                         ]
                      },
                      {
@@ -5905,8 +5905,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "where does the cat sleep",
                            "where the cat sleeps",
+                           "where does the cat sleep",
                            "where sleeps the cat"
                         ]
                      },
@@ -5926,8 +5926,8 @@
                         "question": "I don't know ___.",
                         "options": [
                            "where do the men work",
-                           "where the men work",
-                           "where work the men"
+                           "where work the men",
+                           "where the men work"
                         ]
                      },
                      {
@@ -5955,8 +5955,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know ___.",
                         "options": [
-                           "whether do the children go to bed early",
                            "whether the children go to bed early",
+                           "whether do the children go to bed early",
                            "whether the children goes to bed early"
                         ]
                      },
@@ -5966,8 +5966,8 @@
                         "question": "Can you tell me ___",
                         "options": [
                            "whether do the men need help?",
-                           "whether the men need help.",
-                           "whether the men need help?"
+                           "whether the men need help?",
+                           "whether the men need help."
                         ]
                      },
                      {
@@ -5976,8 +5976,8 @@
                         "question": "I wonder ___.",
                         "options": [
                            "whether is the music loud",
-                           "whether the music is loud",
-                           "whether the music are loud"
+                           "whether the music are loud",
+                           "whether the music is loud"
                         ]
                      },
                      {
@@ -5996,8 +5996,8 @@
                         "question": "I don't know ___.",
                         "options": [
                            "whether do the women speak English",
-                           "whether the women speak English",
-                           "whether the women speaks English"
+                           "whether the women speaks English",
+                           "whether the women speak English"
                         ]
                      },
                      {
@@ -6005,8 +6005,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I wonder ___.",
                         "options": [
-                           "who does he go to school with",
                            "who he goes to school with",
+                           "who does he go to school with",
                            "who goes he to school with"
                         ]
                      },
@@ -6016,8 +6016,8 @@
                         "question": "Do you know ___",
                         "options": [
                            "who does he live with?",
-                           "who he lives with?",
-                           "who he lives he with."
+                           "who he lives he with.",
+                           "who he lives with?"
                         ]
                      },
                      {
@@ -6026,8 +6026,8 @@
                         "question": "Can you tell me ___",
                         "options": [
                            "who does she work with?",
-                           "who she works with?",
-                           "who she works with."
+                           "who she works with.",
+                           "who she works with?"
                         ]
                      },
                      {
@@ -6035,8 +6035,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know ___.",
                         "options": [
-                           "who do they eat with",
                            "who they eat with",
+                           "who do they eat with",
                            "who eat they with"
                         ]
                      },
@@ -6056,8 +6056,8 @@
                         "question": "I wonder ___.",
                         "options": [
                            "why does he need help",
-                           "why he needs help",
-                           "why needs he help"
+                           "why needs he help",
+                           "why he needs help"
                         ]
                      },
                      {
@@ -6066,8 +6066,8 @@
                         "question": "Do you know ___",
                         "options": [
                            "why does she go to the gym.",
-                           "why she goes to the gym?",
-                           "why she goes to the gym."
+                           "why she goes to the gym.",
+                           "why she goes to the gym?"
                         ]
                      },
                      {
@@ -6076,8 +6076,8 @@
                         "question": "Can you tell me ___",
                         "options": [
                            "why does she like tea?",
-                           "why she likes tea?",
-                           "why she likes tea."
+                           "why she likes tea.",
+                           "why she likes tea?"
                         ]
                      },
                      {
@@ -6086,8 +6086,8 @@
                         "question": "Can you tell me ___",
                         "options": [
                            "why do the children drink milk?",
-                           "why the children drink milk?",
-                           "why the children drink milk."
+                           "why the children drink milk.",
+                           "why the children drink milk?"
                         ]
                      },
                      {
@@ -6095,8 +6095,8 @@
                         "hint": "Indirect question is not a question. Remove 'do / does'.",
                         "question": "I don't know ___.",
                         "options": [
-                           "why do they eat at home",
                            "why they eat at home",
+                           "why do they eat at home",
                            "why eat they at home"
                         ]
                      }
@@ -6111,7 +6111,7 @@
                      "6": "he goes to school with",
                      "7": "he has a car",
                      "8": "he lives?",
-                     "9": "he lives with",
+                     "9": "he lives with?",
                      "10": "he needs",
                      "11": "he needs help",
                      "12": "he sleeps",

@@ -12,7 +12,7 @@ function Family(){
       <div className='w-full min-h-dvh flex flex-col gap-3 justify-center items-center bg-background'>
          Coming Soon
 
-         <button className="p-4 border bg-foreground rounded-xl text-background active:scale-98 z-1" onClick={() => router.push('/')}>Go Back Home</button>
+         <button className="p-4 border bg-foreground rounded-xl text-background active:scale-98 z-1" onClick={() => router.push('/home')}>Go Back Home</button>
       </div>
    )
 }

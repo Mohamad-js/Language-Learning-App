@@ -13,7 +13,7 @@ import { IoCloseOutline } from "react-icons/io5";
 import { useUpdateDialog } from "@/components/hooks/useUpdateDialogue";
 import UpdateMsg from "@/components/updateMsg/updateMsg";
 import Tour from "@/components/tour/tour";
-import rawA1Vocabs from "../../../database/rawA1.json"
+import rawA1Vocabs from "../../../../database/rawA1.json"
 import VocabularyManager from "@/components/VocabularyManager";
 import QuizManager from "@/components/QuizManager"
 import { useLoading } from "@/components/LoadingProvider";

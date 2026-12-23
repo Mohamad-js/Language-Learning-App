@@ -40,7 +40,7 @@ function Settings(){
          toast.info('The App Restarted')
          setWarning(false)
          resetAppStorage()
-         window.location.href = '/';
+         window.location.href = '/home';
          
       } catch (error){
          console.error('Error Restarting:', error)

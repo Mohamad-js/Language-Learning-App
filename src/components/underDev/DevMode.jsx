@@ -14,7 +14,7 @@ function DevMode(){
          <div className={styles.container}>
             <div className={styles.devTextHolder}>
                <div className={styles.text}>This Page Is Under Development</div>
-               <Link href='/' className={styles.btn}>HOME</Link>
+               <Link href='/home' className={styles.btn}>HOME</Link>
             </div>
          </div>
       </>

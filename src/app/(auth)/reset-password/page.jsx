@@ -49,7 +49,7 @@ export default function ResetPasswordPage() {
         return (
             <main className="absolute w-full top-0 left-0 flex min-h-dvh flex-col items-center justify-center gap-4 px-5 text-center">
                 <p>Your password was changed.</p>
-                <Link href="/" className="primary-btn">Continue</Link>
+                <Link href="/home" className="primary-btn">Continue</Link>
             </main>
         );
     }

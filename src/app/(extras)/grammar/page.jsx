@@ -17,7 +17,7 @@ function Grammar(){
       useEffect(() => {
          const handleDefaultBack = (event) => {
             event.preventDefault()
-            router.push('/')
+            router.push('/home')
          }
 
          window.addEventListener('popstate', handleDefaultBack)
@@ -42,7 +42,7 @@ function Grammar(){
             onLoad={handleImageLoad}
          />
 
-         <Back to='/' />
+         <Back to='/home' />
 
          <div className={styles.top}>
             <div className={styles.mainTitle}>Grammar</div>
