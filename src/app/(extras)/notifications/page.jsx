@@ -56,25 +56,24 @@ async function getActiveNotificationWorker() {
    return waitForNotificationWorker(fallback);
 }
 
-async function showAppNotification(registration, details) {
+async function getNotificationClientId(registration) {
    const channel = new MessageChannel();
-   return new Promise((resolve, reject) => {
+   return new Promise((resolve) => {
       const timeout = setTimeout(() => {
          channel.port1.close();
-         reject(new Error('The app worker is out of date. Reopen the app and try again.'));
-      }, 10000);
+         resolve(null);
+      }, 1000);
       channel.port1.onmessage = (event) => {
          clearTimeout(timeout);
          channel.port1.close();
-         if (event.data?.success) resolve();
-         else reject(new Error(event.data?.error || 'The notification could not be displayed.'));
+         resolve(event.data?.clientId || null);
       };
       try {
-         registration.active.postMessage({ type: 'SHOW_APP_NOTIFICATION', ...details }, [channel.port2]);
-      } catch (error) {
+         registration.active.postMessage({ type: 'GET_NOTIFICATION_CLIENT_ID' }, [channel.port2]);
+      } catch {
          clearTimeout(timeout);
          channel.port1.close();
-         reject(error);
+         resolve(null);
       }
    });
 }
@@ -117,11 +116,12 @@ export default function NotificationsPage() {
          }
 
          const registration = await getActiveNotificationWorker();
-         await showAppNotification(registration, {
-            title: cleanTitle,
+         const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+         const appClientId = standalone ? await getNotificationClientId(registration) : null;
+         await registration.showNotification(cleanTitle, {
             body: cleanBody,
-            url: destination,
-            standalone: window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true,
+            icon: '/logo-192.png',
+            data: { url: destination, appClientId },
          });
          const workerType = new URL(registration.scope).pathname === '/'
             ? 'app worker' : 'fallback worker';

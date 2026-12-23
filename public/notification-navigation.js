@@ -55,6 +55,10 @@ self.openNotificationDestination = async function (targetUrl, appClientId) {
 };
 
 self.addEventListener('message', (event) => {
+  if (event.data?.type === 'GET_NOTIFICATION_CLIENT_ID') {
+    event.ports[0]?.postMessage({ clientId: event.source?.id || null });
+    return;
+  }
   if (event.data?.type !== 'SHOW_APP_NOTIFICATION' || !event.ports[0]) return;
   const { title, body, url, standalone } = event.data;
   const port = event.ports[0];

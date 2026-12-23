@@ -22,6 +22,13 @@ test('notification remembers and focuses the originating standalone window', asy
     },
   };
   vm.runInNewContext(source, { self, URL, console, setTimeout, clearTimeout });
+  let clientReply;
+  handlers.message({
+    data: { type: 'GET_NOTIFICATION_CLIENT_ID' },
+    source: { id: 'app-123' },
+    ports: [{ postMessage(value) { clientReply = value; } }],
+  });
+  assert.equal(clientReply.clientId, 'app-123');
   let pending;
   let reply;
   handlers.message({
