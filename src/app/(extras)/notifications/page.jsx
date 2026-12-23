@@ -8,28 +8,41 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
 async function getActiveNotificationWorker() {
-  if (!('serviceWorker' in navigator)) return null;
+   if (!window.isSecureContext) {
+      throw new Error('Open the app over HTTPS to display notifications.');
+   }
+   if (!('serviceWorker' in navigator)) {
+      throw new Error('This browser does not support service workers.');
+   }
 
-  const registration = await navigator.serviceWorker.getRegistration('/');
-  if (registration?.active) return registration;
+   const appWorker = await navigator.serviceWorker.getRegistration('/');
+   if (appWorker?.active) return appWorker;
 
-  try {
-    await navigator.serviceWorker.register('/sw.js');
-  } catch (error) {
-    console.warn('Notification service worker could not be registered:', error);
-    return null;
-  }
-  let timeout;
-  try {
-    return await Promise.race([
-      navigator.serviceWorker.ready,
-      new Promise((_, reject) => {
-        timeout = setTimeout(() => reject(new Error('The notification service worker did not activate.')), 15000);
-      }),
-    ]);
-  } finally {
-    clearTimeout(timeout);
-  }
+   // This static worker is also available when the generated PWA worker is missing.
+   const registration = await navigator.serviceWorker.register('/notification-worker.js', {
+      scope: '/notification-worker/',
+   });
+   if (registration.active) return registration;
+
+   const worker = registration.installing || registration.waiting;
+   if (!worker) throw new Error('The notification worker could not start.');
+
+   await new Promise((resolve, reject) => {
+      const timeout = setTimeout(() => finish(new Error('The notification worker did not activate.')), 15000);
+      function finish(error) {
+         clearTimeout(timeout);
+         worker.removeEventListener('statechange', checkState);
+         if (error) reject(error);
+         else resolve();
+      }
+      function checkState() {
+         if (worker.state === 'activated') finish();
+         else if (worker.state === 'redundant') finish(new Error('The notification worker failed to activate.'));
+      }
+      worker.addEventListener('statechange', checkState);
+      checkState();
+   });
+   return registration;
 }
 
 export default function NotificationsPage() {
@@ -67,22 +80,8 @@ export default function NotificationsPage() {
          }
 
          const options = { body: cleanBody, icon: '/logo-192.png', data: { url: destination } };
-      const registration = await getActiveNotificationWorker();
-         if (registration?.active) {
-            await registration.showNotification(cleanTitle, options);
-         } else {
-        let notification;
-        try {
-          notification = new Notification(cleanTitle, options);
-        } catch {
-          throw new Error('The notification service worker is unavailable. Use the production build with /sw.js available.');
-        }
-            notification.onclick = () => {
-               window.focus();
-               window.location.assign(destination);
-               notification.close();
-            };
-         }
+         const registration = await getActiveNotificationWorker();
+         await registration.showNotification(cleanTitle, options);
          setMessage('Notification displayed on this device.');
       } catch (error) {
          setMessage(`Could not display notification. ${error.message}`);
