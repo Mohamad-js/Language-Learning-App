@@ -7,6 +7,31 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
+async function getActiveNotificationWorker() {
+  if (!('serviceWorker' in navigator)) return null;
+
+  const registration = await navigator.serviceWorker.getRegistration('/');
+  if (registration?.active) return registration;
+
+  try {
+    await navigator.serviceWorker.register('/sw.js');
+  } catch (error) {
+    console.warn('Notification service worker could not be registered:', error);
+    return null;
+  }
+  let timeout;
+  try {
+    return await Promise.race([
+      navigator.serviceWorker.ready,
+      new Promise((_, reject) => {
+        timeout = setTimeout(() => reject(new Error('The notification service worker did not activate.')), 15000);
+      }),
+    ]);
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
 export default function NotificationsPage() {
    const [title, setTitle] = useState('');
    const [body, setBody] = useState('');
@@ -42,13 +67,16 @@ export default function NotificationsPage() {
          }
 
          const options = { body: cleanBody, icon: '/logo-192.png', data: { url: destination } };
-         const registration = 'serviceWorker' in navigator
-            ? await navigator.serviceWorker.getRegistration()
-            : null;
+      const registration = await getActiveNotificationWorker();
          if (registration?.active) {
             await registration.showNotification(cleanTitle, options);
          } else {
-            const notification = new Notification(cleanTitle, options);
+        let notification;
+        try {
+          notification = new Notification(cleanTitle, options);
+        } catch {
+          throw new Error('The notification service worker is unavailable. Use the production build with /sw.js available.');
+        }
             notification.onclick = () => {
                window.focus();
                window.location.assign(destination);

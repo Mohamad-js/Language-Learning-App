@@ -25,4 +25,4 @@ const nextConfig = {
     turbopack: {},
 };
 
-export default nextConfig;
+export default withPWA(nextConfig);
