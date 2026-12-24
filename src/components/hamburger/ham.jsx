@@ -34,6 +34,8 @@ function Ham(){
 
    const router = useRouter()
 
+   if (pathname === '/' && !user) return null
+
    const toggleMenu = () => {
       setMenu(prevState => !prevState)
       menu && closeAll()

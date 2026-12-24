@@ -16,6 +16,7 @@ import {
    DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 import { useSettings } from "@/app/context/SettingsProvider";
+import NotificationButton from "@/components/NotifBtn/NotificationButton";
 
 
 
@@ -207,6 +208,11 @@ function Settings(){
                </span>
                <span aria-hidden="true">›</span>
             </Link>
+            <div className="rounded-lg border border-border p-3">
+               <div className="text-sm font-medium">Receive app updates</div>
+               <div className="mt-1 text-xs text-muted-foreground">Enable push notifications to hear about new releases.</div>
+               <NotificationButton />
+            </div>
          </div>
 
          <div className="w-full flex flex-col pt-5 gap-1">

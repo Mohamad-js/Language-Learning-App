@@ -4,7 +4,9 @@ export async function registerPush() {
     return;
   }
 
-  const registration = await navigator.serviceWorker.ready;
+  let registration = await navigator.serviceWorker.getRegistration('/');
+  if (!registration) registration = await navigator.serviceWorker.register('/sw.js');
+  if (!registration.active) registration = await navigator.serviceWorker.ready;
 
   const subscription = await registration.pushManager.subscribe({
     userVisibleOnly: true,
@@ -21,6 +23,33 @@ export async function registerPush() {
   });
 
   alert('Push notifications enabled!');
+}
+
+export async function savePushSubscription() {
+  if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
+    throw new Error('Background notifications are not supported in this browser.');
+  }
+
+  let registration = await navigator.serviceWorker.getRegistration('/');
+  if (!registration) registration = await navigator.serviceWorker.register('/sw.js');
+  if (!registration.active) registration = await navigator.serviceWorker.ready;
+  let subscription = await registration.pushManager.getSubscription();
+  if (!subscription) {
+    const vapidKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
+    if (!vapidKey) throw new Error('Push notifications are not configured for this app.');
+    subscription = await registration.pushManager.subscribe({
+      userVisibleOnly: true,
+      applicationServerKey: urlBase64ToUint8Array(vapidKey),
+    });
+  }
+
+  const response = await fetch('/api/save-subscription', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(subscription.toJSON ? subscription.toJSON() : subscription),
+  });
+  if (!response.ok) throw new Error('Could not save your notification settings.');
+  return subscription;
 }
 
 // helper

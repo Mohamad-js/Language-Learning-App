@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack",
+    "build": "next build --webpack && node scripts/send-app-update-notification.mjs",
     "start": "next start",
     "lint": "eslint . --cache --cache-location .next/cache/eslint/",
     "test:quiz": "node --experimental-vm-modules --test tests/quizSync.test.cjs"
