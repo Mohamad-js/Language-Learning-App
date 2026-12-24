@@ -11336,7 +11336,6 @@
             "quizLabel": "A1",
             "quizLevel": "Elementary",
             "quizData": {
-
                "multi": {
                   "questions": [
                      {
@@ -16356,9 +16355,1211 @@
             "quizLevel": "Elementary",
             "quizData": {
                "multi": {
-                  "questions": [],
+                  "questions": [
+                     {
+                        "number": 1,
+                        "hint": "The short form of \"will not\" is \"won't\".",
+                        "question": "What is the short form of \"will not\"?",
+                        "options": [
+                           "wilt",
+                           "willn't",
+                           "wo'nt",
+                           "won't"
+                        ]
+                     },
+                     {
+                        "number": 2,
+                        "hint": "Use a simple verb after \"will\".",
+                        "question": "Tom will ___ football tomorrow.",
+                        "options": [
+                           "plays",
+                           "played",
+                           "play",
+                           "playing"
+                        ]
+                     },
+                     {
+                        "number": 3,
+                        "hint": "Order: subject + will + verb.",
+                        "question": "Which sentence is correct?",
+                        "options": [
+                           "Will I call you.",
+                           "I will call you.",
+                           "I call will you.",
+                           "I call you will."
+                        ]
+                     },
+                     {
+                        "number": 4,
+                        "hint": "In a question, \"will\" goes first.",
+                        "question": "___ come to my party?",
+                        "options": [
+                           "Will you",
+                           "Do you will",
+                           "You will",
+                           "You do will"
+                        ]
+                     },
+                     {
+                        "number": 5,
+                        "hint": "No \"-s\" after \"will\", even with \"she\".",
+                        "question": "She will ___ to school by bus.",
+                        "options": [
+                           "went",
+                           "go",
+                           "goes",
+                           "going"
+                        ]
+                     },
+                     {
+                        "number": 6,
+                        "hint": "\"Won't\" + simple verb.",
+                        "question": "I ___ late. I promise.",
+                        "options": [
+                           "won't be",
+                           "won't am",
+                           "willn't be",
+                           "don't will be"
+                        ]
+                     },
+                     {
+                        "number": 7,
+                        "hint": "Will + subject + simple verb?",
+                        "question": "Which question is correct?",
+                        "options": [
+                           "He will play today?",
+                           "Will play he today?",
+                           "Will he play today?",
+                           "Does he will play today?"
+                        ]
+                     },
+                     {
+                        "number": 8,
+                        "hint": "\"Will\" comes before the main verb.",
+                        "question": "Put the words in order: \"play / will / we / tennis\"",
+                        "options": [
+                           "We will play tennis.",
+                           "We play tennis will.",
+                           "Will we play tennis.",
+                           "We play will tennis."
+                        ]
+                     },
+                     {
+                        "number": 9,
+                        "hint": "Do not use \"to\" after \"will\".",
+                        "question": "I will ___ my mom tonight.",
+                        "options": [
+                           "to help",
+                           "helped",
+                           "helping",
+                           "help"
+                        ]
+                     },
+                     {
+                        "number": 10,
+                        "hint": "The negative is will + not + verb.",
+                        "question": "Which sentence is correct?",
+                        "options": [
+                           "He will not eat fish.",
+                           "He will eat not fish.",
+                           "He not will eat fish.",
+                           "He doesn't will eat fish."
+                        ]
+                     },
+                     {
+                        "number": 11,
+                        "hint": "Question word + will + subject + verb.",
+                        "question": "Where ___ tomorrow?",
+                        "options": [
+                           "do you will go",
+                           "will you go",
+                           "you will go",
+                           "will go you"
+                        ]
+                     },
+                     {
+                        "number": 12,
+                        "hint": "\"Will\" is between \"she\" and \"cook\".",
+                        "question": "She ___ dinner tonight.",
+                        "options": [
+                           "will cook",
+                           "cooks will",
+                           "cooking will",
+                           "cook will"
+                        ]
+                     },
+                     {
+                        "number": 13,
+                        "hint": "After \"will\", \"am/is/are\" is \"be\".",
+                        "question": "He will ___ ten next week.",
+                        "options": [
+                           "being",
+                           "to be",
+                           "be",
+                           "is"
+                        ]
+                     },
+                     {
+                        "number": 14,
+                        "hint": "The subject comes first, then \"will\".",
+                        "question": "___ to the park after school.",
+                        "options": [
+                           "Will they go",
+                           "They will go",
+                           "They go will",
+                           "Go they will"
+                        ]
+                     },
+                     {
+                        "number": 15,
+                        "hint": "Use a simple verb after \"won't\".",
+                        "question": "She won't ___ coffee.",
+                        "options": [
+                           "drinking",
+                           "drinks",
+                           "drink",
+                           "drank"
+                        ]
+                     },
+                     {
+                        "number": 16,
+                        "hint": "Use a simple verb in a question with \"will\".",
+                        "question": "Will Anna ___ with us?",
+                        "options": [
+                           "eat",
+                           "eats",
+                           "eating",
+                           "ate"
+                        ]
+                     },
+                     {
+                        "number": 17,
+                        "hint": "\"Always\" usually goes after \"will\".",
+                        "question": "I ___ love my family.",
+                        "options": [
+                           "always to will",
+                           "love will",
+                           "always love will",
+                           "will always"
+                        ]
+                     },
+                     {
+                        "number": 18,
+                        "hint": "\"Will\" never takes \"-s\".",
+                        "question": "My father ___ a cake on Sunday.",
+                        "options": [
+                           "will makes",
+                           "wills makes",
+                           "will make",
+                           "wills make"
+                        ]
+                     },
+                     {
+                        "number": 19,
+                        "hint": "We do not use \"do\" or \"does\" with \"will\".",
+                        "question": "___ it snow tonight?",
+                        "options": [
+                           "Is will",
+                           "Do will",
+                           "Does will",
+                           "Will"
+                        ]
+                     },
+                     {
+                        "number": 20,
+                        "hint": "\"Not\" goes right after \"will\".",
+                        "question": "We ___ to the zoo today.",
+                        "options": [
+                           "will go not",
+                           "not will go",
+                           "will not go",
+                           "don't will go"
+                        ]
+                     },
+                     {
+                        "number": 21,
+                        "hint": "\"Had\" is past. Use \"have\".",
+                        "question": "We will ___ lunch at one o'clock.",
+                        "options": [
+                           "having",
+                           "have",
+                           "has",
+                           "had"
+                        ]
+                     },
+                     {
+                        "number": 22,
+                        "hint": "Make a question: move \"will\" to the start.",
+                        "question": "Make a question: \"They will buy a house.\"",
+                        "options": [
+                           "Will buy they a house?",
+                           "They will buy a house?",
+                           "Do they will buy a house?",
+                           "Will they buy a house?"
+                        ]
+                     },
+                     {
+                        "number": 23,
+                        "hint": "We do not use \"don't\" with \"will\".",
+                        "question": "Make it negative: \"It will rain.\"",
+                        "options": [
+                           "It willn't rain.",
+                           "It won't rains.",
+                           "It won't rain.",
+                           "It doesn't will rain."
+                        ]
+                     },
+                     {
+                        "number": 24,
+                        "hint": "\"Will\" comes before \"be\".",
+                        "question": "The shop ___ open on Monday.",
+                        "options": [
+                           "will is",
+                           "be will",
+                           "is will",
+                           "will be"
+                        ]
+                     },
+                     {
+                        "number": 25,
+                        "hint": "Use \"can\" as \"be able to\" after \"will\".",
+                        "question": "The baby ___ walk soon.",
+                        "options": [
+                           "will able",
+                           "will be able to",
+                           "will can",
+                           "will can to"
+                        ]
+                     },
+                     {
+                        "number": 26,
+                        "hint": "The short answer uses \"will\".",
+                        "question": "A: Will she be there? B: Yes, ___.",
+                        "options": [
+                           "will she",
+                           "she does",
+                           "she will",
+                           "she is"
+                        ]
+                     },
+                     {
+                        "number": 27,
+                        "hint": "\"Won't\" means \"will not\".",
+                        "question": "\"They won't come.\" What does it mean?",
+                        "options": [
+                           "They want not come.",
+                           "They will not come.",
+                           "They did not come.",
+                           "They do not come."
+                        ]
+                     },
+                     {
+                        "number": 28,
+                        "hint": "Order: subject + will + verb + object.",
+                        "question": "Which one is right for Jack?",
+                        "options": [
+                           "Jack will his bike ride.",
+                           "Jack his bike will ride.",
+                           "Jack will ride his bike.",
+                           "Jack ride will his bike."
+                        ]
+                     },
+                     {
+                        "number": 29,
+                        "hint": "The apostrophe (') goes between \"n\" and \"t\".",
+                        "question": "Choose the right spelling: \"Ben ___ play today.\"",
+                        "options": [
+                           "wo'nt",
+                           "won't",
+                           "wont'",
+                           "w'ont"
+                        ]
+                     },
+                     {
+                        "number": 30,
+                        "hint": "The verb comes right after \"will\".",
+                        "question": "Where does \"will\" go? \"My brother (1) wash (2) the (3) car (4).\"",
+                        "options": [
+                           "1",
+                           "2",
+                           "3",
+                           "4"
+                        ]
+                     },
+                     {
+                        "number": 31,
+                        "hint": "The mistake is \"drinks\". It must be \"drink\".",
+                        "question": "Find the right word for the mistake: \"The cat will drinks milk.\"",
+                        "options": [
+                           "drinking",
+                           "to drink",
+                           "drank",
+                           "drink"
+                        ]
+                     },
+                     {
+                        "number": 32,
+                        "hint": "Question word + will + subject + verb.",
+                        "question": "Put the words in order: \"you / when / will / home / come / ?\"",
+                        "options": [
+                           "Will when you come home?",
+                           "When will you come home?",
+                           "When you will come home?",
+                           "When come will you home?"
+                        ]
+                     },
+                     {
+                        "number": 33,
+                        "hint": "Use \"won't\", not \"doesn't\".",
+                        "question": "My dog ___ bite you.",
+                        "options": [
+                           "won't",
+                           "willn't",
+                           "doesn't will",
+                           "not will"
+                        ]
+                     },
+                     {
+                        "number": 34,
+                        "hint": "\"Will\" goes before the subject \"the children\".",
+                        "question": "___ the children sleep here?",
+                        "options": [
+                           "Are will",
+                           "Do will",
+                           "Will",
+                           "Does will"
+                        ]
+                     },
+                     {
+                        "number": 35,
+                        "hint": "Both verbs share \"will\" and stay simple.",
+                        "question": "I will get up and ___ my teeth.",
+                        "options": [
+                           "brush",
+                           "brushed",
+                           "brushes",
+                           "brushing"
+                        ]
+                     },
+                     {
+                        "number": 36,
+                        "hint": "\"I think\" is first, then subject + will + verb.",
+                        "question": "I think ___ this film.",
+                        "options": [
+                           "will you like",
+                           "you like will",
+                           "you will like",
+                           "like you will"
+                        ]
+                     },
+                     {
+                        "number": 37,
+                        "hint": "A simple verb follows \"will\".",
+                        "question": "Which word can NOT go here? \"They will ___ TV.\"",
+                        "options": [
+                           "buy",
+                           "watching",
+                           "see",
+                           "watch"
+                        ]
+                     },
+                     {
+                        "number": 38,
+                        "hint": "No \"to\" after \"won't\".",
+                        "question": "I won't ___ my keys again.",
+                        "options": [
+                           "lost",
+                           "losing",
+                           "to lose",
+                           "lose"
+                        ]
+                     },
+                     {
+                        "number": 39,
+                        "hint": "\"How old\" + will + subject + be.",
+                        "question": "How old ___ next year?",
+                        "options": [
+                           "will be you",
+                           "will you be",
+                           "you will be",
+                           "do you will be"
+                        ]
+                     },
+                     {
+                        "number": 40,
+                        "hint": "\"Will\" comes after the two names.",
+                        "question": "Peter and Maria ___ English next year.",
+                        "options": [
+                           "will study",
+                           "will they study",
+                           "study will",
+                           "studying will"
+                        ]
+                     },
+                     {
+                        "number": 41,
+                        "hint": "The question word is the subject, so no \"do\".",
+                        "question": "Who ___ me with this bag?",
+                        "options": [
+                           "does will help",
+                           "will help",
+                           "help will",
+                           "will helps"
+                        ]
+                     },
+                     {
+                        "number": 42,
+                        "hint": "The time word can go at the end.",
+                        "question": "Choose the right sentence.",
+                        "options": [
+                           "We tomorrow see will you.",
+                           "We see you will tomorrow.",
+                           "We will see you tomorrow.",
+                           "We see will you tomorrow."
+                        ]
+                     },
+                     {
+                        "number": 43,
+                        "hint": "\"Won't\" + be.",
+                        "question": "The test ___ difficult.",
+                        "options": [
+                           "willn't be",
+                           "not will be",
+                           "won't is",
+                           "won't be"
+                        ]
+                     },
+                     {
+                        "number": 44,
+                        "hint": "\"There will be\" is the future of \"there is\".",
+                        "question": "There ___ a party on Friday.",
+                        "options": [
+                           "will being",
+                           "will is",
+                           "will be",
+                           "will has"
+                        ]
+                     },
+                     {
+                        "number": 45,
+                        "hint": "Order: subject + won't + verb.",
+                        "question": "Put the words in order: \"won't / TV / watch / I\"",
+                        "options": [
+                           "I watch TV won't.",
+                           "I won't watch TV.",
+                           "Won't I watch TV.",
+                           "I watch won't TV."
+                        ]
+                     },
+                     {
+                        "number": 46,
+                        "hint": "The time word can go first: Tomorrow + subject + will + verb.",
+                        "question": "Tomorrow ___ early.",
+                        "options": [
+                           "will I get up",
+                           "I get will up",
+                           "I will get up",
+                           "get I will up"
+                        ]
+                     },
+                     {
+                        "number": 47,
+                        "hint": "Use a simple verb after \"will\".",
+                        "question": "A: What will Anna do? B: She ___ a book.",
+                        "options": [
+                           "will read",
+                           "will to read",
+                           "will reading",
+                           "will reads"
+                        ]
+                     },
+                     {
+                        "number": 48,
+                        "hint": "Will + there + be?",
+                        "question": "___ a test on Monday?",
+                        "options": [
+                           "Does there will be",
+                           "There will be",
+                           "Will there be",
+                           "Will be there"
+                        ]
+                     },
+                     {
+                        "number": 49,
+                        "hint": "\"Never\" goes between \"will\" and the verb.",
+                        "question": "He ___ forget your birthday.",
+                        "options": [
+                           "never to will",
+                           "forget will",
+                           "never forget will",
+                           "will never"
+                        ]
+                     },
+                     {
+                        "number": 50,
+                        "hint": "\"Wrote\" is past. Use \"write\".",
+                        "question": "Which sentence about Sam is correct?",
+                        "options": [
+                           "Sam will writes a letter.",
+                           "Sam will write a letter.",
+                           "Sam will writing a letter.",
+                           "Sam will wrote a letter."
+                        ]
+                     },
+                     {
+                        "number": 51,
+                        "hint": "The short \"no\" answer is \"won't\".",
+                        "question": "A: Will it be hot? B: No, ___.",
+                        "options": [
+                           "it won't",
+                           "it doesn't",
+                           "won't it",
+                           "it isn't"
+                        ]
+                     },
+                     {
+                        "number": 52,
+                        "hint": "The mistake is \"willn't\". It must be \"won't\".",
+                        "question": "Which sentence is wrong?",
+                        "options": [
+                           "Amy won't dance.",
+                           "Amy willn't dance.",
+                           "Amy will not dance.",
+                           "Amy will dance."
+                        ]
+                     },
+                     {
+                        "number": 53,
+                        "hint": "\"Swimming\" needs to be \"swim\".",
+                        "question": "Which sentence is wrong?",
+                        "options": [
+                           "I will swim today.",
+                           "Lisa will swim today.",
+                           "They will swim today.",
+                           "Ben will swimming today."
+                        ]
+                     },
+                     {
+                        "number": 54,
+                        "hint": "\"What time\" + will + subject + verb.",
+                        "question": "What time ___?",
+                        "options": [
+                           "does the film will start",
+                           "the film will start",
+                           "will the film start",
+                           "will start the film"
+                        ]
+                     },
+                     {
+                        "number": 55,
+                        "hint": "The verb \"give\" follows \"will\".",
+                        "question": "Dad ___ me a present.",
+                        "options": [
+                           "gives will",
+                           "will give",
+                           "give will",
+                           "will to give"
+                        ]
+                     },
+                     {
+                        "number": 56,
+                        "hint": "\"Won't\" is the same for all people.",
+                        "question": "He ___ his room.",
+                        "options": [
+                           "don'ts will clean",
+                           "willn't clean",
+                           "won't cleans",
+                           "won't clean"
+                        ]
+                     },
+                     {
+                        "number": 57,
+                        "hint": "No \"-s\" after \"will\".",
+                        "question": "Make it future: \"He eats an apple.\"",
+                        "options": [
+                           "He will eating an apple.",
+                           "He will eat an apple.",
+                           "He will eats an apple.",
+                           "He wills eat an apple."
+                        ]
+                     },
+                     {
+                        "number": 58,
+                        "hint": "The answer \"No\" uses \"won't\".",
+                        "question": "A: Will you tell Mom? B: No, I ___.",
+                        "options": [
+                           "won't",
+                           "willn't",
+                           "don't",
+                           "am not"
+                        ]
+                     },
+                     {
+                        "number": 59,
+                        "hint": "Use \"be\" after the subject.",
+                        "question": "Will your brother ___ at home?",
+                        "options": [
+                           "been",
+                           "is",
+                           "being",
+                           "be"
+                        ]
+                     },
+                     {
+                        "number": 60,
+                        "hint": "Order: subject + will + verb.",
+                        "question": "Which sentence is wrong?",
+                        "options": [
+                           "The bus come will soon.",
+                           "Soon the taxi will come.",
+                           "The train will come soon.",
+                           "The bus will come soon."
+                        ]
+                     },
+                     {
+                        "number": 61,
+                        "hint": "The long form is two words: \"will not\".",
+                        "question": "What is the long form of \"I won't go\"?",
+                        "options": [
+                           "I want not go.",
+                           "I was not go.",
+                           "I do not go.",
+                           "I will not go."
+                        ]
+                     },
+                     {
+                        "number": 62,
+                        "hint": "Will + I + verb?",
+                        "question": "Which question is correct?",
+                        "options": [
+                           "I will see you again?",
+                           "Will see I you again?",
+                           "Will I see you again?",
+                           "Do I will see you again?"
+                        ]
+                     },
+                     {
+                        "number": 63,
+                        "hint": "\"Will\" is the second part of the sentence here.",
+                        "question": "Put the words in order: \"will / a / Kate / teacher / be\"",
+                        "options": [
+                           "Will be Kate a teacher.",
+                           "Kate a teacher will be.",
+                           "Kate be will a teacher.",
+                           "Kate will be a teacher."
+                        ]
+                     },
+                     {
+                        "number": 64,
+                        "hint": "\"Am\" changes to \"be\" after \"will\".",
+                        "question": "I ___ at home tomorrow.",
+                        "options": [
+                           "will be",
+                           "will to be",
+                           "will being",
+                           "will am"
+                        ]
+                     },
+                     {
+                        "number": 65,
+                        "hint": "\"Why\" + will + subject + verb.",
+                        "question": "Why ___ late?",
+                        "options": [
+                           "will be she",
+                           "does she will be",
+                           "she will be",
+                           "will she be"
+                        ]
+                     },
+                     {
+                        "number": 66,
+                        "hint": "Use a simple verb after \"will\".",
+                        "question": "My friends will ___ to my house.",
+                        "options": [
+                           "come",
+                           "comes",
+                           "came",
+                           "coming"
+                        ]
+                     },
+                     {
+                        "number": 67,
+                        "hint": "Use one negative word after \"will\".",
+                        "question": "There ___ any school tomorrow.",
+                        "options": [
+                           "don't will be",
+                           "won't is",
+                           "won't not be",
+                           "won't be"
+                        ]
+                     },
+                     {
+                        "number": 68,
+                        "hint": "\"Will\" comes before \"take\".",
+                        "question": "The children ___ the bus.",
+                        "options": [
+                           "takes will",
+                           "will take",
+                           "taking will",
+                           "take will"
+                        ]
+                     },
+                     {
+                        "number": 69,
+                        "hint": "\"Will\" goes first; \"open\" stays simple.",
+                        "question": "It's hot. ___ the window, please?",
+                        "options": [
+                           "You will open",
+                           "Will you opens",
+                           "Will open you",
+                           "Will you open"
+                        ]
+                     },
+                     {
+                        "number": 70,
+                        "hint": "\"'ll not\" also means \"will not\".",
+                        "question": "Which sentence is correct?",
+                        "options": [
+                           "I'll not forget.",
+                           "I not'll forget.",
+                           "I don't'll forget.",
+                           "I'll forget not will."
+                        ]
+                     },
+                     {
+                        "number": 71,
+                        "hint": "\"Bought\" is past. Use \"buy\".",
+                        "question": "Dad will ___ a new car next year.",
+                        "options": [
+                           "buying",
+                           "buy",
+                           "bought",
+                           "buys"
+                        ]
+                     },
+                     {
+                        "number": 72,
+                        "hint": "\"Also\" goes between \"will\" and the verb.",
+                        "question": "She will sing, and she ___ dance.",
+                        "options": [
+                           "also dancing will",
+                           "also to will",
+                           "will also",
+                           "dance will"
+                        ]
+                     },
+                     {
+                        "number": 73,
+                        "hint": "Use a simple verb after \"not\".",
+                        "question": "The store will not ___ on Sunday.",
+                        "options": [
+                           "opens",
+                           "open",
+                           "opening",
+                           "opened"
+                        ]
+                     },
+                     {
+                        "number": 74,
+                        "hint": "No \"to\" in the question.",
+                        "question": "Will we ___ our grandma on Friday?",
+                        "options": [
+                           "visited",
+                           "visiting",
+                           "visit",
+                           "to visit"
+                        ]
+                     },
+                     {
+                        "number": 75,
+                        "hint": "The long subject stays before \"will\".",
+                        "question": "My best friend ___ me on Saturday.",
+                        "options": [
+                           "visit will",
+                           "will visit",
+                           "visits will",
+                           "will visiting"
+                        ]
+                     },
+                     {
+                        "number": 76,
+                        "hint": "\"'ll\" is short for \"will\", so use a simple verb.",
+                        "question": "It's cold. I'll ___ the window.",
+                        "options": [
+                           "to close",
+                           "closes",
+                           "closing",
+                           "close"
+                        ]
+                     },
+                     {
+                        "number": 77,
+                        "hint": "The mistake: \"will\" must be before \"Sam\".",
+                        "question": "Which question is wrong?",
+                        "options": [
+                           "Will Sam drive to work?",
+                           "When will Sam drive?",
+                           "Sam will drive to work?",
+                           "Where will Sam drive?"
+                        ]
+                     },
+                     {
+                        "number": 78,
+                        "hint": "\"Won't\" + have.",
+                        "question": "She ___ time for breakfast.",
+                        "options": [
+                           "won't have",
+                           "won't has",
+                           "doesn't will have",
+                           "not will have"
+                        ]
+                     },
+                     {
+                        "number": 79,
+                        "hint": "\"Will\" goes after the subject \"it\".",
+                        "question": "Put on your coat. ___ cold.",
+                        "options": [
+                           "Will be it",
+                           "It will be",
+                           "It be will",
+                           "Be it will"
+                        ]
+                     },
+                     {
+                        "number": 80,
+                        "hint": "No \"to\" after \"will\".",
+                        "question": "Where is the mistake? \"We will to visit Grandma.\"",
+                        "options": [
+                           "visit",
+                           "Grandma",
+                           "to",
+                           "We"
+                        ]
+                     },
+                     {
+                        "number": 81,
+                        "hint": "\"How many\" + noun + will + subject + verb.",
+                        "question": "How many apples ___?",
+                        "options": [
+                           "will buy you",
+                           "do you will buy",
+                           "you will buy",
+                           "will you buy"
+                        ]
+                     },
+                     {
+                        "number": 82,
+                        "hint": "\"Will\" comes before the verb in both parts.",
+                        "question": "Which sentence is correct?",
+                        "options": [
+                           "I will cook, and you will clean.",
+                           "I cook will, and you clean will.",
+                           "I cook will, and you will clean.",
+                           "I will cook, and you clean will."
+                        ]
+                     },
+                     {
+                        "number": 83,
+                        "hint": "\"Will\" is the same for all people.",
+                        "question": "Which words are right for both \"I\" and \"he\"?",
+                        "options": [
+                           "will sings",
+                           "will singing",
+                           "will sing",
+                           "wills sing"
+                        ]
+                     },
+                     {
+                        "number": 84,
+                        "hint": "\"Will never\" is negative, so no \"not\".",
+                        "question": "I will ___ eat that again!",
+                        "options": [
+                           "no",
+                           "not never",
+                           "don't",
+                           "never"
+                        ]
+                     },
+                     {
+                        "number": 85,
+                        "hint": "Ask with \"What will ... do?\"",
+                        "question": "A: ___ tonight? B: I will read.",
+                        "options": [
+                           "What you will do",
+                           "What will do you",
+                           "What will you do",
+                           "What do you will do"
+                        ]
+                     },
+                     {
+                        "number": 86,
+                        "hint": "\"Rains\" loses the \"-s\" after \"will\".",
+                        "question": "Look at the sky! I think it will ___ later.",
+                        "options": [
+                           "rained",
+                           "rains",
+                           "raining",
+                           "rain"
+                        ]
+                     },
+                     {
+                        "number": 87,
+                        "hint": "\"Won't\" comes before the verb.",
+                        "question": "Don't worry. You ___ fall.",
+                        "options": [
+                           "won't",
+                           "fall won't",
+                           "willn't",
+                           "don't will"
+                        ]
+                     },
+                     {
+                        "number": 88,
+                        "hint": "Subject + will + verb.",
+                        "question": "A: I'm hungry. B: ___ you a sandwich.",
+                        "options": [
+                           "I make will",
+                           "I will make",
+                           "Make will I",
+                           "Will make I"
+                        ]
+                     },
+                     {
+                        "number": 89,
+                        "hint": "Will + subject + have.",
+                        "question": "___ a dog in your new house?",
+                        "options": [
+                           "Have will you",
+                           "Will you has",
+                           "Will you have",
+                           "You will have"
+                        ]
+                     },
+                     {
+                        "number": 90,
+                        "hint": "\"Probably\" goes after \"will\".",
+                        "question": "They ___ stay at home.",
+                        "options": [
+                           "will probably",
+                           "stay will",
+                           "probably stay will",
+                           "probably to will"
+                        ]
+                     },
+                     {
+                        "number": 91,
+                        "hint": "\"Has\" changes to \"have\" after \"will\".",
+                        "question": "My sister will ___ a baby in May.",
+                        "options": [
+                           "had",
+                           "has",
+                           "having",
+                           "have"
+                        ]
+                     },
+                     {
+                        "number": 92,
+                        "hint": "Both parts need a simple verb.",
+                        "question": "He will read, but he ___.",
+                        "options": [
+                           "not will write",
+                           "won't write",
+                           "won't writes",
+                           "willn't write"
+                        ]
+                     },
+                     {
+                        "number": 93,
+                        "hint": "\"Who\" + will + subject + meet.",
+                        "question": "Who ___ at the station?",
+                        "options": [
+                           "will Tom meet",
+                           "will meet Tom will",
+                           "Tom will meet",
+                           "does Tom will meet"
+                        ]
+                     },
+                     {
+                        "number": 94,
+                        "hint": "\"After school\" is the time; then subject + will + verb.",
+                        "question": "Choose the right sentence about homework.",
+                        "options": [
+                           "After school, I will my homework do.",
+                           "After school, I do will my homework.",
+                           "After school, will I do my homework.",
+                           "After school, I will do my homework."
+                        ]
+                     },
+                     {
+                        "number": 95,
+                        "hint": "Use \"won't\" for a future \"no\".",
+                        "question": "Choose the right negative of \"We will be there.\"",
+                        "options": [
+                           "We won't be there.",
+                           "We be won't there.",
+                           "We willn't be there.",
+                           "We don't will be there."
+                        ]
+                     },
+                     {
+                        "number": 96,
+                        "hint": "Use \"be\" before the \"-ing\" word.",
+                        "question": "At nine o'clock tonight, I will ___ sleeping.",
+                        "options": [
+                           "being",
+                           "be",
+                           "is",
+                           "am"
+                        ]
+                     },
+                     {
+                        "number": 97,
+                        "hint": "\"Will\" moves before \"your parents\".",
+                        "question": "Make a question: \"Your parents will like it.\"",
+                        "options": [
+                           "Will your parents like it?",
+                           "Do your parents will like it?",
+                           "Will like your parents it?",
+                           "Your parents like will it?"
+                        ]
+                     },
+                     {
+                        "number": 98,
+                        "hint": "\"Won't\" + simple verb \"stop\".",
+                        "question": "The baby is sad. He ___ crying.",
+                        "options": [
+                           "won't stopping",
+                           "doesn't will stop",
+                           "won't stop",
+                           "won't stops"
+                        ]
+                     },
+                     {
+                        "number": 99,
+                        "hint": "\"'ll\" joins the subject and goes before the verb.",
+                        "question": "Choose the right short form.",
+                        "options": [
+                           "She'll drive to work.",
+                           "She drive'll to work.",
+                           "'ll She drive to work.",
+                           "She drive to'll work."
+                        ]
+                     },
+                     {
+                        "number": 100,
+                        "hint": "After \"will\", use \"be\" with \"happy\".",
+                        "question": "Mom will ___ happy with the flowers.",
+                        "options": [
+                           "been",
+                           "is",
+                           "are",
+                           "be"
+                        ]
+                     }
+                  ],
                   
-                  "keys": {}
+                  "keys": {
+                     "1": "won't",
+                     "2": "play",
+                     "3": "I will call you.",
+                     "4": "Will you",
+                     "5": "go",
+                     "6": "won't be",
+                     "7": "Will he play today?",
+                     "8": "We will play tennis.",
+                     "9": "help",
+                     "10": "He will not eat fish.",
+                     "11": "will you go",
+                     "12": "will cook",
+                     "13": "be",
+                     "14": "They will go",
+                     "15": "drink",
+                     "16": "eat",
+                     "17": "will always",
+                     "18": "will make",
+                     "19": "Will",
+                     "20": "will not go",
+                     "21": "have",
+                     "22": "Will they buy a house?",
+                     "23": "It won't rain.",
+                     "24": "will be",
+                     "25": "will be able to",
+                     "26": "she will",
+                     "27": "They will not come.",
+                     "28": "Jack will ride his bike.",
+                     "29": "won't",
+                     "30": "1",
+                     "31": "drink",
+                     "32": "When will you come home?",
+                     "33": "won't",
+                     "34": "Will",
+                     "35": "brush",
+                     "36": "you will like",
+                     "37": "watching",
+                     "38": "lose",
+                     "39": "will you be",
+                     "40": "will study",
+                     "41": "will help",
+                     "42": "We will see you tomorrow.",
+                     "43": "won't be",
+                     "44": "will be",
+                     "45": "I won't watch TV.",
+                     "46": "I will get up",
+                     "47": "will read",
+                     "48": "Will there be",
+                     "49": "will never",
+                     "50": "Sam will write a letter.",
+                     "51": "it won't",
+                     "52": "Amy willn't dance.",
+                     "53": "Ben will swimming today.",
+                     "54": "will the film start",
+                     "55": "will give",
+                     "56": "won't clean",
+                     "57": "He will eat an apple.",
+                     "58": "won't",
+                     "59": "be",
+                     "60": "The bus come will soon.",
+                     "61": "I will not go.",
+                     "62": "Will I see you again?",
+                     "63": "Kate will be a teacher.",
+                     "64": "will be",
+                     "65": "will she be",
+                     "66": "come",
+                     "67": "won't be",
+                     "68": "will take",
+                     "69": "Will you open",
+                     "70": "I'll not forget.",
+                     "71": "buy",
+                     "72": "will also",
+                     "73": "open",
+                     "74": "visit",
+                     "75": "will visit",
+                     "76": "close",
+                     "77": "Sam will drive to work?",
+                     "78": "won't have",
+                     "79": "It will be",
+                     "80": "to",
+                     "81": "will you buy",
+                     "82": "I will cook, and you will clean.",
+                     "83": "will sing",
+                     "84": "never",
+                     "85": "What will you do",
+                     "86": "rain",
+                     "87": "won't",
+                     "88": "I will make",
+                     "89": "Will you have",
+                     "90": "will probably",
+                     "91": "have",
+                     "92": "won't write",
+                     "93": "will Tom meet",
+                     "94": "After school, I will do my homework.",
+                     "95": "We won't be there.",
+                     "96": "be",
+                     "97": "Will your parents like it?",
+                     "98": "won't stop",
+                     "99": "She'll drive to work.",
+                     "100": "be"
+                  }
                }
             }
          },
@@ -16366,14 +17567,1216 @@
             "theme": 3,
             "quizNumber":  21,
             "quizTitle": "Dive in Future",
-            "featuring": "All Future Types",
+            "featuring": "Will vs Present Simple vs Present Continuous for Future",
             "quizLabel": "A1",
             "quizLevel": "Elementary",
             "quizData": {
                "multi": {
-                  "questions": [],
+                  "questions": [
+                     {
+                        "number": 1,
+                        "hint": "Which words show a weak idea about time?",
+                        "question": "Perhaps we will get a dog ___.",
+                        "options": [
+                           "an hour ago",
+                           "last week",
+                           "yesterday",
+                           "one of these days"
+                        ]
+                     },
+                     {
+                        "number": 2,
+                        "hint": "A cinema time is a public plan.",
+                        "question": "The cinema website says the film ___ at 7:30 tonight.",
+                        "options": [
+                           "starts",
+                           "is starting",
+                           "will start",
+                           "start"
+                        ]
+                     },
+                     {
+                        "number": 3,
+                        "hint": "\"I hope\" and \"I think\" show a guess.",
+                        "question": "I hope you ___ your new school.",
+                        "options": [
+                           "are liking",
+                           "likes",
+                           "is liking",
+                           "will like"
+                        ]
+                     },
+                     {
+                        "number": 4,
+                        "hint": "The shop man is waiting for them at that time.",
+                        "question": "The shop man knows the time. She ___ him at 9:30 tomorrow.",
+                        "options": [
+                           "meet",
+                           "meets",
+                           "is meeting",
+                           "will meet"
+                        ]
+                     },
+                     {
+                        "number": 5,
+                        "hint": "A school day is fixed for everyone.",
+                        "question": "The new school year ___ on Monday, September 5.",
+                        "options": [
+                           "will start",
+                           "is starting",
+                           "start",
+                           "starts"
+                        ]
+                     },
+                     {
+                        "number": 6,
+                        "hint": "It is in her own diary.",
+                        "question": "Look at my diary: I ___ English with Lucy at 6:00 this evening.",
+                        "options": [
+                           "am studying",
+                           "studies",
+                           "will study",
+                           "study"
+                        ]
+                     },
+                     {
+                        "number": 7,
+                        "hint": "Shop hours are exact.",
+                        "question": "The sign says the shop closes ___.",
+                        "options": [
+                           "some day",
+                           "at 7:00 this evening",
+                           "one of these years",
+                           "last night"
+                        ]
+                     },
+                     {
+                        "number": 8,
+                        "hint": "A promise uses \"will\".",
+                        "question": "Goodbye! I promise we ___ back again.",
+                        "options": [
+                           "comes",
+                           "come",
+                           "will come",
+                           "are coming"
+                        ]
+                     },
+                     {
+                        "number": 9,
+                        "hint": "A TV program has a fixed time.",
+                        "question": "The news ___ at 9:00 tonight, like every night.",
+                        "options": [
+                           "is beginning",
+                           "begins",
+                           "begin",
+                           "will begin"
+                        ]
+                     },
+                     {
+                        "number": 10,
+                        "hint": "A lesson with a set time is a personal plan.",
+                        "question": "I am busy this afternoon. My teacher ___ to my house at 4:30 today.",
+                        "options": [
+                           "come",
+                           "will come",
+                           "is coming",
+                           "comes"
+                        ]
+                     },
+                     {
+                        "number": 11,
+                        "hint": "A quick decision uses \"will\".",
+                        "question": "A: We have no bread. B: Oh! I ___ some.",
+                        "options": [
+                           "will buy",
+                           "buy",
+                           "buys",
+                           "am buying"
+                        ]
+                     },
+                     {
+                        "number": 12,
+                        "hint": "A public plan has an exact date.",
+                        "question": "The school calendar says classes start ___.",
+                        "options": [
+                           "some time",
+                           "on September 4",
+                           "one of these days",
+                           "last month"
+                        ]
+                     },
+                     {
+                        "number": 13,
+                        "hint": "Bus times are fixed, even if it is \"my\" bus.",
+                        "question": "My bus ___ at 7:05 every weekday, so tomorrow is the same.",
+                        "options": [
+                           "will leave",
+                           "leave",
+                           "is leaving",
+                           "leaves"
+                        ]
+                     },
+                     {
+                        "number": 14,
+                        "hint": "Which sentence is right for a sure plan?",
+                        "question": "Choose the best sentence. You have the tickets for Sunday at 9:00.",
+                        "options": [
+                           "I am flying at 9:00 on Sunday.",
+                           "I flies at 9:00 on Sunday.",
+                           "I is flying at 9:00 on Sunday.",
+                           "I are flying at 9:00 on Sunday."
+                        ]
+                     },
+                     {
+                        "number": 15,
+                        "hint": "\"Maybe\" shows a weak prediction.",
+                        "question": "Maybe it ___ next week. I don't know.",
+                        "options": [
+                           "rain",
+                           "rains",
+                           "is raining",
+                           "will rain"
+                        ]
+                     },
+                     {
+                        "number": 16,
+                        "hint": "A time with friends shows an arrangement.",
+                        "question": "I am sorry, I am busy. I ___ tennis with Ben at 3:00 today.",
+                        "options": [
+                           "will play",
+                           "play",
+                           "am playing",
+                           "plays"
+                        ]
+                     },
+                     {
+                        "number": 17,
+                        "hint": "It is a public time, not a personal choice.",
+                        "question": "I want to sleep, but the first bus ___ at 6:00. That is the city timetable.",
+                        "options": [
+                           "will leave",
+                           "leaves",
+                           "leave",
+                           "is leaving"
+                        ]
+                     },
+                     {
+                        "number": 18,
+                        "hint": "\"Maybe\" means the meeting is not arranged.",
+                        "question": "Sam does not know about it. Maybe I ___ him some time next week.",
+                        "options": [
+                           "will see",
+                           "am seeing",
+                           "sees",
+                           "see"
+                        ]
+                     },
+                     {
+                        "number": 19,
+                        "hint": "It is a personal plan, not a public timetable.",
+                        "question": "Our family has its own plan: we ___ home at 5:00 tomorrow morning.",
+                        "options": [
+                           "leaves",
+                           "are leaving",
+                           "will leave",
+                           "leave"
+                        ]
+                     },
+                     {
+                        "number": 20,
+                        "hint": "An arranged plan goes well with an exact time.",
+                        "question": "I have my ticket. I am flying to Rome ___.",
+                        "options": [
+                           "some day",
+                           "last Friday",
+                           "one of these years",
+                           "at 7:40 on Friday"
+                        ]
+                     },
+                     {
+                        "number": 21,
+                        "hint": "He has already arranged it.",
+                        "question": "Jack has the keys and the papers. He ___ his new car this afternoon.",
+                        "options": [
+                           "get",
+                           "is getting",
+                           "will get",
+                           "gets"
+                        ]
+                     },
+                     {
+                        "number": 22,
+                        "hint": "Do not guess: the timetable gives the time.",
+                        "question": "Don't ask what I think. Read the timetable: the train ___ at 12:10.",
+                        "options": [
+                           "arrive",
+                           "will arrive",
+                           "is arriving",
+                           "arrives"
+                        ]
+                     },
+                     {
+                        "number": 23,
+                        "hint": "\"Probably\" shows a guess.",
+                        "question": "He is tired. He will not go out. He probably ___ at home.",
+                        "options": [
+                           "is staying",
+                           "will stay",
+                           "stay",
+                           "are staying"
+                        ]
+                     },
+                     {
+                        "number": 24,
+                        "hint": "An arranged trip has an exact time.",
+                        "question": "Our hotel is ready. We are leaving ___.",
+                        "options": [
+                           "in a future year",
+                           "yesterday morning",
+                           "some year",
+                           "at 6:00 tomorrow morning"
+                        ]
+                     },
+                     {
+                        "number": 25,
+                        "hint": "A promise for all the future uses \"will\".",
+                        "question": "Mom, I promise I ___ a good student.",
+                        "options": [
+                           "will make",
+                           "am making",
+                           "make",
+                           "makes"
+                        ]
+                     },
+                     {
+                        "number": 26,
+                        "hint": "\"In the future\" fits a big guess.",
+                        "question": "I think cars will fly ___.",
+                        "options": [
+                           "last year",
+                           "yesterday",
+                           "two weeks ago",
+                           "in the future"
+                        ]
+                     },
+                     {
+                        "number": 27,
+                        "hint": "Plane times are public and fixed.",
+                        "question": "The sign at the airport says the plane from Rome ___ at 6:40.",
+                        "options": [
+                           "arrive",
+                           "will arrive",
+                           "arrives",
+                           "is arriving"
+                        ]
+                     },
+                     {
+                        "number": 28,
+                        "hint": "The hotel is booked.",
+                        "question": "Our hotel is ready. We ___ to the sea this Friday.",
+                        "options": [
+                           "are going",
+                           "go",
+                           "will go",
+                           "goes"
+                        ]
+                     },
+                     {
+                        "number": 29,
+                        "hint": "\"I don't know\" shows the film time is a guess.",
+                        "question": "I don't know the time. I think the film ___ late.",
+                        "options": [
+                           "is finishing",
+                           "finish",
+                           "will finish",
+                           "am finishing"
+                        ]
+                     },
+                     {
+                        "number": 30,
+                        "hint": "The food is ready and my friends say yes.",
+                        "question": "I have all the food. I ___ for six friends at 7:00 tonight.",
+                        "options": [
+                           "will cook",
+                           "cook",
+                           "cooks",
+                           "am cooking"
+                        ]
+                     },
+                     {
+                        "number": 31,
+                        "hint": "Trains follow a timetable.",
+                        "question": "Our ticket shows that the train ___ in London at 11:25.",
+                        "options": [
+                           "will arrive",
+                           "arrives",
+                           "is arriving",
+                           "arrive"
+                        ]
+                     },
+                     {
+                        "number": 32,
+                        "hint": "An arranged meeting has an exact time.",
+                        "question": "We both know the time. I am meeting Ali ___.",
+                        "options": [
+                           "last night",
+                           "in the far future",
+                           "at 3:30 this afternoon",
+                           "one of these years"
+                        ]
+                     },
+                     {
+                        "number": 33,
+                        "hint": "The library hours are public.",
+                        "question": "Read the sign: the library ___ at 10:00 on Friday.",
+                        "options": [
+                           "opens",
+                           "will open",
+                           "is opening",
+                           "open"
+                        ]
+                     },
+                     {
+                        "number": 34,
+                        "hint": "The family has arranged the day.",
+                        "question": "My aunt has her train ticket. She ___ to our house at 4:00 today.",
+                        "options": [
+                           "come",
+                           "will come",
+                           "comes",
+                           "is coming"
+                        ]
+                     },
+                     {
+                        "number": 35,
+                        "hint": "Which sentence is a promise?",
+                        "question": "Choose the best sentence for a promise to Dad.",
+                        "options": [
+                           "I will clean my room.",
+                           "I cleans my room.",
+                           "I is cleaning my room.",
+                           "I are cleaning my room."
+                        ]
+                     },
+                     {
+                        "number": 36,
+                        "hint": "A guess about far time uses \"will\".",
+                        "question": "I think people ___ on the moon one day.",
+                        "options": [
+                           "live",
+                           "are living",
+                           "will live",
+                           "lives"
+                        ]
+                     },
+                     {
+                        "number": 37,
+                        "hint": "A public match has a fixed time.",
+                        "question": "It is on the city website: the big football match ___ at 4:00 on Saturday.",
+                        "options": [
+                           "will begin",
+                           "begins",
+                           "begin",
+                           "is beginning"
+                        ]
+                     },
+                     {
+                        "number": 38,
+                        "hint": "\"I'm sure\" here is an opinion, not an arranged plan.",
+                        "question": "I'm sure you ___ this book when you read it some day.",
+                        "options": [
+                           "are loving",
+                           "loves",
+                           "will love",
+                           "love"
+                        ]
+                     },
+                     {
+                        "number": 39,
+                        "hint": "The work plan is arranged.",
+                        "question": "I have a new job. I ___ my first day at 8:00 next Monday.",
+                        "options": [
+                           "will have",
+                           "has",
+                           "have",
+                           "am having"
+                        ]
+                     },
+                     {
+                        "number": 40,
+                        "hint": "A weak guess goes well with an unclear time.",
+                        "question": "Maybe people will live in the sea ___.",
+                        "options": [
+                           "last year",
+                           "one day",
+                           "two days ago",
+                           "yesterday"
+                        ]
+                     },
+                     {
+                        "number": 41,
+                        "hint": "Flight times are on the airline list.",
+                        "question": "Flight 20 ___ at 5:55 tomorrow. It is on the airport list.",
+                        "options": [
+                           "leaves",
+                           "is leaving",
+                           "leave",
+                           "will leave"
+                        ]
+                     },
+                     {
+                        "number": 42,
+                        "hint": "A promise uses \"will\".",
+                        "question": "I promise I ___ you with your homework.",
+                        "options": [
+                           "helps",
+                           "am helping",
+                           "help",
+                           "will help"
+                        ]
+                     },
+                     {
+                        "number": 43,
+                        "hint": "A party with cards has an exact day and time.",
+                        "question": "My friends have the cards. I am having a party ___.",
+                        "options": [
+                           "at 5:00 on Saturday",
+                           "in the far future",
+                           "one of these years",
+                           "last Saturday"
+                        ]
+                     },
+                     {
+                        "number": 44,
+                        "hint": "It looks like the future, but it is already arranged.",
+                        "question": "Don't worry about Friday. The man says yes: he ___ us move at 9:00.",
+                        "options": [
+                           "help",
+                           "will help",
+                           "helps",
+                           "is helping"
+                        ]
+                     },
+                     {
+                        "number": 45,
+                        "hint": "A train time on a timetable is a public plan.",
+                        "question": "Look at the timetable. The train to Paris ___ at 9:15.",
+                        "options": [
+                           "will leave",
+                           "is leaving",
+                           "leaves",
+                           "leave"
+                        ]
+                     },
+                     {
+                        "number": 46,
+                        "hint": "An offer uses \"will\".",
+                        "question": "You are hungry. Sit down, and I ___ something for you.",
+                        "options": [
+                           "am cooking",
+                           "cooks",
+                           "cook",
+                           "will cook"
+                        ]
+                     },
+                     {
+                        "number": 47,
+                        "hint": "Which sentence shows a public fixed time?",
+                        "question": "Choose the best sentence. You are reading the train timetable.",
+                        "options": [
+                           "The train leaves at 10:05.",
+                           "The train leave at 10:05.",
+                           "The train are leaving at 10:05.",
+                           "The train am leaving at 10:05."
+                        ]
+                     },
+                     {
+                        "number": 48,
+                        "hint": "The team has arranged its own game.",
+                        "question": "We have our bags in the car. We ___ a match with our friends at 10:00.",
+                        "options": [
+                           "plays",
+                           "are playing",
+                           "play",
+                           "will play"
+                        ]
+                     },
+                     {
+                        "number": 49,
+                        "hint": "A film time at a cinema is exact.",
+                        "question": "The cinema paper says the film starts ___.",
+                        "options": [
+                           "in the far future",
+                           "last evening",
+                           "at 6:45",
+                           "one of these days"
+                        ]
+                     },
+                     {
+                        "number": 50,
+                        "hint": "\"I guess\" shows a weak prediction.",
+                        "question": "I guess my sister ___ a doctor's job some day.",
+                        "options": [
+                           "will get",
+                           "is getting",
+                           "gets",
+                           "get"
+                        ]
+                     },
+                     {
+                        "number": 51,
+                        "hint": "A booked room shows a sure plan.",
+                        "question": "She has a room at the City Hotel. She ___ there this weekend.",
+                        "options": [
+                           "stay",
+                           "is staying",
+                           "will stay",
+                           "stays"
+                        ]
+                     },
+                     {
+                        "number": 52,
+                        "hint": "A concert on a poster is a public plan.",
+                        "question": "The poster says the concert ___ at 8:00 on Friday.",
+                        "options": [
+                           "will start",
+                           "start",
+                           "is starting",
+                           "starts"
+                        ]
+                     },
+                     {
+                        "number": 53,
+                        "hint": "Which sentence is right for an unsure shop time?",
+                        "question": "Choose the best sentence. You are not sure about the shop time.",
+                        "options": [
+                           "I think the shop open at 9:00.",
+                           "I think the shop are opening at 9:00.",
+                           "I think the shop will open at 9:00.",
+                           "I think the shop am opening at 9:00."
+                        ]
+                     },
+                     {
+                        "number": 54,
+                        "hint": "The invitations are ready, so the plan is sure.",
+                        "question": "The cake and the cards are ready. I ___ a party at 6:00 on Saturday.",
+                        "options": [
+                           "am having",
+                           "will have",
+                           "has",
+                           "have"
+                        ]
+                     },
+                     {
+                        "number": 55,
+                        "hint": "This is an idea about the far future.",
+                        "question": "In the future, many people ___ at home.",
+                        "options": [
+                           "are working",
+                           "works",
+                           "will work",
+                           "work"
+                        ]
+                     },
+                     {
+                        "number": 56,
+                        "hint": "The course dates are public and fixed.",
+                        "question": "The website says the summer course ___ on July 3.",
+                        "options": [
+                           "begins",
+                           "will begin",
+                           "begin",
+                           "is beginning"
+                        ]
+                     },
+                     {
+                        "number": 57,
+                        "hint": "Which sentence shows a weak prediction?",
+                        "question": "Choose the best sentence. You do not know, you only guess.",
+                        "options": [
+                           "Maybe it be cold next month.",
+                           "Maybe it are being cold next month.",
+                           "Maybe it will be cold next month.",
+                           "Maybe it am cold next month."
+                        ]
+                     },
+                     {
+                        "number": 58,
+                        "hint": "Two friends agreed on a time.",
+                        "question": "Sara and I have a plan. We ___ at the cafe at 5:00 this afternoon.",
+                        "options": [
+                           "are meeting",
+                           "will meet",
+                           "meet",
+                           "meets"
+                        ]
+                     },
+                     {
+                        "number": 59,
+                        "hint": "A class time on the timetable is fixed.",
+                        "question": "The timetable on the wall says our art class ___ at 1:00 tomorrow.",
+                        "options": [
+                           "will finish",
+                           "finishes",
+                           "is finishing",
+                           "finish"
+                        ]
+                     },
+                     {
+                        "number": 60,
+                        "hint": "It is only a guess about a match.",
+                        "question": "I don't know, but I think our team ___.",
+                        "options": [
+                           "win",
+                           "is winning",
+                           "will win",
+                           "wins"
+                        ]
+                     },
+                     {
+                        "number": 61,
+                        "hint": "The friends have a day and time.",
+                        "question": "Kate and I have a time. We ___ a film at 8:00 tonight.",
+                        "options": [
+                           "are seeing",
+                           "will see",
+                           "sees",
+                           "see"
+                        ]
+                     },
+                     {
+                        "number": 62,
+                        "hint": "\"One day\" is good for an unclear future.",
+                        "question": "I promise I will take you to the sea ___.",
+                        "options": [
+                           "yesterday",
+                           "an hour ago",
+                           "last summer",
+                           "one day"
+                        ]
+                     },
+                     {
+                        "number": 63,
+                        "hint": "A promise uses \"will\".",
+                        "question": "Don't be sad. I promise I ___ you a new ball.",
+                        "options": [
+                           "will give",
+                           "give",
+                           "gives",
+                           "am giving"
+                        ]
+                     },
+                     {
+                        "number": 64,
+                        "hint": "Shop hours are public and fixed.",
+                        "question": "It is on the door: the new shop ___ at 8:00 tomorrow.",
+                        "options": [
+                           "is opening",
+                           "will open",
+                           "open",
+                           "opens"
+                        ]
+                     },
+                     {
+                        "number": 65,
+                        "hint": "An appointment is a sure personal plan.",
+                        "question": "Tom has an appointment. He ___ the doctor at 10:15 on Monday.",
+                        "options": [
+                           "see",
+                           "is seeing",
+                           "sees",
+                           "will see"
+                        ]
+                     },
+                     {
+                        "number": 66,
+                        "hint": "Opinion about the future uses \"will\".",
+                        "question": "Try this cake. I think you ___ it.",
+                        "options": [
+                           "will like",
+                           "like",
+                           "are liking",
+                           "likes"
+                        ]
+                     },
+                     {
+                        "number": 67,
+                        "hint": "\"I hope\" goes with an unclear time.",
+                        "question": "I hope I will have a big garden ___.",
+                        "options": [
+                           "yesterday",
+                           "a year ago",
+                           "some day",
+                           "last week"
+                        ]
+                     },
+                     {
+                        "number": 68,
+                        "hint": "This is a fixed time for all visitors.",
+                        "question": "The park rules say the gates ___ at 8:00 this evening.",
+                        "options": [
+                           "will close",
+                           "close",
+                           "closes",
+                           "are closing"
+                        ]
+                     },
+                     {
+                        "number": 69,
+                        "hint": "\"I think\" is about you, but my plan is sure.",
+                        "question": "I think you know this: I ___ Maria at 2:00 today. She knows the time.",
+                        "options": [
+                           "meet",
+                           "meets",
+                           "will meet",
+                           "am meeting"
+                        ]
+                     },
+                     {
+                        "number": 70,
+                        "hint": "The timetable gives an exact time.",
+                        "question": "Look at the timetable. The bus leaves ___.",
+                        "options": [
+                           "some day",
+                           "at 8:25",
+                           "one of these years",
+                           "yesterday"
+                        ]
+                     },
+                     {
+                        "number": 71,
+                        "hint": "A ship time is public and fixed.",
+                        "question": "The timetable says the boat ___ the city at 2:00 on Sunday.",
+                        "options": [
+                           "leave",
+                           "is leaving",
+                           "will leave",
+                           "leaves"
+                        ]
+                     },
+                     {
+                        "number": 72,
+                        "hint": "Not sure about a train time: use \"will\".",
+                        "question": "I don't have the timetable. Maybe the train ___ at about 6:00.",
+                        "options": [
+                           "is arriving",
+                           "arrive",
+                           "will arrive",
+                           "are arriving"
+                        ]
+                     },
+                     {
+                        "number": 73,
+                        "hint": "The plan is arranged between people.",
+                        "question": "Grandma knows about my plan. I ___ her at 11:00 this Sunday.",
+                        "options": [
+                           "will visit",
+                           "am visiting",
+                           "visits",
+                           "visit"
+                        ]
+                     },
+                     {
+                        "number": 74,
+                        "hint": "A museum has fixed hours for all people.",
+                        "question": "The museum always has the same hours. On Sunday it ___ at 5:00.",
+                        "options": [
+                           "close",
+                           "is closing",
+                           "closes",
+                           "will close"
+                        ]
+                     },
+                     {
+                        "number": 75,
+                        "hint": "The speaker is not sure about the school date.",
+                        "question": "I'm not sure, but maybe school ___ late in September.",
+                        "options": [
+                           "start",
+                           "will start",
+                           "is starting",
+                           "am starting"
+                        ]
+                     },
+                     {
+                        "number": 76,
+                        "hint": "\"Tonight\" with a time shows a future plan.",
+                        "question": "She has the tickets. She is seeing a concert ___.",
+                        "options": [
+                           "some year",
+                           "last night",
+                           "a week ago",
+                           "at 8:00 tonight"
+                        ]
+                     },
+                     {
+                        "number": 77,
+                        "hint": "\"Perhaps\" shows the plan is not sure.",
+                        "question": "Perhaps I ___ my uncle some day.",
+                        "options": [
+                           "visit",
+                           "will visit",
+                           "am visiting",
+                           "visits"
+                        ]
+                     },
+                     {
+                        "number": 78,
+                        "hint": "A public show has fixed times.",
+                        "question": "The zoo map says the bird show ___ at 3:00 this afternoon.",
+                        "options": [
+                           "is starting",
+                           "start",
+                           "starts",
+                           "will start"
+                        ]
+                     },
+                     {
+                        "number": 79,
+                        "hint": "\"Will\" is the clue for the unclear future words.",
+                        "question": "He is only two, but I think he will be tall ___.",
+                        "options": [
+                           "yesterday",
+                           "two years ago",
+                           "last year",
+                           "one day"
+                        ]
+                     },
+                     {
+                        "number": 80,
+                        "hint": "A personal time is already arranged.",
+                        "question": "Don't call at 7:00. We ___ dinner with the Browns then.",
+                        "options": [
+                           "has",
+                           "are having",
+                           "have",
+                           "will have"
+                        ]
+                     },
+                     {
+                        "number": 81,
+                        "hint": "An offer to help uses \"will\".",
+                        "question": "That bag looks big. I ___ it for you.",
+                        "options": [
+                           "take",
+                           "takes",
+                           "will take",
+                           "am taking"
+                        ]
+                     },
+                     {
+                        "number": 82,
+                        "hint": "The bank has fixed hours.",
+                        "question": "The bank ___ at 9:00 on Monday, as on all Mondays.",
+                        "options": [
+                           "open",
+                           "is opening",
+                           "will open",
+                           "opens"
+                        ]
+                     },
+                     {
+                        "number": 83,
+                        "hint": "Now the time is arranged.",
+                        "question": "It's all planned. My brother ___ me at 7:45 tonight.",
+                        "options": [
+                           "call",
+                           "is calling",
+                           "calls",
+                           "will call"
+                        ]
+                     },
+                     {
+                        "number": 84,
+                        "hint": "Which words are about the future and not exact?",
+                        "question": "I don't know when, but I will learn to drive ___.",
+                        "options": [
+                           "some time",
+                           "yesterday",
+                           "at 4:05 today",
+                           "last year"
+                        ]
+                     },
+                     {
+                        "number": 85,
+                        "hint": "A decision at this moment uses \"will\".",
+                        "question": "A: The phone is ringing. B: OK, I ___ it.",
+                        "options": [
+                           "gets",
+                           "am getting",
+                           "will get",
+                           "get"
+                        ]
+                     },
+                     {
+                        "number": 86,
+                        "hint": "An exam date is fixed by the school.",
+                        "question": "All students know it: the English test ___ at 9:00 on Tuesday.",
+                        "options": [
+                           "is starting",
+                           "start",
+                           "will start",
+                           "starts"
+                        ]
+                     },
+                     {
+                        "number": 87,
+                        "hint": "A lesson in a diary has an exact time.",
+                        "question": "It is in my diary. My teacher is coming ___.",
+                        "options": [
+                           "at 2:30 on Tuesday",
+                           "last Tuesday",
+                           "in the far future",
+                           "some year"
+                        ]
+                     },
+                     {
+                        "number": 88,
+                        "hint": "A time and a ticket show a sure personal plan.",
+                        "question": "I have my ticket. I ___ to Istanbul at 8:30 tomorrow morning.",
+                        "options": [
+                           "flies",
+                           "fly",
+                           "am flying",
+                           "will fly"
+                        ]
+                     },
+                     {
+                        "number": 89,
+                        "hint": "This is on the school calendar for all students.",
+                        "question": "The school calendar says classes ___ on June 20.",
+                        "options": [
+                           "finishes",
+                           "will finish",
+                           "are finishing",
+                           "finish"
+                        ]
+                     },
+                     {
+                        "number": 90,
+                        "hint": "A guess about a child's future uses \"will\".",
+                        "question": "The baby loves water. I think she ___ very well one day.",
+                        "options": [
+                           "swims",
+                           "is swimming",
+                           "will swim",
+                           "swim"
+                        ]
+                     },
+                     {
+                        "number": 91,
+                        "hint": "This is Anna's own arranged plan.",
+                        "question": "It is in Anna's diary: she ___ lunch with her boss at 1:00 tomorrow.",
+                        "options": [
+                           "eat",
+                           "is eating",
+                           "eats",
+                           "will eat"
+                        ]
+                     },
+                     {
+                        "number": 92,
+                        "hint": "Which sentence shows an arranged personal plan?",
+                        "question": "Choose the best sentence. Lucy and I have a plan.",
+                        "options": [
+                           "I am meeting Lucy at 4:00 today.",
+                           "I am meet Lucy at 4:00 today.",
+                           "I meets Lucy at 4:00 today.",
+                           "I is meeting Lucy at 4:00 today."
+                        ]
+                     },
+                     {
+                        "number": 93,
+                        "hint": "The speaker is not sure about the shop time.",
+                        "question": "I'm not sure, but I think the new shop ___ at 9:00.",
+                        "options": [
+                           "is opening",
+                           "will open",
+                           "open",
+                           "am opening"
+                        ]
+                     },
+                     {
+                        "number": 94,
+                        "hint": "A plane list gives exact times.",
+                        "question": "The airport list says the plane arrives ___.",
+                        "options": [
+                           "at 11:50 tonight",
+                           "yesterday",
+                           "one of these years",
+                           "some time"
+                        ]
+                     },
+                     {
+                        "number": 95,
+                        "hint": "Holiday dates are fixed for the school.",
+                        "question": "The school book says the spring holiday ___ on April 2.",
+                        "options": [
+                           "is beginning",
+                           "begins",
+                           "begin",
+                           "will begin"
+                        ]
+                     },
+                     {
+                        "number": 96,
+                        "hint": "The tickets show a sure plan.",
+                        "question": "My parents have two tickets. They ___ to Spain on Monday night.",
+                        "options": [
+                           "are flying",
+                           "will fly",
+                           "fly",
+                           "flies"
+                        ]
+                     },
+                     {
+                        "number": 97,
+                        "hint": "A doctor's time is exact.",
+                        "question": "Dad has an appointment. He is seeing the doctor ___.",
+                        "options": [
+                           "last Monday",
+                           "in a future year",
+                           "at 9:15 tomorrow",
+                           "some year"
+                        ]
+                     },
+                     {
+                        "number": 98,
+                        "hint": "The new house and the date are arranged.",
+                        "question": "Our boxes are ready. We ___ to our new house this Saturday morning.",
+                        "options": [
+                           "are moving",
+                           "moves",
+                           "move",
+                           "will move"
+                        ]
+                     },
+                     {
+                        "number": 99,
+                        "hint": "The supermarket hours do not change.",
+                        "question": "The supermarket ___ at 10:00 tonight. It is the same every night.",
+                        "options": [
+                           "will close",
+                           "closes",
+                           "close",
+                           "is closing"
+                        ]
+                     },
+                     {
+                        "number": 100,
+                        "hint": "Not a sure plan: there is no ticket or date.",
+                        "question": "We have no tickets yet, but maybe we ___ to Japan one year.",
+                        "options": [
+                           "are going",
+                           "go",
+                           "will go",
+                           "goes"
+                        ]
+                     }
+                  ],
                   
-                  "keys": {}
+                  "keys": {
+                     "1": "one of these days",
+                     "2": "starts",
+                     "3": "will like",
+                     "4": "is meeting",
+                     "5": "starts",
+                     "6": "am studying",
+                     "7": "at 7:00 this evening",
+                     "8": "will come",
+                     "9": "begins",
+                     "10": "is coming",
+                     "11": "will buy",
+                     "12": "on September 4",
+                     "13": "leaves",
+                     "14": "I am flying at 9:00 on Sunday.",
+                     "15": "will rain",
+                     "16": "am playing",
+                     "17": "leaves",
+                     "18": "will see",
+                     "19": "are leaving",
+                     "20": "at 7:40 on Friday",
+                     "21": "is getting",
+                     "22": "arrives",
+                     "23": "will stay",
+                     "24": "at 6:00 tomorrow morning",
+                     "25": "will make",
+                     "26": "in the future",
+                     "27": "arrives",
+                     "28": "are going",
+                     "29": "will finish",
+                     "30": "am cooking",
+                     "31": "arrives",
+                     "32": "at 3:30 this afternoon",
+                     "33": "opens",
+                     "34": "is coming",
+                     "35": "I will clean my room.",
+                     "36": "will live",
+                     "37": "begins",
+                     "38": "will love",
+                     "39": "am having",
+                     "40": "one day",
+                     "41": "leaves",
+                     "42": "will help",
+                     "43": "at 5:00 on Saturday",
+                     "44": "is helping",
+                     "45": "leaves",
+                     "46": "will cook",
+                     "47": "The train leaves at 10:05.",
+                     "48": "are playing",
+                     "49": "at 6:45",
+                     "50": "will get",
+                     "51": "is staying",
+                     "52": "starts",
+                     "53": "I think the shop will open at 9:00.",
+                     "54": "am having",
+                     "55": "will work",
+                     "56": "begins",
+                     "57": "Maybe it will be cold next month.",
+                     "58": "are meeting",
+                     "59": "finishes",
+                     "60": "will win",
+                     "61": "are seeing",
+                     "62": "one day",
+                     "63": "will give",
+                     "64": "opens",
+                     "65": "is seeing",
+                     "66": "will like",
+                     "67": "some day",
+                     "68": "close",
+                     "69": "am meeting",
+                     "70": "at 8:25",
+                     "71": "leaves",
+                     "72": "will arrive",
+                     "73": "am visiting",
+                     "74": "closes",
+                     "75": "will start",
+                     "76": "at 8:00 tonight",
+                     "77": "will visit",
+                     "78": "starts",
+                     "79": "one day",
+                     "80": "are having",
+                     "81": "will take",
+                     "82": "opens",
+                     "83": "is calling",
+                     "84": "some time",
+                     "85": "will get",
+                     "86": "starts",
+                     "87": "at 2:30 on Tuesday",
+                     "88": "am flying",
+                     "89": "finish",
+                     "90": "will swim",
+                     "91": "is eating",
+                     "92": "I am meeting Lucy at 4:00 today.",
+                     "93": "will open",
+                     "94": "at 11:50 tonight",
+                     "95": "begins",
+                     "96": "are flying",
+                     "97": "at 9:15 tomorrow",
+                     "98": "are moving",
+                     "99": "closes",
+                     "100": "will go"
+                  }
                }
             }
          },
