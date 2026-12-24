@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { getPushServiceWorker } from '@/lib/pushNotifications';
 
 export default function NotificationButton() {
   const [permission, setPermission] = useState('default');
@@ -10,38 +11,6 @@ export default function NotificationButton() {
   const [error, setError] = useState(null);
   const [status, setStatus] = useState('');
   const subscriptionAttempted = useRef(false);
-
-  const waitForServiceWorker = async () => {
-    if (!('serviceWorker' in navigator)) {
-      throw new Error('Service workers are not supported in this browser.');
-    }
-
-    let registration = await navigator.serviceWorker.getRegistration('/');
-    if (!registration) {
-      try {
-        registration = await navigator.serviceWorker.register('/sw.js');
-      } catch (err) {
-        throw new Error(`Service worker registration failed: ${err.message}`);
-      }
-    }
-
-    if (registration.active?.state === 'activated') return registration;
-
-    let timeout;
-    try {
-      return await Promise.race([
-        navigator.serviceWorker.ready,
-        new Promise((_, reject) => {
-          timeout = setTimeout(
-            () => reject(new Error('Service worker was not ready after 15 seconds. Check your connection and retry.')),
-            15000
-          );
-        }),
-      ]);
-    } finally {
-      clearTimeout(timeout);
-    }
-  };
 
   useEffect(() => {
     if (!('Notification' in window)) {
@@ -56,7 +25,7 @@ export default function NotificationButton() {
 
     setPermission(Notification.permission);
 
-    waitForServiceWorker()
+    getPushServiceWorker()
       .then((reg) => reg.pushManager.getSubscription())
       .then(async (sub) => {
         if (sub) {
@@ -139,7 +108,7 @@ export default function NotificationButton() {
     setStatus('Waiting for service worker...');
 
     try {
-      const registration = await waitForServiceWorker();
+      const registration = await getPushServiceWorker();
       const vapidKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
 
       if (!vapidKey) {

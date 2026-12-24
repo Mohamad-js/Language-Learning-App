@@ -1,12 +1,50 @@
+const PUSH_WORKER_URL = '/notification-worker.js';
+const PUSH_WORKER_SCOPE = '/notification-worker/';
+
+export async function getPushServiceWorker() {
+  if (!('serviceWorker' in navigator)) {
+    throw new Error('Service workers are not supported in this browser.');
+  }
+
+  const registration = await navigator.serviceWorker.register(PUSH_WORKER_URL, {
+    scope: PUSH_WORKER_SCOPE,
+    updateViaCache: 'none',
+  });
+  if (registration.active?.state === 'activated') return registration;
+
+  const worker = registration.installing || registration.waiting || registration.active;
+  if (!worker) throw new Error('The notification service worker did not start.');
+
+  return new Promise((resolve, reject) => {
+    const timeout = setTimeout(() => {
+      cleanup();
+      reject(new Error('The notification service worker did not activate after 15 seconds.'));
+    }, 15000);
+    const cleanup = () => {
+      clearTimeout(timeout);
+      worker.removeEventListener('statechange', onStateChange);
+    };
+    const onStateChange = () => {
+      if (worker.state === 'activated') {
+        cleanup();
+        resolve(registration);
+      } else if (worker.state === 'redundant') {
+        cleanup();
+        reject(new Error('The notification service worker could not be installed.'));
+      }
+    };
+    worker.addEventListener('statechange', onStateChange);
+    onStateChange();
+  });
+}
+
 export async function registerPush() {
   if (!('serviceWorker' in navigator)) {
     alert('Service workers are not supported.');
     return;
   }
 
-  let registration = await navigator.serviceWorker.getRegistration('/');
-  if (!registration) registration = await navigator.serviceWorker.register('/sw.js');
-  if (!registration.active) registration = await navigator.serviceWorker.ready;
+  const registration = await getPushServiceWorker();
 
   const subscription = await registration.pushManager.subscribe({
     userVisibleOnly: true,
@@ -30,9 +68,7 @@ export async function savePushSubscription() {
     throw new Error('Background notifications are not supported in this browser.');
   }
 
-  let registration = await navigator.serviceWorker.getRegistration('/');
-  if (!registration) registration = await navigator.serviceWorker.register('/sw.js');
-  if (!registration.active) registration = await navigator.serviceWorker.ready;
+  const registration = await getPushServiceWorker();
   let subscription = await registration.pushManager.getSubscription();
   if (!subscription) {
     const vapidKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
