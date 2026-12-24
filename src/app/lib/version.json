@@ -1,14 +1,12 @@
 {
-   "version": "4.19.43",
+   "version": "4.25.47",
    "titles": [
       "Notification Composer",
       "PWA Notification Navigation",
-      "Seleno Update Alerts"
    ],
    
    "updates": [
       "Added a page for composing notifications with a title, body, preview, and destination.",
       "Improved notification clicks to navigate to the selected page in the installed app when available.",
-      "Added Seleno Update push alerts. Production releases send the release notes to devices that enabled notifications."
    ]
 }
