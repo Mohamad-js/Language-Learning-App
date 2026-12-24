@@ -71,6 +71,7 @@ self.addEventListener('push', (event) => {
       body,
       icon,
       badge: '/logo-192.png',
+      ...(data.tag ? { tag: data.tag } : {}),
       data: { url },
       vibrate: [100, 50, 100],
       requireInteraction: true,

@@ -22,12 +22,13 @@ function configureWebPush() {
   );
 }
 
-function buildPayload({ title, body, icon, url }) {
+function buildPayload({ title, body, icon, url, tag }) {
   return JSON.stringify({
     title: title || 'iGhazal',
     body: body || 'A new lesson message is ready.',
     icon: icon || '/logo-192.png',
     url: url || '/',
+    ...(tag ? { tag } : {}),
   });
 }
 

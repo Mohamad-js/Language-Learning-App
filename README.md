@@ -20,7 +20,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Production Vercel builds send a `Seleno Update` push notification to saved PWA subscriptions after the build succeeds. The notification body is generated from `src/app/lib/version.json`. Update its version, titles, and update descriptions for each release.
 
-Add `PUSH_NOTIFICATION_ADMIN_KEY` to the Vercel Production environment so it is available during the build and to the running API. The Vercel runtime also needs `NEXT_PUBLIC_VAPID_PUBLIC_KEY` and `VAPID_PRIVATE_KEY` configured for push delivery. Local and preview builds skip the broadcast.
+Add `PUSH_NOTIFICATION_ADMIN_KEY` to the Vercel Production environment so it is available during the build and to the running API. The Vercel runtime also needs `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `SUPABASE_URL`, and `SUPABASE_SERVICE_ROLE_KEY` configured for push delivery and subscription lookup. Local and preview builds skip the broadcast. Broadcast errors are logged without failing deployment.
 
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 

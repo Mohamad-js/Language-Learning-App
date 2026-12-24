@@ -7,7 +7,8 @@ if (process.env.VERCEL_ENV !== 'production') {
 
 const adminKey = process.env.PUSH_NOTIFICATION_ADMIN_KEY;
 if (!adminKey) {
-  throw new Error('Set PUSH_NOTIFICATION_ADMIN_KEY in the Vercel production build environment.');
+  console.error('Seleno Update was skipped. Set PUSH_NOTIFICATION_ADMIN_KEY in the Vercel production build environment.');
+  process.exit(0);
 }
 
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL || 'ghazal-english-app.vercel.app';
@@ -17,28 +18,52 @@ const releaseNotes = versionData.titles
   .filter((note) => !note.endsWith(': '));
 const body = [`Version ${versionData.version}`, ...releaseNotes].join('\n');
 
-const response = await fetch(new URL('/api/send-notification', origin), {
-  method: 'POST',
-  headers: {
-    'Content-Type': 'application/json',
-    'x-notification-admin-key': adminKey,
-  },
-  body: JSON.stringify({
-    title: 'Seleno Update',
-    body,
-    icon: '/logo-192.png',
-    url: '/home',
-  }),
-  signal: AbortSignal.timeout(60000),
+const requestBody = JSON.stringify({
+  title: 'Seleno Update',
+  body,
+  icon: '/logo-192.png',
+  url: '/home',
+  tag: `seleno-update-${versionData.version}`,
 });
 
-const result = await response.json().catch(() => ({}));
-if (!response.ok) {
-  throw new Error(`Seleno Update broadcast failed (HTTP ${response.status}). ${result.error || `${result.failed || 0} subscription(s) failed.`}`);
-}
+for (let attempt = 1; attempt <= 3; attempt += 1) {
+  try {
+    const response = await fetch(new URL('/api/send-notification', origin), {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-notification-admin-key': adminKey,
+      },
+      body: requestBody,
+      signal: AbortSignal.timeout(30000),
+    });
+    const result = await response.json().catch(() => ({}));
 
-if (result.failed) {
-  console.warn(`Seleno Update sent to ${result.sent} of ${result.total} subscribed device(s). ${result.failed} failed.`);
-} else {
-  console.info(`Seleno Update sent to ${result.sent} of ${result.total} subscribed device(s).`);
+    if (response.ok) {
+      if (result.failed) {
+        console.warn(`Seleno Update sent to ${result.sent} of ${result.total} subscribed device(s). ${result.failed} failed.`);
+      } else {
+        console.info(`Seleno Update sent to ${result.sent} of ${result.total} subscribed device(s).`);
+      }
+      process.exit(0);
+    }
+
+    const details = result.error || `${result.failed || 0} subscription(s) failed.`;
+    if (attempt < 3 && response.status >= 500 && details === 'fetch failed') {
+      console.warn(`Subscription service temporarily unavailable. Retrying (${attempt}/3).`);
+      await new Promise((resolve) => setTimeout(resolve, 5000));
+      continue;
+    }
+
+    console.error(`Seleno Update broadcast failed (HTTP ${response.status}). ${details}`);
+    process.exit(0);
+  } catch (error) {
+    if (attempt < 3) {
+      console.warn(`Could not reach the notification service. Retrying (${attempt}/3).`);
+      await new Promise((resolve) => setTimeout(resolve, 5000));
+      continue;
+    }
+    console.error(`Seleno Update broadcast was skipped after retries. ${error.message}`);
+    process.exit(0);
+  }
 }
