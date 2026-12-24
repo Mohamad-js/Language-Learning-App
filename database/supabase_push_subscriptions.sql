@@ -8,3 +8,5 @@ create table if not exists public.push_subscriptions (
 
 create index if not exists push_subscriptions_updated_at_idx
   on public.push_subscriptions (updated_at desc);
+
+notify pgrst, 'reload schema';
