@@ -31,7 +31,10 @@ export default function WelcomeOnboarding({ onComplete }) {
    const [permissionMessage, setPermissionMessage] = useState('');
 
    useEffect(() => {
-      setIsInstalled(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true);
+      const checkInstalled = () => {
+         setIsInstalled(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true);
+      };
+      checkInstalled();
       const currentPermission = 'Notification' in window ? Notification.permission : 'unsupported';
       setPermission(currentPermission);
       setInstallHelp(installationInstructions());
@@ -52,12 +55,19 @@ export default function WelcomeOnboarding({ onComplete }) {
          setInstallPrompt(null);
          setShowInstallHelp(false);
       }
+      function onReturnToApp() {
+         if (document.visibilityState === 'visible') checkInstalled();
+      }
 
       window.addEventListener('beforeinstallprompt', onBeforeInstallPrompt);
       window.addEventListener('appinstalled', onInstalled);
+      window.addEventListener('focus', onReturnToApp);
+      document.addEventListener('visibilitychange', onReturnToApp);
       return () => {
          window.removeEventListener('beforeinstallprompt', onBeforeInstallPrompt);
          window.removeEventListener('appinstalled', onInstalled);
+         window.removeEventListener('focus', onReturnToApp);
+         document.removeEventListener('visibilitychange', onReturnToApp);
       };
    }, []);
 
@@ -184,21 +194,23 @@ export default function WelcomeOnboarding({ onComplete }) {
             <footer className="flex flex-col items-center gap-6">
                <div className="flex items-center gap-2" role="group" aria-label={`Step ${step + 1} of 3`}>
                   {[0, 1, 2].map((item) => (
-                     <button key={item} type="button" onClick={() => moveTo(item)} aria-label={`Go to step ${item + 1}`} aria-current={item === step ? 'step' : undefined} className={`h-2.5 rounded-full transition-all duration-300 ${item === step ? 'w-8 bg-foreground' : 'w-2.5 bg-foreground/20 hover:bg-foreground/40'}`} />
+                     <span key={item} aria-current={item === step ? 'step' : undefined} className={`h-2.5 rounded-full transition-all duration-300 ${item === step ? 'w-8 bg-foreground' : 'w-2.5 bg-foreground/20'}`} />
                   ))}
                </div>
                {isLastStep ? (
                   <div className="flex w-full items-center gap-3">
                      <Button type="button" variant="ghost" onClick={() => moveTo(1)} className="h-12 px-4">Back</Button>
-                     <Button type="button" onClick={onComplete} className="h-12 flex-1 gap-2 rounded-xl text-base">
+                     <Button type="button" onClick={onComplete} disabled={!isInstalled} className="h-12 flex-1 gap-2 rounded-xl text-base">
                         Continue to sign in <ArrowRight size={18} />
                      </Button>
                   </div>
                ) : (
-                  <Button type="button" onClick={() => moveTo(step + 1)} className="h-12 w-full gap-2 rounded-xl text-base">
+                  <Button type="button" onClick={() => moveTo(step + 1)} disabled={step === 1 && permission !== 'granted'} className="h-12 w-full gap-2 rounded-xl text-base">
                      Next step <ArrowRight size={18} />
                   </Button>
                )}
+               {step === 1 && permission !== 'granted' && <p className="-mt-4 text-center text-xs text-muted-foreground">Grant notification permission to continue.</p>}
+               {isLastStep && !isInstalled && <p className="-mt-4 text-center text-xs text-muted-foreground">Install Seleno to continue.</p>}
             </footer>
          </div>
       </main>

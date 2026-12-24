@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export default function NotificationButton() {
   const [permission, setPermission] = useState('default');
@@ -9,29 +9,38 @@ export default function NotificationButton() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [status, setStatus] = useState('');
+  const subscriptionAttempted = useRef(false);
 
   const waitForServiceWorker = async () => {
     if (!('serviceWorker' in navigator)) {
       throw new Error('Service workers are not supported in this browser.');
     }
 
-    if (!navigator.serviceWorker.controller) {
+    let registration = await navigator.serviceWorker.getRegistration('/');
+    if (!registration) {
       try {
-        await navigator.serviceWorker.register('/sw.js');
+        registration = await navigator.serviceWorker.register('/sw.js');
       } catch (err) {
         throw new Error(`Service worker registration failed: ${err.message}`);
       }
     }
 
-    return Promise.race([
-      navigator.serviceWorker.ready,
-      new Promise((_, reject) => {
-        setTimeout(
-          () => reject(new Error('Service worker was not ready after 10 seconds.')),
-          10000
-        );
-      }),
-    ]);
+    if (registration.active?.state === 'activated') return registration;
+
+    let timeout;
+    try {
+      return await Promise.race([
+        navigator.serviceWorker.ready,
+        new Promise((_, reject) => {
+          timeout = setTimeout(
+            () => reject(new Error('Service worker was not ready after 15 seconds. Check your connection and retry.')),
+            15000
+          );
+        }),
+      ]);
+    } finally {
+      clearTimeout(timeout);
+    }
   };
 
   useEffect(() => {
@@ -63,7 +72,8 @@ export default function NotificationButton() {
   }, []);
 
   useEffect(() => {
-    if (permission === 'granted' && !subscribed && !loading) {
+    if (permission === 'granted' && !subscribed && !loading && !subscriptionAttempted.current) {
+      subscriptionAttempted.current = true;
       subscribeToPush();
     }
   }, [permission, subscribed, loading]);
@@ -88,6 +98,7 @@ export default function NotificationButton() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(sub.toJSON ? sub.toJSON() : sub),
+      signal: AbortSignal.timeout(15000),
     });
 
     const result = await res.json().catch(() => ({
