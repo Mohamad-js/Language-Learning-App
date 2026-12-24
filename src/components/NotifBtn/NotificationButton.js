@@ -8,6 +8,7 @@ export default function NotificationButton() {
   const [subscribed, setSubscribed] = useState(false);
   const [subscription, setSubscription] = useState(null);
   const [loading, setLoading] = useState(false);
+  const [testing, setTesting] = useState(false);
   const [error, setError] = useState(null);
   const [status, setStatus] = useState('');
   const subscriptionAttempted = useRef(false);
@@ -136,11 +137,14 @@ export default function NotificationButton() {
   };
 
   const sendTestNotification = async () => {
+    setError(null);
     if (!subscription) {
-      alert('You are not subscribed yet.');
+      setError('This device is not subscribed yet.');
       return;
     }
 
+    setTesting(true);
+    setStatus('Sending a test notification...');
     try {
       const res = await fetch('/api/send-notification', {
         method: 'POST',
@@ -151,16 +155,21 @@ export default function NotificationButton() {
           body: 'Your push setup is working!',
           url: '/',
         }),
+        signal: AbortSignal.timeout(20000),
       });
 
-      const result = await res.json();
-      if (result.success) {
-        alert('Test notification sent. Check your device.');
-      } else {
-        alert(`Failed: ${result.error}`);
+      const result = await res.json().catch(() => ({}));
+      if (!res.ok || !result.success) {
+        throw new Error(result.error || `The server returned ${res.status}.`);
       }
+
+      setStatus('Test notification sent. Check your notifications.');
     } catch (err) {
-      alert(`Error: ${err.message}`);
+      console.error('Test notification failed:', err);
+      setStatus('');
+      setError(`Test notification failed: ${err.message}`);
+    } finally {
+      setTesting(false);
     }
   };
 
@@ -227,16 +236,18 @@ export default function NotificationButton() {
 
       {subscribed && (
         <button
+          type="button"
           onClick={sendTestNotification}
+          disabled={testing}
           style={{
             padding: '10px 16px',
-            backgroundColor: '#17a2b8',
+            backgroundColor: testing ? '#6c757d' : '#17a2b8',
             color: 'white',
             border: 'none',
             borderRadius: '4px',
           }}
         >
-          Send Test Notification
+          {testing ? 'Sending...' : 'Send Test Notification'}
         </button>
       )}
     </div>
