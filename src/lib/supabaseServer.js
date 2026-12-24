@@ -24,15 +24,24 @@ export function createSupabaseServerClient() {
 
   return {
     async request(path, options = {}) {
-      const response = await fetch(`${url}/rest/v1${path}`, {
-        ...options,
-        headers: {
-          apikey: serviceRoleKey,
-          Authorization: `Bearer ${serviceRoleKey}`,
-          'Content-Type': 'application/json',
-          ...(options.headers || {}),
-        },
-      });
+      let response;
+      try {
+        response = await fetch(`${url}/rest/v1${path}`, {
+          ...options,
+          headers: {
+            apikey: serviceRoleKey,
+            Authorization: `Bearer ${serviceRoleKey}`,
+            'Content-Type': 'application/json',
+            ...(options.headers || {}),
+          },
+        });
+      } catch (error) {
+        const host = new URL(url).host;
+        const causeCode = error.cause?.code;
+        const causeMessage = error.cause?.message;
+        const detail = [causeCode, causeMessage].filter(Boolean).join(': ');
+        throw new Error(`Supabase request to ${host} failed${detail ? ` (${detail})` : ''}`, { cause: error });
+      }
 
       const text = await response.text();
       const data = text ? JSON.parse(text) : null;

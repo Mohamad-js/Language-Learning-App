@@ -82,7 +82,7 @@ export async function getAllSubscriptions() {
       ({ data } = await client.request(tablePath(params)));
       break;
     } catch (error) {
-      if (error.message !== 'fetch failed' || attempt === 2) throw error;
+      if (error.message !== 'fetch failed' && error.cause?.message !== 'fetch failed' || attempt === 2) throw error;
       await new Promise((resolve) => setTimeout(resolve, 1500 * (attempt + 1)));
     }
   }

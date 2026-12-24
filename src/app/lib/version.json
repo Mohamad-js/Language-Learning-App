@@ -1,12 +1,10 @@
 {
-   "version": "4.27.48",
+   "version": "4.28.50",
    "titles": [
-      "Notification Composer",
-      "PWA Notification Navigation"
+      "What's New?",
    ],
    
    "updates": [
-      "Added a page for composing notifications with a title, body, preview, and destination.",
-      "Improved notification clicks to navigate to the selected page in the installed app when available."
+      "Some bug fixes and overall improvements.",
    ]
 }

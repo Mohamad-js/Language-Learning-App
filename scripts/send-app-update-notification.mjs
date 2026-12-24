@@ -49,7 +49,7 @@ for (let attempt = 1; attempt <= 3; attempt += 1) {
     }
 
     const details = result.error || `${result.failed || 0} subscription(s) failed.`;
-    if (attempt < 3 && response.status >= 500 && details.startsWith('fetch failed')) {
+    if (attempt < 3 && response.status >= 500 && details.includes('fetch failed')) {
       console.warn(`Subscription service temporarily unavailable. Retrying (${attempt}/3).`);
       await new Promise((resolve) => setTimeout(resolve, 5000));
       continue;

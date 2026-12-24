@@ -112,7 +112,9 @@ export async function POST(request) {
     );
   } catch (error) {
     const causeCode = error.cause?.code;
-    const detail = causeCode ? `${error.message} (${causeCode})` : error.message;
+    const detail = [error.message, causeCode, error.cause?.message]
+      .filter((value, index, values) => value && values.indexOf(value) === index)
+      .join(' | ');
     console.error('Push notification error:', {
       message: error.message,
       causeCode,
