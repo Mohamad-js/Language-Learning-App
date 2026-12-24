@@ -111,8 +111,14 @@ export async function POST(request) {
       }
     );
   } catch (error) {
-    console.error('Push notification error:', error.message);
-    return new Response(JSON.stringify({ success: false, error: error.message }), {
+    const causeCode = error.cause?.code;
+    const detail = causeCode ? `${error.message} (${causeCode})` : error.message;
+    console.error('Push notification error:', {
+      message: error.message,
+      causeCode,
+      causeMessage: error.cause?.message,
+    });
+    return new Response(JSON.stringify({ success: false, error: detail }), {
       status: error.status || 500,
       headers: { 'Content-Type': 'application/json' },
     });

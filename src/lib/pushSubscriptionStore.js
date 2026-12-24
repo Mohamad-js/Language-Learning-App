@@ -76,7 +76,16 @@ export async function upsertSubscription(subscription, metadata = {}) {
 export async function getAllSubscriptions() {
   const client = createSupabaseServerClient();
   const params = new URLSearchParams({ select: 'subscription' });
-  const { data } = await client.request(tablePath(params));
+  let data;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      ({ data } = await client.request(tablePath(params)));
+      break;
+    } catch (error) {
+      if (error.message !== 'fetch failed' || attempt === 2) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 1500 * (attempt + 1)));
+    }
+  }
 
   return Array.isArray(data)
     ? data.map((item) => item.subscription).filter(Boolean)
