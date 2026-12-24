@@ -80,6 +80,16 @@ self.addEventListener('push', (event) => {
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-  event.waitUntil(self.openNotificationDestination(event.notification.data?.url || '/', event.notification.data?.appClientId));
+  event.waitUntil((async () => {
+    const destination = new URL(event.notification.data?.url || '/', self.location.origin).href;
+    try {
+      if (typeof self.openNotificationDestination === 'function') {
+        return await self.openNotificationDestination(destination, event.notification.data?.appClientId);
+      }
+    } catch (error) {
+      console.error('Notification navigation failed:', error);
+    }
+    return self.clients.openWindow(destination);
+  })());
 });
 import '../public/notification-navigation.js';
