@@ -83,14 +83,17 @@ self.addEventListener('notificationclick', (event) => {
   event.notification.close();
   event.waitUntil((async () => {
     const destination = new URL(event.notification.data?.url || '/', self.location.origin).href;
-    try {
-      if (typeof self.openNotificationDestination === 'function') {
-        return await self.openNotificationDestination(destination, event.notification.data?.appClientId);
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const windowClient of windows) {
+      if (windowClient.url.startsWith(self.location.origin)) {
+        try {
+          await windowClient.focus();
+          return await windowClient.navigate(destination);
+        } catch (error) {
+          console.warn('Could not navigate an existing app window:', error);
+        }
       }
-    } catch (error) {
-      console.error('Notification navigation failed:', error);
     }
     return self.clients.openWindow(destination);
   })());
 });
-import '../public/notification-navigation.js';
