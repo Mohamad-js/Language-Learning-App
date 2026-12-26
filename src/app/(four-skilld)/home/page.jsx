@@ -22,6 +22,7 @@ import { slideUp, fadeIn, fadeRight, expandParent, expandChild } from "@/lib/ani
 import { toast } from "sonner";
 import NotificationButton from "@/components/NotifBtn/NotificationButton";
 import AccountPanel from "@/components/auth/AccountPanel";
+import NotificationPermissionPrompt from "@/components/onboarding/NotificationPermissionPrompt";
 
 
 
@@ -184,6 +185,7 @@ const Home = () => {
 
          <VocabularyManager initialData={rawA1Vocabs} />
          <QuizManager />
+         <NotificationPermissionPrompt />
 
          <div className="absolute top-0 w-full h-65 bg-linear-to-r from-violet-200 to-pink-200 p-5 dark:bg-linear-to-r dark:from-violet-900 dark:to-rose-800">
 
