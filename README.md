@@ -22,6 +22,8 @@ Production Vercel builds send a `Seleno Update` push notification to saved PWA s
 
 Quiz completion notifications go only to subscriptions marked as admin. Run `database/supabase_push_subscriptions.sql` in Supabase after updating it so the `is_admin` column is available. The admin account's existing subscription is marked the next time that account opens Seleno with notifications allowed.
 
+Daily quiz reminders run at 09:00 UTC through the Vercel Cron configured in `vercel.json`. Set `CRON_SECRET` in Vercel Production. Signed-in users' push subscriptions are associated with their account, and their quiz answer activity is recorded so users with quiz activity in the previous 24 hours are skipped. Run the updated Supabase SQL file to add the `user_id`, `last_quiz_reminder_at`, and `quiz_activity` schema used by this job.
+
 Add `PUSH_NOTIFICATION_ADMIN_KEY` to the Vercel Production environment so it is available during the build and to the running API. The Vercel runtime also needs `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `SUPABASE_URL`, and `SUPABASE_SERVICE_ROLE_KEY` configured for push delivery and subscription lookup. Local and preview builds skip the broadcast. Broadcast errors are logged without failing deployment.
 
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.

@@ -6,6 +6,7 @@ import Back from '@/components/backButton/back'
 import { syncPendingQuizResults } from "@/lib/quizResults";
 import { getAllQuizzes, saveQuizResult, restartQuizProgress, saveQuizProgress  } from "@/lib/db";
 import { getSupabaseBrowserClient } from '@/lib/supabaseClient';
+import { recordQuizAnswerActivity } from '@/lib/quizActivity';
 import { GoArrowRight } from "react-icons/go";
 import { TiTick } from "react-icons/ti";
 import { FaTimes, FaArrowCircleRight } from "react-icons/fa";
@@ -156,6 +157,9 @@ function QuizContent({ userId }) {
                             : item
                     )
                 )
+                void recordQuizAnswerActivity(userId).catch(error => {
+                    console.warn('Quiz activity will be synced when the connection returns:', error)
+                })
             })
             .catch(error => console.error('Failed to save progress:', error))
     }

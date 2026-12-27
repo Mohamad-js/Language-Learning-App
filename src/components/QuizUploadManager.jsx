@@ -3,6 +3,7 @@
 import { useEffect } from 'react';
 import { useAuth } from '@/app/context/AuthProvider';
 import { syncPendingQuizResults } from '@/lib/quizResults';
+import { syncPendingQuizActivity } from '@/lib/quizActivity';
 
 export default function QuizUploadManager() {
     const { user, isLoadingAuth } = useAuth();
@@ -12,6 +13,9 @@ export default function QuizUploadManager() {
         if (isLoadingAuth || !userId) return;
 
         const retry = () => {
+            void syncPendingQuizActivity(userId).catch(error => {
+                console.error('Quiz activity will be retried:', error);
+            });
             void syncPendingQuizResults(userId).catch(error => {
                 console.error('Quiz upload will be retried:', error);
             });

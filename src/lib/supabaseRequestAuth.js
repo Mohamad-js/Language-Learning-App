@@ -1,4 +1,4 @@
-export async function authenticateSupabaseRequest(request) {
+export async function authenticateSupabaseRequest(request, { includeAdmin = true } = {}) {
   const authorization = request.headers.get('authorization') || '';
   const token = authorization.match(/^Bearer\s+(.+)$/i)?.[1];
   if (!token) return null;
@@ -21,18 +21,22 @@ export async function authenticateSupabaseRequest(request) {
   }
   const user = await userResponse.json();
 
-  const adminResponse = await fetch(`${url}/rest/v1/rpc/is_admin`, {
-    method: 'POST',
-    headers: { ...headers, 'Content-Type': 'application/json' },
-    body: '{}',
-  });
-  if (!adminResponse.ok) {
-    throw new Error('Could not verify the account role.');
+  let isAdmin = false;
+  if (includeAdmin) {
+    const adminResponse = await fetch(`${url}/rest/v1/rpc/is_admin`, {
+      method: 'POST',
+      headers: { ...headers, 'Content-Type': 'application/json' },
+      body: '{}',
+    });
+    if (!adminResponse.ok) {
+      throw new Error('Could not verify the account role.');
+    }
+    isAdmin = (await adminResponse.json()) === true;
   }
 
   return {
     user,
-    isAdmin: (await adminResponse.json()) === true,
+    isAdmin,
     token,
   };
 }

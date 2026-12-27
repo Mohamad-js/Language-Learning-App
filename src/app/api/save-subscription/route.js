@@ -14,7 +14,8 @@ export async function POST(req) {
     const auth = await authenticateSupabaseRequest(req);
     const { count } = await upsertSubscription(subscription, {
       userAgent: req.headers.get('user-agent'),
-      isAdmin: auth?.isAdmin ?? false,
+      userId: auth?.user.id,
+      isAdmin: auth?.isAdmin,
     });
 
     console.log('Push subscription saved:', subscription.endpoint);
