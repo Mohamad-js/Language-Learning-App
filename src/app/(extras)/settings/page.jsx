@@ -208,7 +208,7 @@ function Settings(){
                </span>
                <span aria-hidden="true">›</span>
             </Link>
-            <div className="rounded-lg border border-border p-3">
+            <div className="relative rounded-lg border border-border p-3 z-100">
                <div className="text-sm font-medium">Receive app updates</div>
                <div className="mt-1 text-xs text-muted-foreground">Enable push notifications to hear about new releases.</div>
                <NotificationButton />
