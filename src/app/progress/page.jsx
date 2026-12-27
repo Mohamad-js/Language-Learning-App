@@ -228,6 +228,7 @@ export default function ProgressPage() {
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState('');
     const [userSearch, setUserSearch] = useState('');
+    const [userSort, setUserSort] = useState('newest');
     const [selectedUserId, setSelectedUserId] = useState(null); // which user's window is open
     const [openAttemptId, setOpenAttemptId] = useState(null);   // which quiz's details are open
 
@@ -302,8 +303,9 @@ export default function ProgressPage() {
         // Quiz stats per user (only users with attempts have an entry)
         const stats = new Map();
         for (const r of results) {
-            const s = stats.get(r.user_id) ?? { attempts: 0, sum: 0, best: 0, last: r.taken_at };
+            const s = stats.get(r.user_id) ?? { attempts: 0, quizzes: new Set(), sum: 0, best: 0, last: r.taken_at };
             s.attempts += 1;
+            s.quizzes.add(String(r.quiz_number));
             s.sum += Number(r.score);
             s.best = Math.max(s.best, Number(r.score));
             if (r.taken_at > s.last) s.last = r.taken_at;
@@ -322,6 +324,7 @@ export default function ProgressPage() {
                     userId: id,
                     profile,
                     attempts: s?.attempts ?? 0,
+                    uniqueQuizzes: s?.quizzes.size ?? 0,
                     avg: s ? s.sum / s.attempts : null,
                     best: s?.best ?? null,
                     last: s?.last ?? null,
@@ -343,6 +346,26 @@ export default function ProgressPage() {
             userId,
         ].some((value) => String(value || '').toLowerCase().includes(query)));
     }, [users, userSearch]);
+
+    const sortedUsers = useMemo(() => {
+        const scoreOrLast = (value) => value ?? Number.NEGATIVE_INFINITY;
+        const sorters = {
+            attempts: (a, b) => b.attempts - a.attempts,
+            unique: (a, b) => b.uniqueQuizzes - a.uniqueQuizzes,
+            best: (a, b) => scoreOrLast(b.best) - scoreOrLast(a.best),
+            average: (a, b) => scoreOrLast(b.avg) - scoreOrLast(a.avg),
+            newest: (a, b) => b.sortKey.localeCompare(a.sortKey),
+        };
+        const sort = sorters[userSort] || sorters.newest;
+
+        return [...filteredUsers].sort((a, b) => {
+            const primary = sort(a, b);
+            if (primary) return primary;
+            const labelA = a.profile?.full_name || a.profile?.username || a.profile?.email || a.userId;
+            const labelB = b.profile?.full_name || b.profile?.username || b.profile?.email || b.userId;
+            return labelA.localeCompare(labelB);
+        });
+    }, [filteredUsers, userSort]);
 
     const overallAvg = results.length
         ? (results.reduce((sum, r) => sum + Number(r.score), 0) / results.length).toFixed(2)
@@ -404,6 +427,8 @@ export default function ProgressPage() {
                         <div className="text-xs text-foreground/60">Users</div>
                     </div>
                 )}
+
+
             </section>
 
             {/* ADMIN: only the list of users */}
@@ -413,16 +438,32 @@ export default function ProgressPage() {
                         Users
                     </h2>
 
-                    <label className="shrink-0">
-                        <span className="sr-only">Search users</span>
-                        <input
-                            type="search"
-                            value={userSearch}
-                            onChange={(event) => setUserSearch(event.target.value)}
-                            placeholder="Search name, username, email, or ID"
-                            className="w-full rounded-2xl border border-foreground/10 bg-background px-4 py-3 text-sm outline-none transition focus:border-foreground/30"
-                        />
-                    </label>
+                    <div className="grid shrink-0 gap-2 sm:grid-cols-[minmax(0,1fr)_auto]">
+                        <label>
+                            <span className="sr-only">Search users</span>
+                            <input
+                                type="search"
+                                value={userSearch}
+                                onChange={(event) => setUserSearch(event.target.value)}
+                                placeholder="Search name, username, email, or ID"
+                                className="w-full rounded-2xl border border-foreground/10 bg-background px-4 py-3 text-sm outline-none transition focus:border-foreground/30"
+                            />
+                        </label>
+                        <label>
+                            <span className="sr-only">Sort users</span>
+                            <select
+                                value={userSort}
+                                onChange={(event) => setUserSort(event.target.value)}
+                                className="w-full rounded-2xl border border-foreground/10 bg-background px-3 py-3 text-sm outline-none transition focus:border-foreground/30 sm:w-auto"
+                            >
+                                <option value="attempts">Most quiz attempts</option>
+                                <option value="unique">Most different quizzes</option>
+                                <option value="best">Highest score achieved</option>
+                                <option value="average">Highest average score</option>
+                                <option value="newest">Newest to oldest</option>
+                            </select>
+                        </label>
+                    </div>
 
                     <div className="min-h-0 flex-1 overflow-y-auto rounded-2xl border border-foreground/10">
                         <div className="flex flex-col divide-y divide-foreground/10">
@@ -439,7 +480,7 @@ export default function ProgressPage() {
                             )}
 
                             {
-                                filteredUsers.map((u) => (
+                                sortedUsers.map((u) => (
                                 <div
                                     key={u.userId}
                                     className="flex h-20 w-full cursor-pointer items-center gap-3 p-3 text-left"
@@ -463,6 +504,9 @@ export default function ProgressPage() {
 
                                         <div className="truncate text-xs text-foreground/60">
                                             {nameOf(u.userId)}
+                                        </div>
+                                        <div className="truncate text-[10px] text-foreground/50">
+                                            {u.attempts} attempts · {u.uniqueQuizzes} quizzes · Best {u.best ?? '—'} · Avg {u.avg != null ? u.avg.toFixed(2) : '—'}
                                         </div>
                                     </div>
 
