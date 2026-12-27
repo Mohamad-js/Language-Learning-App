@@ -227,6 +227,7 @@ export default function ProgressPage() {
     const [isAdmin, setIsAdmin] = useState(false);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState('');
+    const [userSearch, setUserSearch] = useState('');
     const [selectedUserId, setSelectedUserId] = useState(null); // which user's window is open
     const [openAttemptId, setOpenAttemptId] = useState(null);   // which quiz's details are open
 
@@ -330,6 +331,19 @@ export default function ProgressPage() {
             .sort((a, b) => b.sortKey.localeCompare(a.sortKey));
     }, [results, profiles, isAdmin]);
 
+    const filteredUsers = useMemo(() => {
+        const query = userSearch.trim().toLowerCase();
+        if (!query) return users;
+
+        return users.filter(({ userId, profile }) => [
+            profile?.full_name,
+            profile?.username,
+            profile?.username ? `@${profile.username}` : '',
+            profile?.email,
+            userId,
+        ].some((value) => String(value || '').toLowerCase().includes(query)));
+    }, [users, userSearch]);
+
     const overallAvg = results.length
         ? (results.reduce((sum, r) => sum + Number(r.score), 0) / results.length).toFixed(2)
         : '—';
@@ -399,6 +413,17 @@ export default function ProgressPage() {
                         Users
                     </h2>
 
+                    <label className="shrink-0">
+                        <span className="sr-only">Search users</span>
+                        <input
+                            type="search"
+                            value={userSearch}
+                            onChange={(event) => setUserSearch(event.target.value)}
+                            placeholder="Search name, username, email, or ID"
+                            className="w-full rounded-2xl border border-foreground/10 bg-background px-4 py-3 text-sm outline-none transition focus:border-foreground/30"
+                        />
+                    </label>
+
                     <div className="min-h-0 flex-1 overflow-y-auto rounded-2xl border border-foreground/10">
                         <div className="flex flex-col divide-y divide-foreground/10">
                             {users.length === 0 && (
@@ -407,8 +432,14 @@ export default function ProgressPage() {
                                 </div>
                             )}
 
+                            {users.length > 0 && filteredUsers.length === 0 && (
+                                <div className="p-4 text-sm text-foreground/60">
+                                    No users match “{userSearch.trim()}”.
+                                </div>
+                            )}
+
                             {
-                                users.map((u) => (
+                                filteredUsers.map((u) => (
                                 <div
                                     key={u.userId}
                                     className="flex h-20 w-full cursor-pointer items-center gap-3 p-3 text-left"
