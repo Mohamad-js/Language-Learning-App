@@ -719,6 +719,1223 @@
             }
          },
          {
+            "theme": 3,
+            "quizNumber": 2,
+            "quizTitle": "The Power of Subjects",
+            "featuring": "Third Person -s",
+            "quizLabel": "A1",
+            "quizLevel": "Elementary",
+            "quizData": {
+               "multi": {
+                  "questions": [
+                     {
+                        "number": 1,
+                        "hint": "With \"My brother\", \"have\" changes to \"has\".",
+                        "question": "My brother ___ a blue bike.",
+                        "options": [
+                           "have",
+                           "has",
+                           "haies",
+                           "haves"
+                        ]
+                     },
+                     {
+                        "number": 2,
+                        "hint": "No -s with \"they\".",
+                        "question": "Choose the correct sentence.",
+                        "options": [
+                           "They play chess.",
+                           "They plays chess.",
+                           "Tom play chess.",
+                           "He play chess."
+                        ]
+                     },
+                     {
+                        "number": 3,
+                        "hint": "\"The dog\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The dog ___ in the park.",
+                        "options": [
+                           "to run",
+                           "run",
+                           "running",
+                           "runs"
+                        ]
+                     },
+                     {
+                        "number": 4,
+                        "hint": "\"Ali and his dad\" is not he, she or it, so no -s.",
+                        "question": "Ali and his dad ___ to town every day.",
+                        "options": [
+                           "drive",
+                           "to drive",
+                           "drives",
+                           "driving"
+                        ]
+                     },
+                     {
+                        "number": 5,
+                        "hint": "\"He\" is one person or thing (he, she, it), so add -s.",
+                        "question": "He ___ milk in the morning.",
+                        "options": [
+                           "drinking",
+                           "to drink",
+                           "drink",
+                           "drinks"
+                        ]
+                     },
+                     {
+                        "number": 6,
+                        "hint": "With \"Anna\", \"study\" changes to \"studies\".",
+                        "question": "Anna ___ English every day.",
+                        "options": [
+                           "study",
+                           "studies",
+                           "studys",
+                           "studyes"
+                        ]
+                     },
+                     {
+                        "number": 7,
+                        "hint": "\"My friends\" is not he, she or it, so no -s.",
+                        "question": "My friends ___ in summer.",
+                        "options": [
+                           "swims",
+                           "to swim",
+                           "swimming",
+                           "swim"
+                        ]
+                     },
+                     {
+                        "number": 8,
+                        "hint": "The verb has no -s, so \"You\" is right.",
+                        "question": "___ eat breakfast at 8:00.",
+                        "options": [
+                           "Ben",
+                           "It",
+                           "You",
+                           "The baby"
+                        ]
+                     },
+                     {
+                        "number": 9,
+                        "hint": "\"My sisters\" is not he, she or it, so no -s.",
+                        "question": "My sisters ___ flowers.",
+                        "options": [
+                           "to draw",
+                           "draw",
+                           "draws",
+                           "drawing"
+                        ]
+                     },
+                     {
+                        "number": 10,
+                        "hint": "Add -s with \"she\".",
+                        "question": "Which sentence is correct?",
+                        "options": [
+                           "She like tea.",
+                           "They likes tea.",
+                           "I likes tea.",
+                           "She likes tea."
+                        ]
+                     },
+                     {
+                        "number": 11,
+                        "hint": "\"Sara\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Sara ___ nice pictures.",
+                        "options": [
+                           "draws",
+                           "to draw",
+                           "drawing",
+                           "draw"
+                        ]
+                     },
+                     {
+                        "number": 12,
+                        "hint": "With \"Tom\", \"watch\" changes to \"watches\".",
+                        "question": "Tom ___ TV in the evening.",
+                        "options": [
+                           "watchs",
+                           "watchies",
+                           "watches",
+                           "watch"
+                        ]
+                     },
+                     {
+                        "number": 13,
+                        "hint": "The verb has no -s, so \"The students\" is right.",
+                        "question": "___ walk to school.",
+                        "options": [
+                           "The students",
+                           "Kate",
+                           "This boy",
+                           "The student"
+                        ]
+                     },
+                     {
+                        "number": 14,
+                        "hint": "With \"The dog\", \"try\" changes to \"tries\".",
+                        "question": "The dog ___ to open the door.",
+                        "options": [
+                           "trys",
+                           "try",
+                           "tryes",
+                           "tries"
+                        ]
+                     },
+                     {
+                        "number": 15,
+                        "hint": "\"I\" is not he, she or it, so no -s.",
+                        "question": "I ___ tennis on Mondays.",
+                        "options": [
+                           "play",
+                           "playing",
+                           "plays",
+                           "to play"
+                        ]
+                     },
+                     {
+                        "number": 16,
+                        "hint": "\"That girl\" is one person or thing (he, she, it), so add -s.",
+                        "question": "That girl ___ at parties.",
+                        "options": [
+                           "dancing",
+                           "dance",
+                           "dances",
+                           "to dance"
+                        ]
+                     },
+                     {
+                        "number": 17,
+                        "hint": "The verb has no -s, so \"We\" is right.",
+                        "question": "___ drink coffee.",
+                        "options": [
+                           "The man",
+                           "My aunt",
+                           "She",
+                           "We"
+                        ]
+                     },
+                     {
+                        "number": 18,
+                        "hint": "\"She\" is one person or thing (he, she, it), so add -s.",
+                        "question": "She ___ red apples.",
+                        "options": [
+                           "liking",
+                           "likes",
+                           "like",
+                           "to like"
+                        ]
+                     },
+                     {
+                        "number": 19,
+                        "hint": "With \"The baby\", \"cry\" changes to \"cries\".",
+                        "question": "The baby ___ at night.",
+                        "options": [
+                           "cry",
+                           "cryes",
+                           "crys",
+                           "cries"
+                        ]
+                     },
+                     {
+                        "number": 20,
+                        "hint": "\"The children\" is not he, she or it, so no -s.",
+                        "question": "The children ___ at 9:00.",
+                        "options": [
+                           "sleeping",
+                           "sleeps",
+                           "sleep",
+                           "to sleep"
+                        ]
+                     },
+                     {
+                        "number": 21,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"Grandma\".",
+                        "question": "___ does the shopping.",
+                        "options": [
+                           "I",
+                           "You",
+                           "Grandma and Grandpa",
+                           "Grandma"
+                        ]
+                     },
+                     {
+                        "number": 22,
+                        "hint": "\"These girls\" is not he, she or it, so no -s.",
+                        "question": "These girls ___ horses.",
+                        "options": [
+                           "to ride",
+                           "ride",
+                           "riding",
+                           "rides"
+                        ]
+                     },
+                     {
+                        "number": 23,
+                        "hint": "With \"Ben\", \"go\" changes to \"goes\".",
+                        "question": "Ben ___ to bed at 10:00.",
+                        "options": [
+                           "gos",
+                           "goys",
+                           "go",
+                           "goes"
+                        ]
+                     },
+                     {
+                        "number": 24,
+                        "hint": "\"My best friend\" is one person or thing (he, she, it), so add -s.",
+                        "question": "My best friend ___ music.",
+                        "options": [
+                           "love",
+                           "to love",
+                           "loves",
+                           "loving"
+                        ]
+                     },
+                     {
+                        "number": 25,
+                        "hint": "With \"He\", \"fix\" changes to \"fixes\".",
+                        "question": "He ___ old bikes.",
+                        "options": [
+                           "fix",
+                           "fixes",
+                           "fixies",
+                           "fixs"
+                        ]
+                     },
+                     {
+                        "number": 26,
+                        "hint": "The verb has no -s, so \"I\" is right.",
+                        "question": "___ live in London.",
+                        "options": [
+                           "Lisa",
+                           "He",
+                           "My uncle",
+                           "I"
+                        ]
+                     },
+                     {
+                        "number": 27,
+                        "hint": "\"They\" is not he, she or it, so no -s.",
+                        "question": "They ___ home at 5:00.",
+                        "options": [
+                           "comes",
+                           "coming",
+                           "come",
+                           "to come"
+                        ]
+                     },
+                     {
+                        "number": 28,
+                        "hint": "\"Her friend\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Her friend ___ English.",
+                        "options": [
+                           "to speak",
+                           "speaks",
+                           "speaking",
+                           "speak"
+                        ]
+                     },
+                     {
+                        "number": 29,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"Her mother\".",
+                        "question": "___ works in a bank.",
+                        "options": [
+                           "We",
+                           "Those men",
+                           "Her parents",
+                           "Her mother"
+                        ]
+                     },
+                     {
+                        "number": 30,
+                        "hint": "\"We\" is not he, she or it, so no -s.",
+                        "question": "We ___ every Saturday.",
+                        "options": [
+                           "dance",
+                           "dances",
+                           "to dance",
+                           "dancing"
+                        ]
+                     },
+                     {
+                        "number": 31,
+                        "hint": "\"My father\" is one person or thing (he, she, it), so add -s.",
+                        "question": "My father ___ in a shop.",
+                        "options": [
+                           "to work",
+                           "working",
+                           "work",
+                           "works"
+                        ]
+                     },
+                     {
+                        "number": 32,
+                        "hint": "With \"My teacher\", \"say\" changes to \"says\".",
+                        "question": "My teacher ___ \"Good morning\" every day.",
+                        "options": [
+                           "says",
+                           "saies",
+                           "sayes",
+                           "say"
+                        ]
+                     },
+                     {
+                        "number": 33,
+                        "hint": "Add -s only to the verb with \"my dog\".",
+                        "question": "Which sentence about a dog is correct?",
+                        "options": [
+                           "My dog eat meat.",
+                           "My dogs eats meat.",
+                           "My dog eats meat.",
+                           "My dogs eat meats every days."
+                        ]
+                     },
+                     {
+                        "number": 34,
+                        "hint": "With \"My sister\", \"tidy\" changes to \"tidies\".",
+                        "question": "My sister ___ her room on Saturdays.",
+                        "options": [
+                           "tidy",
+                           "tidys",
+                           "tidyes",
+                           "tidies"
+                        ]
+                     },
+                     {
+                        "number": 35,
+                        "hint": "\"The boy\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The boy ___ his bike on Sundays.",
+                        "options": [
+                           "ride",
+                           "riding",
+                           "rides",
+                           "to ride"
+                        ]
+                     },
+                     {
+                        "number": 36,
+                        "hint": "\"My mom and dad\" is not he, she or it, so no -s.",
+                        "question": "My mom and dad ___ their garden.",
+                        "options": [
+                           "loving",
+                           "love",
+                           "to love",
+                           "loves"
+                        ]
+                     },
+                     {
+                        "number": 37,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"Everyone here\".",
+                        "question": "___ speaks English.",
+                        "options": [
+                           "All the people",
+                           "We",
+                           "Everyone here",
+                           "You"
+                        ]
+                     },
+                     {
+                        "number": 38,
+                        "hint": "With \"My aunt\", \"teach\" changes to \"teaches\".",
+                        "question": "My aunt ___ math.",
+                        "options": [
+                           "teachies",
+                           "teaches",
+                           "teach",
+                           "teachs"
+                        ]
+                     },
+                     {
+                        "number": 39,
+                        "hint": "\"I\" is not he, she or it, so no -s.",
+                        "question": "I ___ my grandpa.",
+                        "options": [
+                           "helps",
+                           "helping",
+                           "help",
+                           "to help"
+                        ]
+                     },
+                     {
+                        "number": 40,
+                        "hint": "\"Your brother\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Your brother ___ on Fridays.",
+                        "options": [
+                           "swims",
+                           "swimming",
+                           "swim",
+                           "to swim"
+                        ]
+                     },
+                     {
+                        "number": 41,
+                        "hint": "\"Tom and Anna\" is not he, she or it, so no -s.",
+                        "question": "Tom and Anna ___ at school.",
+                        "options": [
+                           "to sing",
+                           "sings",
+                           "sing",
+                           "singing"
+                        ]
+                     },
+                     {
+                        "number": 42,
+                        "hint": "With \"She\", \"play\" changes to \"plays\".",
+                        "question": "She ___ the piano.",
+                        "options": [
+                           "play",
+                           "playes",
+                           "plaies",
+                           "plays"
+                        ]
+                     },
+                     {
+                        "number": 43,
+                        "hint": "The verb has no -s, so \"The girls\" is right.",
+                        "question": "___ sing songs.",
+                        "options": [
+                           "The girl",
+                           "She",
+                           "The girls",
+                           "Mary"
+                        ]
+                     },
+                     {
+                        "number": 44,
+                        "hint": "\"The man\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The man ___ fruit.",
+                        "options": [
+                           "to sell",
+                           "sells",
+                           "sell",
+                           "selling"
+                        ]
+                     },
+                     {
+                        "number": 45,
+                        "hint": "With \"Our cat\", \"catch\" changes to \"catches\".",
+                        "question": "Our cat ___ small fish.",
+                        "options": [
+                           "catchys",
+                           "catchs",
+                           "catch",
+                           "catches"
+                        ]
+                     },
+                     {
+                        "number": 46,
+                        "hint": "\"The bus\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The bus ___ near my house.",
+                        "options": [
+                           "stop",
+                           "stopping",
+                           "stops",
+                           "to stop"
+                        ]
+                     },
+                     {
+                        "number": 47,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"My cousin\".",
+                        "question": "___ studies at this school.",
+                        "options": [
+                           "My cousins",
+                           "My cousin",
+                           "The boys",
+                           "You"
+                        ]
+                     },
+                     {
+                        "number": 48,
+                        "hint": "\"The boys\" is not he, she or it, so no -s.",
+                        "question": "The boys ___ lunch at 1:00.",
+                        "options": [
+                           "to eat",
+                           "eating",
+                           "eat",
+                           "eats"
+                        ]
+                     },
+                     {
+                        "number": 49,
+                        "hint": "With \"Dad\", \"carry\" changes to \"carries\".",
+                        "question": "Dad ___ the big bags.",
+                        "options": [
+                           "carry",
+                           "carrys",
+                           "carryes",
+                           "carries"
+                        ]
+                     },
+                     {
+                        "number": 50,
+                        "hint": "\"My mother\" is one person or thing (he, she, it), so add -s.",
+                        "question": "My mother ___ dinner every day.",
+                        "options": [
+                           "cooks",
+                           "to cook",
+                           "cooking",
+                           "cook"
+                        ]
+                     },
+                     {
+                        "number": 51,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"The horse\".",
+                        "question": "___ runs very fast.",
+                        "options": [
+                           "We",
+                           "The horses",
+                           "You",
+                           "The horse"
+                        ]
+                     },
+                     {
+                        "number": 52,
+                        "hint": "\"The students\" is not he, she or it, so no -s.",
+                        "question": "The students ___ English in class.",
+                        "options": [
+                           "speak",
+                           "speaks",
+                           "speaking",
+                           "to speak"
+                        ]
+                     },
+                     {
+                        "number": 53,
+                        "hint": "\"My sister\" is one person or thing (he, she, it), so add -s.",
+                        "question": "My sister ___ very well.",
+                        "options": [
+                           "to sing",
+                           "sing",
+                           "sings",
+                           "singing"
+                        ]
+                     },
+                     {
+                        "number": 54,
+                        "hint": "\"Kate\" is \"she\", so the verb needs -s.",
+                        "question": "Which sentence is wrong?",
+                        "options": [
+                           "Kate live in Paris.",
+                           "Kate's friends live in Paris.",
+                           "Her son lives in Paris.",
+                           "You live in Paris."
+                        ]
+                     },
+                     {
+                        "number": 55,
+                        "hint": "With \"The sun\", \"go\" changes to \"goes\".",
+                        "question": "The sun ___ down in the evening.",
+                        "options": [
+                           "goies",
+                           "goes",
+                           "gos",
+                           "go"
+                        ]
+                     },
+                     {
+                        "number": 56,
+                        "hint": "\"The dogs\" is not he, she or it, so no -s.",
+                        "question": "The dogs ___ in the garden.",
+                        "options": [
+                           "run",
+                           "runs",
+                           "to run",
+                           "running"
+                        ]
+                     },
+                     {
+                        "number": 57,
+                        "hint": "With \"Lisa\", \"have\" changes to \"has\".",
+                        "question": "Lisa ___ two brothers.",
+                        "options": [
+                           "hases",
+                           "have",
+                           "has",
+                           "haves"
+                        ]
+                     },
+                     {
+                        "number": 58,
+                        "hint": "\"The men\" is not he, she or it, so no -s.",
+                        "question": "The men ___ fish.",
+                        "options": [
+                           "selling",
+                           "sell",
+                           "to sell",
+                           "sells"
+                        ]
+                     },
+                     {
+                        "number": 59,
+                        "hint": "\"My grandma\" is one person or thing (he, she, it), so add -s.",
+                        "question": "My grandma ___ good cakes.",
+                        "options": [
+                           "makes",
+                           "making",
+                           "make",
+                           "to make"
+                        ]
+                     },
+                     {
+                        "number": 60,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"Tom\".",
+                        "question": "___ likes bananas.",
+                        "options": [
+                           "You",
+                           "I",
+                           "They",
+                           "Tom"
+                        ]
+                     },
+                     {
+                        "number": 61,
+                        "hint": "With \"She\", \"kiss\" changes to \"kisses\".",
+                        "question": "She ___ her baby every night.",
+                        "options": [
+                           "kisses",
+                           "kisss",
+                           "kissies",
+                           "kiss"
+                        ]
+                     },
+                     {
+                        "number": 62,
+                        "hint": "\"Our doctor\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Our doctor ___ many people.",
+                        "options": [
+                           "help",
+                           "helping",
+                           "helps",
+                           "to help"
+                        ]
+                     },
+                     {
+                        "number": 63,
+                        "hint": "The verb has no -s, so \"The children\" is right.",
+                        "question": "___ play in the park.",
+                        "options": [
+                           "The children",
+                           "My friend",
+                           "He",
+                           "The child"
+                        ]
+                     },
+                     {
+                        "number": 64,
+                        "hint": "\"You and I\" is not he, she or it, so no -s.",
+                        "question": "You and I ___ on Sundays.",
+                        "options": [
+                           "to cook",
+                           "cooks",
+                           "cook",
+                           "cooking"
+                        ]
+                     },
+                     {
+                        "number": 65,
+                        "hint": "\"The bird\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The bird ___ bread.",
+                        "options": [
+                           "eats",
+                           "to eat",
+                           "eat",
+                           "eating"
+                        ]
+                     },
+                     {
+                        "number": 66,
+                        "hint": "The verb has no -s, so \"My friends\" is right.",
+                        "question": "___ have a new house.",
+                        "options": [
+                           "He",
+                           "Sara",
+                           "My friend",
+                           "My friends"
+                        ]
+                     },
+                     {
+                        "number": 67,
+                        "hint": "\"Those shops\" is not he, she or it, so no -s.",
+                        "question": "Those shops ___ at 9:00.",
+                        "options": [
+                           "open",
+                           "to open",
+                           "opens",
+                           "opening"
+                        ]
+                     },
+                     {
+                        "number": 68,
+                        "hint": "With \"My mom\", \"wash\" changes to \"washes\".",
+                        "question": "My mom ___ the car on Sundays.",
+                        "options": [
+                           "washs",
+                           "washes",
+                           "washies",
+                           "wash"
+                        ]
+                     },
+                     {
+                        "number": 69,
+                        "hint": "\"I\" is not he, she or it, so no -s.",
+                        "question": "I ___ a new bag.",
+                        "options": [
+                           "want",
+                           "wants",
+                           "to want",
+                           "wanting"
+                        ]
+                     },
+                     {
+                        "number": 70,
+                        "hint": "With \"My grandpa\", \"stay\" changes to \"stays\".",
+                        "question": "My grandpa ___ at home on Mondays.",
+                        "options": [
+                           "stayes",
+                           "stay",
+                           "staies",
+                           "stays"
+                        ]
+                     },
+                     {
+                        "number": 71,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"Anna\".",
+                        "question": "___ has a dog.",
+                        "options": [
+                           "I",
+                           "Anna",
+                           "They",
+                           "Anna and Ben"
+                        ]
+                     },
+                     {
+                        "number": 72,
+                        "hint": "\"The baby\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The baby ___ some water.",
+                        "options": [
+                           "wants",
+                           "to want",
+                           "want",
+                           "wanting"
+                        ]
+                     },
+                     {
+                        "number": 73,
+                        "hint": "With \"The bird\", \"fly\" changes to \"flies\".",
+                        "question": "The bird ___ to our window.",
+                        "options": [
+                           "fly",
+                           "flyes",
+                           "flies",
+                           "flys"
+                        ]
+                     },
+                     {
+                        "number": 74,
+                        "hint": "\"The boys\" is plural, so no -s.",
+                        "question": "Which sentence is wrong?",
+                        "options": [
+                           "We run home.",
+                           "The boy runs home.",
+                           "I run home.",
+                           "The boys runs home."
+                        ]
+                     },
+                     {
+                        "number": 75,
+                        "hint": "\"We\" is not he, she or it, so no -s.",
+                        "question": "We ___ in a big city.",
+                        "options": [
+                           "live",
+                           "to live",
+                           "lives",
+                           "living"
+                        ]
+                     },
+                     {
+                        "number": 76,
+                        "hint": "\"Tom\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Tom ___ football after school.",
+                        "options": [
+                           "play",
+                           "plays",
+                           "to play",
+                           "playing"
+                        ]
+                     },
+                     {
+                        "number": 77,
+                        "hint": "\"You\" is not he, she or it, so no -s.",
+                        "question": "You ___ very good tea.",
+                        "options": [
+                           "making",
+                           "to make",
+                           "make",
+                           "makes"
+                        ]
+                     },
+                     {
+                        "number": 78,
+                        "hint": "With \"He\", \"go\" changes to \"goes\".",
+                        "question": "He ___ to school by bus.",
+                        "options": [
+                           "goes",
+                           "goies",
+                           "gos",
+                           "go"
+                        ]
+                     },
+                     {
+                        "number": 79,
+                        "hint": "\"Anna\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Anna ___ to school.",
+                        "options": [
+                           "to walk",
+                           "walks",
+                           "walking",
+                           "walk"
+                        ]
+                     },
+                     {
+                        "number": 80,
+                        "hint": "\"Tom and I\" means \"we\".",
+                        "question": "Which sentence is correct for two people?",
+                        "options": [
+                           "Tom and I work here.",
+                           "Tom and I am work here.",
+                           "Tom and I works here.",
+                           "Tom and me works here."
+                        ]
+                     },
+                     {
+                        "number": 81,
+                        "hint": "\"The birds\" is not he, she or it, so no -s.",
+                        "question": "The birds ___ in the tree.",
+                        "options": [
+                           "sitting",
+                           "sits",
+                           "sit",
+                           "to sit"
+                        ]
+                     },
+                     {
+                        "number": 82,
+                        "hint": "\"The cat\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The cat ___ on my bed.",
+                        "options": [
+                           "sleep",
+                           "sleeps",
+                           "sleeping",
+                           "to sleep"
+                        ]
+                     },
+                     {
+                        "number": 83,
+                        "hint": "With \"The boy\", \"brush\" changes to \"brushes\".",
+                        "question": "The boy ___ his teeth two times a day.",
+                        "options": [
+                           "brush",
+                           "brushies",
+                           "brushs",
+                           "brushes"
+                        ]
+                     },
+                     {
+                        "number": 84,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"The cat\".",
+                        "question": "___ sleeps all day.",
+                        "options": [
+                           "The cat",
+                           "I",
+                           "My dogs",
+                           "The cats"
+                        ]
+                     },
+                     {
+                        "number": 85,
+                        "hint": "\"My parents\" is not he, she or it, so no -s.",
+                        "question": "My parents ___ in a hospital.",
+                        "options": [
+                           "to work",
+                           "works",
+                           "work",
+                           "working"
+                        ]
+                     },
+                     {
+                        "number": 86,
+                        "hint": "With \"The girl\", \"catch\" changes to \"catches\".",
+                        "question": "The girl ___ the ball.",
+                        "options": [
+                           "catchies",
+                           "catches",
+                           "catch",
+                           "catchs"
+                        ]
+                     },
+                     {
+                        "number": 87,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"My father\".",
+                        "question": "___ goes to work at 7:00.",
+                        "options": [
+                           "We",
+                           "You",
+                           "My father",
+                           "My parents"
+                        ]
+                     },
+                     {
+                        "number": 88,
+                        "hint": "\"It\" is one person or thing (he, she, it), so add -s.",
+                        "question": "It ___ a lot here.",
+                        "options": [
+                           "to rain",
+                           "rains",
+                           "raining",
+                           "rain"
+                        ]
+                     },
+                     {
+                        "number": 89,
+                        "hint": "With \"He\", \"enjoy\" changes to \"enjoys\".",
+                        "question": "He ___ his new job.",
+                        "options": [
+                           "enjoys",
+                           "enjoy",
+                           "enjoies",
+                           "enjoyes"
+                        ]
+                     },
+                     {
+                        "number": 90,
+                        "hint": "The verb has no -s, so \"Ali and Sam\" is right.",
+                        "question": "___ like chocolate.",
+                        "options": [
+                           "My brother",
+                           "Ali",
+                           "Ali and Sam",
+                           "Sam"
+                        ]
+                     },
+                     {
+                        "number": 91,
+                        "hint": "\"Ben\" is one person or thing (he, she, it), so add -s.",
+                        "question": "Ben ___ in a small house.",
+                        "options": [
+                           "live",
+                           "lives",
+                           "living",
+                           "to live"
+                        ]
+                     },
+                     {
+                        "number": 92,
+                        "hint": "\"They\" is not he, she or it, so no -s.",
+                        "question": "They ___ to the park.",
+                        "options": [
+                           "walking",
+                           "walks",
+                           "walk",
+                           "to walk"
+                        ]
+                     },
+                     {
+                        "number": 93,
+                        "hint": "\"His uncle\" is one person or thing (he, she, it), so add -s.",
+                        "question": "His uncle ___ a big car.",
+                        "options": [
+                           "drive",
+                           "drives",
+                           "driving",
+                           "to drive"
+                        ]
+                     },
+                     {
+                        "number": 94,
+                        "hint": "With \"She\", \"do\" changes to \"does\".",
+                        "question": "She ___ her homework at night.",
+                        "options": [
+                           "do",
+                           "doies",
+                           "dos",
+                           "does"
+                        ]
+                     },
+                     {
+                        "number": 95,
+                        "hint": "The verb has -s, so the subject is like he, she or it: \"He\".",
+                        "question": "___ watches films at night.",
+                        "options": [
+                           "I",
+                           "He",
+                           "You",
+                           "They"
+                        ]
+                     },
+                     {
+                        "number": 96,
+                        "hint": "\"You\" is not he, she or it, so no -s.",
+                        "question": "You ___ ice cream.",
+                        "options": [
+                           "to like",
+                           "liking",
+                           "likes",
+                           "like"
+                        ]
+                     },
+                     {
+                        "number": 97,
+                        "hint": "\"The teacher\" is one person or thing (he, she, it), so add -s.",
+                        "question": "The teacher ___ the door at 8:00.",
+                        "options": [
+                           "opens",
+                           "to open",
+                           "opening",
+                           "open"
+                        ]
+                     },
+                     {
+                        "number": 98,
+                        "hint": "The verb has no -s, so \"They\" is right.",
+                        "question": "___ want some juice.",
+                        "options": [
+                           "She",
+                           "They",
+                           "The boy",
+                           "My sister"
+                        ]
+                     },
+                     {
+                        "number": 99,
+                        "hint": "\"The cats\" is not he, she or it, so no -s.",
+                        "question": "The cats ___ milk.",
+                        "options": [
+                           "to drink",
+                           "drinks",
+                           "drinking",
+                           "drink"
+                        ]
+                     },
+                     {
+                        "number": 100,
+                        "hint": "With \"Sara\", \"buy\" changes to \"buys\".",
+                        "question": "Sara ___ bread every morning.",
+                        "options": [
+                           "buies",
+                           "buys",
+                           "buyes",
+                           "buy"
+                        ]
+                     }
+                  ],
+                  
+                  "keys": {
+                     "1": "has",
+                     "2": "They play chess.",
+                     "3": "runs",
+                     "4": "drive",
+                     "5": "drinks",
+                     "6": "studies",
+                     "7": "swim",
+                     "8": "You",
+                     "9": "draw",
+                     "10": "She likes tea.",
+                     "11": "draws",
+                     "12": "watches",
+                     "13": "The students",
+                     "14": "tries",
+                     "15": "play",
+                     "16": "dances",
+                     "17": "We",
+                     "18": "likes",
+                     "19": "cries",
+                     "20": "sleep",
+                     "21": "Grandma",
+                     "22": "ride",
+                     "23": "goes",
+                     "24": "loves",
+                     "25": "fixes",
+                     "26": "I",
+                     "27": "come",
+                     "28": "speaks",
+                     "29": "Her mother",
+                     "30": "dance",
+                     "31": "works",
+                     "32": "says",
+                     "33": "My dog eats meat.",
+                     "34": "tidies",
+                     "35": "rides",
+                     "36": "love",
+                     "37": "Everyone here",
+                     "38": "teaches",
+                     "39": "help",
+                     "40": "swims",
+                     "41": "sing",
+                     "42": "plays",
+                     "43": "The girls",
+                     "44": "sells",
+                     "45": "catches",
+                     "46": "stops",
+                     "47": "My cousin",
+                     "48": "eat",
+                     "49": "carries",
+                     "50": "cooks",
+                     "51": "The horse",
+                     "52": "speak",
+                     "53": "sings",
+                     "54": "Kate live in Paris.",
+                     "55": "goes",
+                     "56": "run",
+                     "57": "has",
+                     "58": "sell",
+                     "59": "makes",
+                     "60": "Tom",
+                     "61": "kisses",
+                     "62": "helps",
+                     "63": "The children",
+                     "64": "cook",
+                     "65": "eats",
+                     "66": "My friends",
+                     "67": "open",
+                     "68": "washes",
+                     "69": "want",
+                     "70": "stays",
+                     "71": "Anna",
+                     "72": "wants",
+                     "73": "flies",
+                     "74": "The boys runs home.",
+                     "75": "live",
+                     "76": "plays",
+                     "77": "make",
+                     "78": "goes",
+                     "79": "walks",
+                     "80": "Tom and I work here.",
+                     "81": "sit",
+                     "82": "sleeps",
+                     "83": "brushes",
+                     "84": "The cat",
+                     "85": "work",
+                     "86": "catches",
+                     "87": "My father",
+                     "88": "rains",
+                     "89": "enjoys",
+                     "90": "Ali and Sam",
+                     "91": "lives",
+                     "92": "walk",
+                     "93": "drives",
+                     "94": "does",
+                     "95": "He",
+                     "96": "like",
+                     "97": "opens",
+                     "98": "They",
+                     "99": "drink",
+                     "100": "buys"
+                  }
+               }
+            }
+         },
+         {
             "theme": 2,
             "quizNumber":  2,
             "quizTitle": "What is this -s here?",
@@ -18783,7 +20000,1224 @@
          {
             "theme": 4,
             "quizNumber":  22,
-            "quizTitle": "ُThe Story behind Connectors 1",
+            "quizTitle": "Predicting Things in Future",
+            "featuring": "Will vs Going to",
+            "quizLabel": "A1",
+            "quizLevel": "Elementary",
+            "quizData": {
+               "multi": {
+                  "questions": [
+                     {
+                        "number": 1,
+                        "hint": "Weak guess with no proof (a guess about animals), so use 'will'.",
+                        "question": "I think many animals ___ new homes in the future.",
+                        "options": [
+                           "needs",
+                           "will need",
+                           "are going to need",
+                           "am going to need"
+                        ]
+                     },
+                     {
+                        "number": 2,
+                        "hint": "Strong proof (a tall pile that moves), so use 'going to'.",
+                        "question": "The books are moving on the desk! They ___.",
+                        "options": [
+                           "is going to fall",
+                           "falls",
+                           "will fall",
+                           "are going to fall"
+                        ]
+                     },
+                     {
+                        "number": 3,
+                        "hint": "A ball in the air is very near.",
+                        "question": "The ball is coming to you! It is going to hit you ___.",
+                        "options": [
+                           "one day",
+                           "in a second",
+                           "next month",
+                           "in the future"
+                        ]
+                     },
+                     {
+                        "number": 4,
+                        "hint": "Strong proof (ice in the sun), so use 'going to'.",
+                        "question": "The sun is very hot, and the ice cream is in it. It ___ very soft.",
+                        "options": [
+                           "get",
+                           "will get",
+                           "is going to get",
+                           "am going to get"
+                        ]
+                     },
+                     {
+                        "number": 5,
+                        "hint": "Weak guess with no proof (an opinion about a city), so use 'will'.",
+                        "question": "I think you ___ London when you see it some day.",
+                        "options": [
+                           "will like",
+                           "am going to like",
+                           "are going to like",
+                           "likes"
+                        ]
+                     },
+                     {
+                        "number": 6,
+                        "hint": "Strong proof (a very full bag), so use 'going to'.",
+                        "question": "The bag is too full. It ___.",
+                        "options": [
+                           "break",
+                           "is going to break",
+                           "will break",
+                           "are going to break"
+                        ]
+                     },
+                     {
+                        "number": 7,
+                        "hint": "Weak guess with no proof ('Who knows?'), so use 'will'.",
+                        "question": "Who knows? One day I ___ a big house.",
+                        "options": [
+                           "are going to have",
+                           "am going to have",
+                           "has",
+                           "will have"
+                        ]
+                     },
+                     {
+                        "number": 8,
+                        "hint": "A guess about a child is far in time.",
+                        "question": "He is only three, but I think he will be tall ___.",
+                        "options": [
+                           "right now",
+                           "one day",
+                           "any second",
+                           "in a moment"
+                        ]
+                     },
+                     {
+                        "number": 9,
+                        "hint": "Weak guess with no proof ('Perhaps'), so use 'will'.",
+                        "question": "Perhaps my sister ___ a doctor one day.",
+                        "options": [
+                           "is going to be",
+                           "be",
+                           "will be",
+                           "am going to be"
+                        ]
+                     },
+                     {
+                        "number": 10,
+                        "hint": "Strong proof (a wet floor in front of him), so use 'going to'.",
+                        "question": "Stop! The floor is wet and he is running. He ___.",
+                        "options": [
+                           "will fall",
+                           "is going to fall",
+                           "am going to fall",
+                           "fall"
+                        ]
+                     },
+                     {
+                        "number": 11,
+                        "hint": "Weak guess with no proof ('Possibly' idea), so use 'will'.",
+                        "question": "I guess we ___ Ali again some time.",
+                        "options": [
+                           "sees",
+                           "are going to see",
+                           "am going to see",
+                           "will see"
+                        ]
+                     },
+                     {
+                        "number": 12,
+                        "hint": "Strong proof (a sad face with tears in the eyes), so use 'going to'.",
+                        "question": "Look at the baby's eyes. She ___.",
+                        "options": [
+                           "are going to cry",
+                           "cry",
+                           "is going to cry",
+                           "will cry"
+                        ]
+                     },
+                     {
+                        "number": 13,
+                        "hint": "The signs show it is near.",
+                        "question": "His eyes are closing. He is going to sleep ___.",
+                        "options": [
+                           "very soon",
+                           "some year",
+                           "next summer",
+                           "in ten years"
+                        ]
+                     },
+                     {
+                        "number": 14,
+                        "hint": "Strong proof (cake, balloons and many friends), so use 'going to'.",
+                        "question": "I can see a cake, balloons and many friends at the door. Anna ___ a great party.",
+                        "options": [
+                           "will have",
+                           "have",
+                           "is going to have",
+                           "are going to have"
+                        ]
+                     },
+                     {
+                        "number": 15,
+                        "hint": "Weak guess with no proof ('Perhaps' about a meeting), so use 'will'.",
+                        "question": "Perhaps you ___ a new friend on the trip.",
+                        "options": [
+                           "finds",
+                           "is going to find",
+                           "are going to find",
+                           "will find"
+                        ]
+                     },
+                     {
+                        "number": 16,
+                        "hint": "Strong proof (water at the top), so use 'going to'.",
+                        "question": "The water is at the top of the cup and more is coming. It ___ on the floor.",
+                        "options": [
+                           "am going to go",
+                           "is going to go",
+                           "go",
+                           "will go"
+                        ]
+                     },
+                     {
+                        "number": 17,
+                        "hint": "Weak guess with no proof (a guess about a sport), so use 'will'.",
+                        "question": "I think my son ___ football very well one day.",
+                        "options": [
+                           "will play",
+                           "am going to play",
+                           "play",
+                           "is going to play"
+                        ]
+                     },
+                     {
+                        "number": 18,
+                        "hint": "'In the future' is for big guesses.",
+                        "question": "I think robots will clean all houses ___.",
+                        "options": [
+                           "right now",
+                           "in the future",
+                           "any minute",
+                           "in a second"
+                        ]
+                     },
+                     {
+                        "number": 19,
+                        "hint": "Weak guess with no proof (a guess about homes), so use 'will'.",
+                        "question": "Maybe houses ___ very tall in the future.",
+                        "options": [
+                           "am going to be",
+                           "are going to be",
+                           "will be",
+                           "is"
+                        ]
+                     },
+                     {
+                        "number": 20,
+                        "hint": "Strong proof (no food for two days and a kitchen), so use 'going to'.",
+                        "question": "He is looking in the fridge and holding his stomach. He ___ something.",
+                        "options": [
+                           "are going to eat",
+                           "is going to eat",
+                           "eat",
+                           "will eat"
+                        ]
+                     },
+                     {
+                        "number": 21,
+                        "hint": "Which words show a weak guess?",
+                        "question": "Which words go best with \"will\"?",
+                        "options": [
+                           "Be careful, look!",
+                           "Look out!",
+                           "I don't know, but maybe",
+                           "I can see it now:"
+                        ]
+                     },
+                     {
+                        "number": 22,
+                        "hint": "Strong proof (a very fast run near the end), so use 'going to'.",
+                        "question": "Look! Lisa is first, and the others are far from her. She ___ the race.",
+                        "options": [
+                           "is going to win",
+                           "win",
+                           "am going to win",
+                           "will win"
+                        ]
+                     },
+                     {
+                        "number": 23,
+                        "hint": "Weak guess with no proof ('Maybe' about work), so use 'will'.",
+                        "question": "Maybe my brother ___ in a hotel one day.",
+                        "options": [
+                           "is going to work",
+                           "am going to work",
+                           "will work",
+                           "work"
+                        ]
+                     },
+                     {
+                        "number": 24,
+                        "hint": "Strong proof (snow clouds), so use 'going to'.",
+                        "question": "It is very cold, and I can see small bits of snow. It ___ a lot.",
+                        "options": [
+                           "are going to snow",
+                           "is going to snow",
+                           "will snow",
+                           "snow"
+                        ]
+                     },
+                     {
+                        "number": 25,
+                        "hint": "Weak guess with no proof (an idea about space), so use 'will'.",
+                        "question": "Maybe people ___ to other planets one day.",
+                        "options": [
+                           "will go",
+                           "goes",
+                           "are going to go",
+                           "is going to go"
+                        ]
+                     },
+                     {
+                        "number": 26,
+                        "hint": "Strong proof (a flower with no water), so use 'going to'.",
+                        "question": "This flower is brown and very dry. Look at it! It ___.",
+                        "options": [
+                           "are going to die",
+                           "will die",
+                           "die",
+                           "is going to die"
+                        ]
+                     },
+                     {
+                        "number": 27,
+                        "hint": "Weak guess with no proof ('Perhaps' about a move), so use 'will'.",
+                        "question": "Perhaps they ___ to a new city some day.",
+                        "options": [
+                           "is going to move",
+                           "will move",
+                           "moves",
+                           "are going to move"
+                        ]
+                     },
+                     {
+                        "number": 28,
+                        "hint": "Choose the guess about the far future.",
+                        "question": "Which sentence is a weak guess?",
+                        "options": [
+                           "I think we will have new schools.",
+                           "I think we wills have new schools.",
+                           "Look! We are going to hit the door!",
+                           "I think we is having new schools."
+                        ]
+                     },
+                     {
+                        "number": 29,
+                        "hint": "Weak guess with no proof ('I think' with no proof), so use 'will'.",
+                        "question": "I think people ___ on the moon one day.",
+                        "options": [
+                           "is going to live",
+                           "will live",
+                           "lives",
+                           "are going to live"
+                        ]
+                     },
+                     {
+                        "number": 30,
+                        "hint": "Strong proof (a dark sky), so use 'going to'.",
+                        "question": "I can see the dark sky and hear the wind. We ___ a big storm.",
+                        "options": [
+                           "has",
+                           "will have",
+                           "is going to have",
+                           "are going to have"
+                        ]
+                     },
+                     {
+                        "number": 31,
+                        "hint": "A weak guess goes with an unclear time.",
+                        "question": "I don't know when, but we will meet again ___.",
+                        "options": [
+                           "some time",
+                           "any minute",
+                           "this second",
+                           "right now"
+                        ]
+                     },
+                     {
+                        "number": 32,
+                        "hint": "Weak guess with no proof (a guess about money and prices), so use 'will'.",
+                        "question": "I think food ___ more money in the future.",
+                        "options": [
+                           "cost",
+                           "will cost",
+                           "is going to cost",
+                           "are going to cost"
+                        ]
+                     },
+                     {
+                        "number": 33,
+                        "hint": "Strong proof (a cat ready to jump), so use 'going to'.",
+                        "question": "The cat is looking at the fish and moving its back legs. It ___.",
+                        "options": [
+                           "are going to jump",
+                           "will jump",
+                           "is going to jump",
+                           "jump"
+                        ]
+                     },
+                     {
+                        "number": 34,
+                        "hint": "Weak guess with no proof ('Maybe' shows a guess), so use 'will'.",
+                        "question": "Maybe it ___ next month. Who knows?",
+                        "options": [
+                           "is going to rain",
+                           "are going to rain",
+                           "rain",
+                           "will rain"
+                        ]
+                     },
+                     {
+                        "number": 35,
+                        "hint": "Strong proof (a bus that is leaving), so use 'going to'.",
+                        "question": "The bus doors are closing and we are far away. We ___ the bus.",
+                        "options": [
+                           "will miss",
+                           "am going to miss",
+                           "are going to miss",
+                           "misses"
+                        ]
+                     },
+                     {
+                        "number": 36,
+                        "hint": "Weak guess with no proof ('I'm not sure' about summer), so use 'will'.",
+                        "question": "I'm not sure, but I think we ___ to the sea next year.",
+                        "options": [
+                           "will swim",
+                           "are going to swim",
+                           "swims",
+                           "am going to swim"
+                        ]
+                     },
+                     {
+                        "number": 37,
+                        "hint": "Strong proof (I think + clear signs), so use 'going to'.",
+                        "question": "I can see his car at our gate. I think he ___ to the door.",
+                        "options": [
+                           "come",
+                           "are going to come",
+                           "is going to come",
+                           "will come"
+                        ]
+                     },
+                     {
+                        "number": 38,
+                        "hint": "A guess goes with an unclear time.",
+                        "question": "I think people will live in the sea ___.",
+                        "options": [
+                           "one day",
+                           "any second now",
+                           "in a minute",
+                           "right now"
+                        ]
+                     },
+                     {
+                        "number": 39,
+                        "hint": "Weak guess with no proof (a guess about a game next month), so use 'will'.",
+                        "question": "Maybe they ___ the game next month.",
+                        "options": [
+                           "loses",
+                           "are going to lose",
+                           "will lose",
+                           "am going to lose"
+                        ]
+                     },
+                     {
+                        "number": 40,
+                        "hint": "Strong proof (a tired runner who is slow), so use 'going to'.",
+                        "question": "Look at him. He is stopping and sitting down. He ___ the race.",
+                        "options": [
+                           "is going to lose",
+                           "am going to lose",
+                           "lose",
+                           "will lose"
+                        ]
+                     },
+                     {
+                        "number": 41,
+                        "hint": "Which words show strong proof?",
+                        "question": "Which words go best with \"going to\"?",
+                        "options": [
+                           "Maybe,",
+                           "I'm not sure, but",
+                           "Who knows?",
+                           "Look at that!"
+                        ]
+                     },
+                     {
+                        "number": 42,
+                        "hint": "Strong proof (a phone at one percent), so use 'going to'.",
+                        "question": "My phone shows 1%. It ___.",
+                        "options": [
+                           "am going to stop",
+                           "is going to stop",
+                           "will stop",
+                           "stop"
+                        ]
+                     },
+                     {
+                        "number": 43,
+                        "hint": "Weak guess with no proof (a guess about a baby's far future), so use 'will'.",
+                        "question": "The baby is one. I think she ___ music some day.",
+                        "options": [
+                           "is going to love",
+                           "love",
+                           "are going to love",
+                           "will love"
+                        ]
+                     },
+                     {
+                        "number": 44,
+                        "hint": "Strong proof (a red face and angry eyes), so use 'going to'.",
+                        "question": "Look at Dad's red face! He ___.",
+                        "options": [
+                           "is going to shout",
+                           "shout",
+                           "am going to shout",
+                           "will shout"
+                        ]
+                     },
+                     {
+                        "number": 45,
+                        "hint": "Weak guess with no proof (a guess about trees), so use 'will'.",
+                        "question": "Maybe this small tree ___ very tall one day.",
+                        "options": [
+                           "be",
+                           "am going to be",
+                           "is going to be",
+                           "will be"
+                        ]
+                     },
+                     {
+                        "number": 46,
+                        "hint": "Strong proof (people running to a door), so use 'going to'.",
+                        "question": "The man is running to the door with his keys. He ___ it.",
+                        "options": [
+                           "open",
+                           "will open",
+                           "is going to open",
+                           "are going to open"
+                        ]
+                     },
+                     {
+                        "number": 47,
+                        "hint": "Twenty years is far, so it is a guess.",
+                        "question": "Maybe cars will not need drivers ___.",
+                        "options": [
+                           "right now",
+                           "any second",
+                           "in a moment",
+                           "in 20 years"
+                        ]
+                     },
+                     {
+                        "number": 48,
+                        "hint": "Weak guess with no proof (a guess about schools), so use 'will'.",
+                        "question": "In the future, students ___ at home, I think.",
+                        "options": [
+                           "learns",
+                           "is going to learn",
+                           "will learn",
+                           "are going to learn"
+                        ]
+                     },
+                     {
+                        "number": 49,
+                        "hint": "Strong proof (a hot pan and a near hand), so use 'going to'.",
+                        "question": "Careful! Your hand is very near the hot pan. You ___ your hand.",
+                        "options": [
+                           "burns",
+                           "are going to burn",
+                           "am going to burn",
+                           "will burn"
+                        ]
+                     },
+                     {
+                        "number": 50,
+                        "hint": "Weak guess with no proof (a guess about far weather), so use 'will'.",
+                        "question": "I think it ___ a lot next winter.",
+                        "options": [
+                           "snow",
+                           "am going to snow",
+                           "will snow",
+                           "is going to snow"
+                        ]
+                     },
+                     {
+                        "number": 51,
+                        "hint": "Strong proof (a ball near the window), so use 'going to'.",
+                        "question": "The ball is flying to the window! It ___ the window.",
+                        "options": [
+                           "is going to break",
+                           "break",
+                           "will break",
+                           "are going to break"
+                        ]
+                     },
+                     {
+                        "number": 52,
+                        "hint": "Weak guess with no proof (an idea, not a thing we see), so use 'will'.",
+                        "question": "I think robots ___ our food in the future.",
+                        "options": [
+                           "cooks",
+                           "are going to cook",
+                           "will cook",
+                           "am going to cook"
+                        ]
+                     },
+                     {
+                        "number": 53,
+                        "hint": "Strong proof (a smile and open arms), so use 'going to'.",
+                        "question": "Look! Grandma is opening her arms to the boy. She ___ him.",
+                        "options": [
+                           "hug",
+                           "will hug",
+                           "are going to hug",
+                           "is going to hug"
+                        ]
+                     },
+                     {
+                        "number": 54,
+                        "hint": "Weak guess with no proof (a far guess about phones), so use 'will'.",
+                        "question": "I think phones ___ very small in the future.",
+                        "options": [
+                           "will be",
+                           "am going to be",
+                           "are going to be",
+                           "is"
+                        ]
+                     },
+                     {
+                        "number": 55,
+                        "hint": "Choose the sentence with proof.",
+                        "question": "You see a very big black cloud. Which is right?",
+                        "options": [
+                           "It are going to rain.",
+                           "It's going to rain.",
+                           "Maybe it will rain next year.",
+                           "It rain one day."
+                        ]
+                     },
+                     {
+                        "number": 56,
+                        "hint": "Weak guess with no proof ('Maybe' about a friend), so use 'will'.",
+                        "question": "Maybe Sam ___ to my party. I don't know.",
+                        "options": [
+                           "is going to come",
+                           "am going to come",
+                           "will come",
+                           "come"
+                        ]
+                     },
+                     {
+                        "number": 57,
+                        "hint": "Strong proof (a student with no answers), so use 'going to'.",
+                        "question": "The test ends in one minute, and my paper is white. I ___ a bad grade.",
+                        "options": [
+                           "am going to get",
+                           "will get",
+                           "is going to get",
+                           "gets"
+                        ]
+                     },
+                     {
+                        "number": 58,
+                        "hint": "Choose the sentence with proof.",
+                        "question": "You see a man on a wet floor, and his feet are going up. Which is right?",
+                        "options": [
+                           "He fall tomorrow.",
+                           "He will fall some day.",
+                           "He are going to fall!",
+                           "He's going to fall!"
+                        ]
+                     },
+                     {
+                        "number": 59,
+                        "hint": "Strong proof (too many bags), so use 'going to'.",
+                        "question": "He has ten eggs in one hand. He ___ them.",
+                        "options": [
+                           "is going to drop",
+                           "will drop",
+                           "am going to drop",
+                           "drop"
+                        ]
+                     },
+                     {
+                        "number": 60,
+                        "hint": "Weak guess with no proof ('Probably' with no sign), so use 'will'.",
+                        "question": "She probably ___ us next summer.",
+                        "options": [
+                           "is going to visit",
+                           "visit",
+                           "am going to visit",
+                           "will visit"
+                        ]
+                     },
+                     {
+                        "number": 61,
+                        "hint": "Strong proof (a very big score), so use 'going to'.",
+                        "question": "It is 9 to 0 with one minute to go. Our team ___.",
+                        "options": [
+                           "are going to win",
+                           "wins",
+                           "will win",
+                           "is going to win"
+                        ]
+                     },
+                     {
+                        "number": 62,
+                        "hint": "Weak guess with no proof ('I guess'), so use 'will'.",
+                        "question": "I guess it ___ hot in August.",
+                        "options": [
+                           "be",
+                           "is going to be",
+                           "will be",
+                           "are going to be"
+                        ]
+                     },
+                     {
+                        "number": 63,
+                        "hint": "Strong proof (my own body), so use 'going to'.",
+                        "question": "My eyes are closing and my head is down. I ___.",
+                        "options": [
+                           "are going to sleep",
+                           "am going to sleep",
+                           "sleeps",
+                           "will sleep"
+                        ]
+                     },
+                     {
+                        "number": 64,
+                        "hint": "A far guess is not about now.",
+                        "question": "Maybe I will have a farm ___.",
+                        "options": [
+                           "some day",
+                           "right now",
+                           "any minute",
+                           "in a second"
+                        ]
+                     },
+                     {
+                        "number": 65,
+                        "hint": "Weak guess with no proof ('I'm not sure'), so use 'will'.",
+                        "question": "I'm not sure, but our team ___ next year.",
+                        "options": [
+                           "wins",
+                           "are going to win",
+                           "will win",
+                           "is going to win"
+                        ]
+                     },
+                     {
+                        "number": 66,
+                        "hint": "Strong proof (a very late time), so use 'going to'.",
+                        "question": "It is 8:58, his class is at 9:00, and he is in bed. He ___ late.",
+                        "options": [
+                           "will be",
+                           "is going to be",
+                           "am going to be",
+                           "be"
+                        ]
+                     },
+                     {
+                        "number": 67,
+                        "hint": "Weak guess with no proof (no sign about a test next year), so use 'will'.",
+                        "question": "I think the tests ___ easy next year.",
+                        "options": [
+                           "is going to be",
+                           "is",
+                           "are going to be",
+                           "will be"
+                        ]
+                     },
+                     {
+                        "number": 68,
+                        "hint": "The time word must be near.",
+                        "question": "Watch the milk! It is going to boil over ___.",
+                        "options": [
+                           "some day",
+                           "in a few years",
+                           "any moment",
+                           "next winter"
+                        ]
+                     },
+                     {
+                        "number": 69,
+                        "hint": "Weak guess with no proof ('I'm sure' is only an opinion), so use 'will'.",
+                        "question": "I'm sure you ___ a good teacher one day.",
+                        "options": [
+                           "are going to be",
+                           "will be",
+                           "is",
+                           "is going to be"
+                        ]
+                     },
+                     {
+                        "number": 70,
+                        "hint": "Strong proof (a car very near a tree), so use 'going to'.",
+                        "question": "Watch out! The car is very near the tree. It ___ it.",
+                        "options": [
+                           "hit",
+                           "will hit",
+                           "is going to hit",
+                           "are going to hit"
+                        ]
+                     },
+                     {
+                        "number": 71,
+                        "hint": "Weak guess with no proof ('I think' about a film not seen), so use 'will'.",
+                        "question": "I don't know this film, but I think you ___ it.",
+                        "options": [
+                           "are going to enjoy",
+                           "will enjoy",
+                           "enjoys",
+                           "am going to enjoy"
+                        ]
+                     },
+                     {
+                        "number": 72,
+                        "hint": "Strong proof (a cup that moves), so use 'going to'.",
+                        "question": "Your cup is moving to the end of the table. Watch it! It ___.",
+                        "options": [
+                           "are going to fall",
+                           "will fall",
+                           "fall",
+                           "is going to fall"
+                        ]
+                     },
+                     {
+                        "number": 73,
+                        "hint": "Weak guess with no proof ('I don't know, but'), so use 'will'.",
+                        "question": "I don't know, but maybe she ___ English at university.",
+                        "options": [
+                           "will study",
+                           "is going to study",
+                           "am going to study",
+                           "study"
+                        ]
+                     },
+                     {
+                        "number": 74,
+                        "hint": "Strong proof (a candle near paper), so use 'going to'.",
+                        "question": "Look! The fire is very near the paper. The paper ___.",
+                        "options": [
+                           "am going to burn",
+                           "burn",
+                           "will burn",
+                           "is going to burn"
+                        ]
+                     },
+                     {
+                        "number": 75,
+                        "hint": "Choose the guess.",
+                        "question": "You know nothing about next year. Which is right?",
+                        "options": [
+                           "Look! It is going to be a good year.",
+                           "Maybe it will be a good year.",
+                           "Maybe it are a good year.",
+                           "Maybe it wills be a good year."
+                        ]
+                     },
+                     {
+                        "number": 76,
+                        "hint": "Strong proof (a very hungry dog near a cake), so use 'going to'.",
+                        "question": "The dog is on the chair, and its mouth is near the cake. It ___ it.",
+                        "options": [
+                           "will eat",
+                           "eat",
+                           "is going to eat",
+                           "are going to eat"
+                        ]
+                     },
+                     {
+                        "number": 77,
+                        "hint": "We see it now, so the time is very near.",
+                        "question": "Look! The glass is going to fall ___.",
+                        "options": [
+                           "in 100 years",
+                           "some year",
+                           "one day",
+                           "any second now"
+                        ]
+                     },
+                     {
+                        "number": 78,
+                        "hint": "Weak guess with no proof ('I guess'), so use 'will'.",
+                        "question": "I guess he ___ the present. I don't know him well.",
+                        "options": [
+                           "will like",
+                           "like",
+                           "are going to like",
+                           "is going to like"
+                        ]
+                     },
+                     {
+                        "number": 79,
+                        "hint": "Strong proof (a hand near the nose), so use 'going to'.",
+                        "question": "Look at Ben's nose and open mouth. He ___.",
+                        "options": [
+                           "will sneeze",
+                           "are going to sneeze",
+                           "is going to sneeze",
+                           "sneeze"
+                        ]
+                     },
+                     {
+                        "number": 80,
+                        "hint": "Weak guess with no proof (a guess about a book), so use 'will'.",
+                        "question": "I think children ___ this story in 20 years.",
+                        "options": [
+                           "are going to read",
+                           "will read",
+                           "reads",
+                           "is going to read"
+                        ]
+                     },
+                     {
+                        "number": 81,
+                        "hint": "Black clouds mean very soon.",
+                        "question": "Look at those clouds! It is going to rain ___.",
+                        "options": [
+                           "one of these years",
+                           "some day",
+                           "very soon",
+                           "in 50 years"
+                        ]
+                     },
+                     {
+                        "number": 82,
+                        "hint": "Strong proof (closed eyes and a big yawn), so use 'going to'.",
+                        "question": "Grandpa's eyes are closing. He ___.",
+                        "options": [
+                           "will sleep",
+                           "is going to sleep",
+                           "sleep",
+                           "am going to sleep"
+                        ]
+                     },
+                     {
+                        "number": 83,
+                        "hint": "Weak guess with no proof (a far future idea), so use 'will'.",
+                        "question": "In 100 years, cars ___.",
+                        "options": [
+                           "flies",
+                           "are going to fly",
+                           "is going to fly",
+                           "will fly"
+                        ]
+                     },
+                     {
+                        "number": 84,
+                        "hint": "Strong proof (black clouds), so use 'going to'.",
+                        "question": "Look at the black clouds! It ___.",
+                        "options": [
+                           "is going to rain",
+                           "will rain",
+                           "rain",
+                           "am going to rain"
+                        ]
+                     },
+                     {
+                        "number": 85,
+                        "hint": "Weak guess with no proof (no proof about a city), so use 'will'.",
+                        "question": "I think this town ___ very big in 50 years.",
+                        "options": [
+                           "get",
+                           "is going to get",
+                           "are going to get",
+                           "will get"
+                        ]
+                     },
+                     {
+                        "number": 86,
+                        "hint": "Strong proof (a plane near the ground), so use 'going to'.",
+                        "question": "Look! The plane is very low, next to the airport. It ___.",
+                        "options": [
+                           "will land",
+                           "land",
+                           "is going to land",
+                           "am going to land"
+                        ]
+                     },
+                     {
+                        "number": 87,
+                        "hint": "Weak guess with no proof ('I hope' and no sign), so use 'will'.",
+                        "question": "I don't know the new boy, but I think he ___ our games.",
+                        "options": [
+                           "is going to like",
+                           "will like",
+                           "like",
+                           "am going to like"
+                        ]
+                     },
+                     {
+                        "number": 88,
+                        "hint": "Strong proof (I think + what I see), so use 'going to'.",
+                        "question": "Look at her face. I think she ___.",
+                        "options": [
+                           "are going to laugh",
+                           "will laugh",
+                           "laugh",
+                           "is going to laugh"
+                        ]
+                     },
+                     {
+                        "number": 89,
+                        "hint": "The bus is here now.",
+                        "question": "I can see the bus at the corner. It is going to stop here ___.",
+                        "options": [
+                           "in a few seconds",
+                           "one day",
+                           "in a few years",
+                           "some year"
+                        ]
+                     },
+                     {
+                        "number": 90,
+                        "hint": "Weak guess with no proof ('Who knows?' about a job), so use 'will'.",
+                        "question": "Who knows? Maybe I ___ a famous singer.",
+                        "options": [
+                           "is going to be",
+                           "will be",
+                           "are",
+                           "am going to be"
+                        ]
+                     },
+                     {
+                        "number": 91,
+                        "hint": "Strong proof (a boat full of water), so use 'going to'.",
+                        "question": "There is a lot of water in the small boat. It ___ down.",
+                        "options": [
+                           "am going to go",
+                           "will go",
+                           "go",
+                           "is going to go"
+                        ]
+                     },
+                     {
+                        "number": 92,
+                        "hint": "Weak guess with no proof ('I think' about a gift), so use 'will'.",
+                        "question": "I think Mom ___ this bag, but I'm not sure.",
+                        "options": [
+                           "will love",
+                           "am going to love",
+                           "is going to love",
+                           "love"
+                        ]
+                     },
+                     {
+                        "number": 93,
+                        "hint": "Her eyes show it is very near.",
+                        "question": "Her eyes are full of water. She is going to cry ___.",
+                        "options": [
+                           "some day",
+                           "in the far future",
+                           "next year",
+                           "in a moment"
+                        ]
+                     },
+                     {
+                        "number": 94,
+                        "hint": "Strong proof (a chair with a broken leg), so use 'going to'.",
+                        "question": "The chair has a broken leg, and Tom is sitting down on it. He ___.",
+                        "options": [
+                           "are going to fall",
+                           "is going to fall",
+                           "fall",
+                           "will fall"
+                        ]
+                     },
+                     {
+                        "number": 95,
+                        "hint": "Weak guess with no proof ('Probably' about a far visit), so use 'will'.",
+                        "question": "My uncle probably ___ to see us next year.",
+                        "options": [
+                           "will come",
+                           "is going to come",
+                           "come",
+                           "am going to come"
+                        ]
+                     },
+                     {
+                        "number": 96,
+                        "hint": "Strong proof (a box near the edge), so use 'going to'.",
+                        "question": "Be careful! The box is at the end of the table. It ___.",
+                        "options": [
+                           "fall",
+                           "will fall",
+                           "am going to fall",
+                           "is going to fall"
+                        ]
+                     },
+                     {
+                        "number": 97,
+                        "hint": "Weak guess with no proof (no sign about a man's future), so use 'will'.",
+                        "question": "I think that man ___ many books one day.",
+                        "options": [
+                           "will write",
+                           "write",
+                           "is going to write",
+                           "are going to write"
+                        ]
+                     },
+                     {
+                        "number": 98,
+                        "hint": "The time word must be far and unclear.",
+                        "question": "Perhaps my town will have a big park ___.",
+                        "options": [
+                           "any moment",
+                           "right now",
+                           "in a second",
+                           "one of these years"
+                        ]
+                     },
+                     {
+                        "number": 99,
+                        "hint": "Strong proof (a baby that stands up), so use 'going to'.",
+                        "question": "Look! The baby is standing and lifting one foot. He ___.",
+                        "options": [
+                           "will walk",
+                           "walk",
+                           "is going to walk",
+                           "am going to walk"
+                        ]
+                     },
+                     {
+                        "number": 100,
+                        "hint": "Weak guess with no proof ('Maybe' about a pet), so use 'will'.",
+                        "question": "Maybe we ___ a dog next year. We don't know.",
+                        "options": [
+                           "will get",
+                           "gets",
+                           "are going to get",
+                           "is going to get"
+                        ]
+                     }
+                  ],
+                  
+                  "keys": {
+                     "1": "will need",
+                     "2": "are going to fall",
+                     "3": "in a second",
+                     "4": "is going to get",
+                     "5": "will like",
+                     "6": "is going to break",
+                     "7": "will have",
+                     "8": "one day",
+                     "9": "will be",
+                     "10": "is going to fall",
+                     "11": "will see",
+                     "12": "is going to cry",
+                     "13": "very soon",
+                     "14": "is going to have",
+                     "15": "will find",
+                     "16": "is going to go",
+                     "17": "will play",
+                     "18": "in the future",
+                     "19": "will be",
+                     "20": "is going to eat",
+                     "21": "I don't know, but maybe",
+                     "22": "is going to win",
+                     "23": "will work",
+                     "24": "is going to snow",
+                     "25": "will go",
+                     "26": "is going to die",
+                     "27": "will move",
+                     "28": "I think we will have new schools.",
+                     "29": "will live",
+                     "30": "are going to have",
+                     "31": "some time",
+                     "32": "will cost",
+                     "33": "is going to jump",
+                     "34": "will rain",
+                     "35": "are going to miss",
+                     "36": "will swim",
+                     "37": "is going to come",
+                     "38": "one day",
+                     "39": "will lose",
+                     "40": "is going to lose",
+                     "41": "Look at that!",
+                     "42": "is going to stop",
+                     "43": "will love",
+                     "44": "is going to shout",
+                     "45": "will be",
+                     "46": "is going to open",
+                     "47": "in 20 years",
+                     "48": "will learn",
+                     "49": "are going to burn",
+                     "50": "will snow",
+                     "51": "is going to break",
+                     "52": "will cook",
+                     "53": "is going to hug",
+                     "54": "will be",
+                     "55": "It's going to rain.",
+                     "56": "will come",
+                     "57": "am going to get",
+                     "58": "He's going to fall!",
+                     "59": "is going to drop",
+                     "60": "will visit",
+                     "61": "are going to win",
+                     "62": "will be",
+                     "63": "am going to sleep",
+                     "64": "some day",
+                     "65": "will win",
+                     "66": "is going to be",
+                     "67": "will be",
+                     "68": "any moment",
+                     "69": "will be",
+                     "70": "is going to hit",
+                     "71": "will enjoy",
+                     "72": "is going to fall",
+                     "73": "will study",
+                     "74": "is going to burn",
+                     "75": "Maybe it will be a good year.",
+                     "76": "is going to eat",
+                     "77": "any second now",
+                     "78": "will like",
+                     "79": "is going to sneeze",
+                     "80": "will read",
+                     "81": "very soon",
+                     "82": "is going to sleep",
+                     "83": "will fly",
+                     "84": "is going to rain",
+                     "85": "will get",
+                     "86": "is going to land",
+                     "87": "will like",
+                     "88": "is going to laugh",
+                     "89": "in a few seconds",
+                     "90": "will be",
+                     "91": "is going to go",
+                     "92": "will love",
+                     "93": "in a moment",
+                     "94": "is going to fall",
+                     "95": "will come",
+                     "96": "is going to fall",
+                     "97": "will write",
+                     "98": "one of these years",
+                     "99": "is going to walk",
+                     "100": "will get"
+                  }
+               }
+            }
+         },
+         {
+            "theme": 5,
+            "quizNumber":  23,
+            "quizTitle": "The Story behind Connectors 1",
             "featuring": "Connectors: that / which",
             "quizLabel": "A1",
             "quizLevel": "Elementary",
@@ -18796,9 +21230,9 @@
             }
          },
          {
-            "theme": 5,
-            "quizNumber":  23,
-            "quizTitle": "ُThe Story behind Connectors 2",
+            "theme": 6,
+            "quizNumber":  24,
+            "quizTitle": "The Story behind Connectors 2",
             "featuring": "Human Connectors",
             "quizLabel": "A1",
             "quizLevel": "Elementary",
@@ -18811,25 +21245,10 @@
             }
          },
          {
-            "theme": 6,
-            "quizNumber":  24,
-            "quizTitle": "ُThe Story behind Connectors 3",
-            "featuring": "Connectors: when / where",
-            "quizLabel": "A1",
-            "quizLevel": "Elementary",
-            "quizData": {
-               "multi": {
-                  "questions": [],
-                  
-                  "keys": {}
-               }
-            }
-         },
-         {
             "theme": 1,
             "quizNumber":  25,
-            "quizTitle": "ُThe Story behind Connectors 4",
-            "featuring": "Connectors: what",
+            "quizTitle": "The Story behind Connectors 3",
+            "featuring": "Connectors: when / where",
             "quizLabel": "A1",
             "quizLevel": "Elementary",
             "quizData": {
@@ -18843,8 +21262,8 @@
          {
             "theme": 2,
             "quizNumber":  26,
-            "quizTitle": "Mastering the Connectors",
-            "featuring": "Removing Connectors",
+            "quizTitle": "The Story behind Connectors 4",
+            "featuring": "Connectors: what",
             "quizLabel": "A1",
             "quizLevel": "Elementary",
             "quizData": {
@@ -18858,6 +21277,21 @@
          {
             "theme": 3,
             "quizNumber":  27,
+            "quizTitle": "Mastering the Connectors",
+            "featuring": "Removing Connectors",
+            "quizLabel": "A1",
+            "quizLevel": "Elementary",
+            "quizData": {
+               "multi": {
+                  "questions": [],
+                  
+                  "keys": {}
+               }
+            }
+         },
+         {
+            "theme": 4,
+            "quizNumber":  28,
             "quizTitle": "Talking about Past",
             "featuring": "Past Simple",
             "quizLabel": "A1",

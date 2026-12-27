@@ -29,11 +29,15 @@ export default function WelcomeOnboarding({ onComplete }) {
    const [installHelp, setInstallHelp] = useState('');
    const [permission, setPermission] = useState('default');
    const [permissionMessage, setPermissionMessage] = useState('');
+   const [isIOS, setIsIOS] = useState(false);
 
    useEffect(() => {
+      const appleMobile = /iPhone|iPad|iPod/.test(navigator.userAgent)
+         || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
       const checkInstalled = () => {
          setIsInstalled(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true);
       };
+      setIsIOS(appleMobile);
       checkInstalled();
       const currentPermission = 'Notification' in window ? Notification.permission : 'unsupported';
       setPermission(currentPermission);
@@ -116,6 +120,9 @@ export default function WelcomeOnboarding({ onComplete }) {
    }
 
    const isLastStep = step === 2;
+   const needsInstallBeforePermission = isIOS && !isInstalled && permission !== 'granted';
+   const canLeavePermissionStep = permission === 'granted' || needsInstallBeforePermission;
+   const needsPermissionAfterInstall = isIOS && isInstalled && permission !== 'granted';
 
    return (
       <main className="fixed inset-0 z-[100] flex min-h-dvh flex-col overflow-y-auto bg-background text-foreground">
@@ -164,12 +171,25 @@ export default function WelcomeOnboarding({ onComplete }) {
                            </div>
                            <h1 id="welcome-step-title" className="text-3xl font-semibold tracking-tight sm:text-4xl">Grant Notification Permission</h1>
                            <p className="mt-4 max-w-sm text-base leading-7 text-muted-foreground">Allow Seleno to send you reminders and notifications</p>
-                           <Button type="button" variant={permission === 'granted' ? 'secondary' : 'outline'} onClick={requestNotifications} disabled={permission === 'granted'} className="mt-7 h-11 gap-2 px-5">
-                              {permission === 'granted' ? <Check size={17} /> : <BellRing size={17} />}
-                              {permission === 'granted' ? 'Notifications enabled' : 'Allow notifications'}
-                           </Button>
+                           {permission !== 'unsupported' && !needsInstallBeforePermission && (
+                              <Button type="button" variant={permission === 'granted' ? 'secondary' : 'outline'} onClick={requestNotifications} disabled={permission === 'granted'} className="mt-7 h-11 gap-2 px-5">
+                                 {permission === 'granted' ? <Check size={17} /> : <BellRing size={17} />}
+                                 {permission === 'granted' ? 'Notifications enabled' : 'Allow notifications'}
+                              </Button>
+                           )}
                            {permissionMessage && <p role="status" className="mt-3 max-w-sm text-sm text-muted-foreground">{permissionMessage}</p>}
-                           {permission === 'unsupported' && <p className="mt-3 text-sm text-muted-foreground">You can continue without notifications.</p>}
+                           {needsInstallBeforePermission && (
+                              <p className="mt-4 max-w-sm text-sm leading-6 text-muted-foreground">
+                                 On iPhone, add Seleno to your Home Screen first, then open it from its icon to allow notifications.
+                              </p>
+                           )}
+                           {permission === 'unsupported' && !needsInstallBeforePermission && (
+                              <p className="mt-4 max-w-sm text-sm leading-6 text-muted-foreground">
+                                 {isIOS
+                                    ? 'Notifications need iOS 16.4 or later and Seleno opened from the Home Screen.'
+                                    : 'This browser does not support notifications.'}
+                              </p>
+                           )}
                         </div>
                      )}
 
@@ -200,16 +220,22 @@ export default function WelcomeOnboarding({ onComplete }) {
                {isLastStep ? (
                   <div className="flex w-full items-center gap-3">
                      <Button type="button" variant="ghost" onClick={() => moveTo(1)} className="h-12 px-4">Back</Button>
-                     <Button type="button" onClick={onComplete} disabled={!isInstalled} className="h-12 flex-1 gap-2 rounded-xl text-base">
-                        Continue to sign in <ArrowRight size={18} />
+                     <Button type="button" onClick={needsPermissionAfterInstall ? () => moveTo(1) : onComplete} disabled={!isInstalled} className="h-12 flex-1 gap-2 rounded-xl text-base">
+                        {needsPermissionAfterInstall ? 'Grant notifications' : 'Continue to sign in'} <ArrowRight size={18} />
                      </Button>
                   </div>
                ) : (
-                  <Button type="button" onClick={() => moveTo(step + 1)} disabled={step === 1 && permission !== 'granted'} className="h-12 w-full gap-2 rounded-xl text-base">
-                     Next step <ArrowRight size={18} />
+                  <Button type="button" onClick={() => moveTo(step + 1)} disabled={step === 1 && !canLeavePermissionStep} className="h-12 w-full gap-2 rounded-xl text-base">
+                     {step === 1 && needsInstallBeforePermission ? 'Go to install step' : 'Next step'} <ArrowRight size={18} />
                   </Button>
                )}
-               {step === 1 && permission !== 'granted' && <p className="-mt-4 text-center text-xs text-muted-foreground">Grant notification permission to continue.</p>}
+               {step === 1 && permission !== 'granted' && (
+                  <p className="-mt-4 text-center text-xs text-muted-foreground">
+                     {needsInstallBeforePermission
+                        ? 'Install Seleno, then open the Home Screen app to grant permission.'
+                        : 'Grant notification permission to continue.'}
+                  </p>
+               )}
                {isLastStep && !isInstalled && <p className="-mt-4 text-center text-xs text-muted-foreground">Install Seleno to continue.</p>}
             </footer>
          </div>

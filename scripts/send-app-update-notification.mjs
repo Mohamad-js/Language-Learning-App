@@ -49,8 +49,9 @@ if (!adminKey) {
 }
 
 const releaseNotes = versionData.titles
-  .map((title, index) => `${title}: ${versionData.updates[index] || ''}`)
-  .filter((note) => !note.endsWith(': '));
+  .map((title, index) => [title, versionData.updates[index] || ''])
+  .flat()
+  .filter(Boolean);
 const body = [`Version ${versionData.version}`, ...releaseNotes].join('\n');
 
 const requestBody = JSON.stringify({
