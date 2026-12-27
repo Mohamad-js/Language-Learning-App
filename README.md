@@ -20,6 +20,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Production Vercel builds send a `Seleno Update` push notification to saved PWA subscriptions after the build succeeds only when the version in `src/app/lib/version.json` differs from the currently deployed version. Update the version, titles, and update descriptions for each release. Code changes that keep the same version do not trigger a broadcast.
 
+Quiz completion notifications go only to subscriptions marked as admin. Run `database/supabase_push_subscriptions.sql` in Supabase after updating it so the `is_admin` column is available. The admin account's existing subscription is marked the next time that account opens Seleno with notifications allowed.
+
 Add `PUSH_NOTIFICATION_ADMIN_KEY` to the Vercel Production environment so it is available during the build and to the running API. The Vercel runtime also needs `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `SUPABASE_URL`, and `SUPABASE_SERVICE_ROLE_KEY` configured for push delivery and subscription lookup. Local and preview builds skip the broadcast. Broadcast errors are logged without failing deployment.
 
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.

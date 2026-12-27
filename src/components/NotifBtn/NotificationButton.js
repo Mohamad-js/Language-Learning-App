@@ -32,7 +32,7 @@ export default function NotificationButton() {
             if (sub) {
                setSubscribed(true);
                setSubscription(sub);
-               await saveSubscription(sub);
+          await savePushSubscription(sub);
             }
          })
          .catch((err) => {
@@ -61,26 +61,6 @@ export default function NotificationButton() {
       }
 
       return outputArray;
-   };
-
-   const saveSubscription = async (sub) => {
-      const res = await fetch('/api/save-subscription', {
-         method: 'POST',
-         headers: { 'Content-Type': 'application/json' },
-         body: JSON.stringify(sub.toJSON ? sub.toJSON() : sub),
-         signal: AbortSignal.timeout(15000),
-      });
-
-      const result = await res.json().catch(() => ({
-         success: false,
-         error: `Server returned ${res.status} while saving subscription.`,
-      }));
-
-      if (!result.success) {
-         throw new Error(result.error || 'Failed to save subscription.');
-      }
-
-      return result;
    };
 
    const requestPermission = async () => {
@@ -123,7 +103,7 @@ export default function NotificationButton() {
          });
 
          setStatus('Saving subscription...');
-         await saveSubscription(sub);
+      await savePushSubscription(sub);
          setSubscribed(true);
          setSubscription(sub);
          setStatus('');

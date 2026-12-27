@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { getSupabaseBrowserClient } from '@/lib/supabaseClient';
+import { getPushServiceWorker, savePushSubscription } from '@/lib/pushNotifications';
 
 const AuthContext = createContext({
   user: null,
@@ -55,6 +56,23 @@ export function AuthProvider({ children }) {
       subscription?.unsubscribe();
     };
   }, []);
+
+  useEffect(() => {
+    if (!user?.id || !('Notification' in window) || Notification.permission !== 'granted') return;
+
+    let active = true;
+    (async () => {
+      const registration = await getPushServiceWorker();
+      const subscription = await registration.pushManager.getSubscription();
+      if (subscription && active) await savePushSubscription(subscription);
+    })().catch((error) => {
+      console.warn('Could not associate this push subscription with the signed-in account:', error);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, [user?.id]);
 
   const value = useMemo(
     () => ({ user, username: getUsername(user), isLoadingAuth }),

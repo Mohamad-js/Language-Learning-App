@@ -1,5 +1,17 @@
+import { getSupabaseBrowserClient } from '@/lib/supabaseClient';
+
 const PUSH_WORKER_URL = '/notification-worker.js';
 const PUSH_WORKER_SCOPE = '/notification-worker/';
+
+async function subscriptionRequestHeaders() {
+  const headers = { 'Content-Type': 'application/json' };
+  const supabase = getSupabaseBrowserClient();
+  const { data, error } = await supabase.auth.getSession();
+  if (error) throw error;
+  const token = data?.session?.access_token;
+  if (token) headers.Authorization = `Bearer ${token}`;
+  return headers;
+}
 
 export async function getPushServiceWorker() {
   if (!('serviceWorker' in navigator)) {
@@ -57,19 +69,19 @@ export async function registerPush() {
   await fetch('/api/save-subscription', {
     method: 'POST',
     body: JSON.stringify(subscription),
-    headers: { 'Content-Type': 'application/json' },
+    headers: await subscriptionRequestHeaders(),
   });
 
   alert('Push notifications enabled!');
 }
 
-export async function savePushSubscription() {
+export async function savePushSubscription(currentSubscription = null) {
   if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
     throw new Error('Background notifications are not supported in this browser.');
   }
 
   const registration = await getPushServiceWorker();
-  let subscription = await registration.pushManager.getSubscription();
+  let subscription = currentSubscription || await registration.pushManager.getSubscription();
   if (!subscription) {
     const vapidKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
     if (!vapidKey) throw new Error('Push notifications are not configured for this app.');
@@ -81,7 +93,7 @@ export async function savePushSubscription() {
 
   const response = await fetch('/api/save-subscription', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: await subscriptionRequestHeaders(),
     body: JSON.stringify(subscription.toJSON ? subscription.toJSON() : subscription),
   });
   if (!response.ok) throw new Error('Could not save your notification settings.');

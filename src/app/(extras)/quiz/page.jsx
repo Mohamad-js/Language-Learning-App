@@ -5,6 +5,7 @@ import { ensureQuizOwner } from '@/lib/quizSync';
 import Back from '@/components/backButton/back'
 import { syncPendingQuizResults } from "@/lib/quizResults";
 import { getAllQuizzes, saveQuizResult, restartQuizProgress, saveQuizProgress  } from "@/lib/db";
+import { getSupabaseBrowserClient } from '@/lib/supabaseClient';
 import { GoArrowRight } from "react-icons/go";
 import { TiTick } from "react-icons/ti";
 import { FaTimes, FaArrowCircleRight } from "react-icons/fa";
@@ -283,6 +284,38 @@ function QuizContent({ userId }) {
             try {
                 const { synced } = await syncPendingQuizResults(userId)
                 if (userId && !synced) throw new Error('Account changed before upload')
+
+                if (userId) {
+                    try {
+                        const supabase = getSupabaseBrowserClient()
+                        const { data, error: sessionError } = await supabase.auth.getSession()
+                        if (sessionError) throw sessionError
+                        const accessToken = data?.session?.access_token
+                        if (!accessToken) throw new Error('No signed-in session was available')
+
+                        const notificationResponse = await fetch('/api/notify-admin-quiz-completed', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                Authorization: `Bearer ${accessToken}`,
+                            },
+                            body: JSON.stringify({
+                                quizNumber: targetQuiz.quizNumber,
+                                quizTitle: targetQuiz.quizTitle,
+                                score: userAnswers.score,
+                                grade: userAnswers.grade,
+                                takenAt: userAnswers.date,
+                            }),
+                        })
+                        if (!notificationResponse.ok) {
+                            const result = await notificationResponse.json().catch(() => ({}))
+                            throw new Error(result.error || `Server returned ${notificationResponse.status}`)
+                        }
+                    } catch (notificationError) {
+                        console.error('Could not notify the admin about this quiz:', notificationError)
+                    }
+                }
+
                 toast.success('Progress Saved')
             } catch (error) {
                 console.error('Supabase sync failed:', error)

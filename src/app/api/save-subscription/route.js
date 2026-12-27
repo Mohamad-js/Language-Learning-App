@@ -3,6 +3,7 @@ import {
   getAllSubscriptions,
   upsertSubscription,
 } from '@/lib/pushSubscriptionStore';
+import { authenticateSupabaseRequest } from '@/lib/supabaseRequestAuth';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -10,8 +11,10 @@ export const dynamic = 'force-dynamic';
 export async function POST(req) {
   try {
     const subscription = await req.json();
+    const auth = await authenticateSupabaseRequest(req);
     const { count } = await upsertSubscription(subscription, {
       userAgent: req.headers.get('user-agent'),
+      isAdmin: auth?.isAdmin ?? false,
     });
 
     console.log('Push subscription saved:', subscription.endpoint);
@@ -23,7 +26,7 @@ export async function POST(req) {
   } catch (error) {
     console.error('Error saving subscription:', error);
     return new Response(JSON.stringify({ success: false, error: error.message }), {
-      status: 500,
+      status: error.status || 500,
       headers: { 'Content-Type': 'application/json' },
     });
   }

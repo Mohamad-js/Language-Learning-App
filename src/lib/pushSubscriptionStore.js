@@ -63,6 +63,7 @@ export async function upsertSubscription(subscription, metadata = {}) {
       endpoint: normalized.endpoint,
       subscription: normalized,
       user_agent: metadata.userAgent || null,
+      is_admin: Boolean(metadata.isAdmin),
       updated_at: now,
     }),
   });
@@ -71,6 +72,16 @@ export async function upsertSubscription(subscription, metadata = {}) {
     subscription: data?.[0]?.subscription || normalized,
     count: await getSubscriptionCount(client),
   };
+}
+
+export async function getAdminSubscriptions() {
+  const client = createSupabaseServerClient();
+  const params = new URLSearchParams({
+    select: 'endpoint,subscription',
+    is_admin: 'eq.true',
+  });
+  const { data } = await client.request(tablePath(params));
+  return Array.isArray(data) ? data.filter((item) => item.subscription) : [];
 }
 
 export async function getAllSubscriptions() {
