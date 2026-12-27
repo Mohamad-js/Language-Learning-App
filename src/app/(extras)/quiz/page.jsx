@@ -112,11 +112,12 @@ function QuizContent({ userId }) {
 
 
     const showQuiz = (item) => {
-        if (item.quizData.multi.questions.length > 0) {
+        const questions = item?.quizData?.multi?.questions ?? item?.multi?.questions ?? []
+        if (questions.length > 0) {
             if (!item.userAnswers) {
                 // See the first unanswered question after coming back
                 const draftAnswers = item.draftAnswers || {}
-                const firstUnansweredIndex = item.quizData.multi.questions.findIndex(
+                const firstUnansweredIndex = questions.findIndex(
                     (question) => draftAnswers[question.number] === undefined
                 )
 
@@ -394,14 +395,20 @@ function QuizContent({ userId }) {
                                     item.userAnswers ? (
                                         <div className="flex items-center justify-end gap-3">
                                             <div
-                                                onClick={() => retryQuiz(item.quizNumber)}
+                                                onClick={(event) => {
+                                                    event.stopPropagation()
+                                                    void retryQuiz(item.quizNumber)
+                                                }}
                                                 className='text-sm font-semibold secondary-btn'
                                             >
                                                 Restart
                                             </div>
 
                                             <div
-                                                onClick={() => openMistake(item)}
+                                                onClick={(event) => {
+                                                    event.stopPropagation()
+                                                    openMistake(item)
+                                                }}
                                                 className='text-sm font-semibold primary-btn'
                                             >
                                                 Report
@@ -431,7 +438,13 @@ function QuizContent({ userId }) {
                                             }
 
                                             <div className="flex items-center justify-end gap-3">
-                                                <div className='text-sm font-semibold'>{item.draftAnswers ? 'Continue' : 'Start'}</div>
+                                                <div className='text-sm font-semibold'>
+                                                    {Object.keys(item.draftAnswers || {}).length > 0
+                                                        ? 'Continue'
+                                                        : item.draftAnswers
+                                                            ? 'Retake'
+                                                            : 'Start'}
+                                                </div>
                                                 <GoArrowRight />
                                             </div>
                                         </div>

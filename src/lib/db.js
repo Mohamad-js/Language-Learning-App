@@ -3,9 +3,15 @@ import quizData from "@/../database/quiz.json";   // ← new
 
 const QUIZ_LIST = quizData[0].data;                // ← new
 
+const normalizeQuiz = (quiz) => {
+   if (!quiz) return quiz;
+   const multi = quiz.quizData?.multi ?? quiz.multi;
+   return multi ? { ...quiz, quizData: { ...quiz.quizData, multi } } : quiz;
+};
+
 const findQuizContent = (quizNumber) => {          // ← new
    const found = QUIZ_LIST.find(q => q.quizNumber === quizNumber);
-   return found ? { ...found } : null;
+   return found ? normalizeQuiz({ ...found }) : null;
 };
 
 
@@ -497,7 +503,9 @@ export const restartQuizProgress = async (quizNumber) => {
    const db = await initDB()
    const tx = db.transaction("quizzes", "readwrite")
    const store = tx.objectStore("quizzes")
-   const quiz = await store.get(quizNumber) ?? findQuizContent(quizNumber)
+   const storedQuiz = await store.get(quizNumber)
+   const content = findQuizContent(quizNumber)
+   const quiz = normalizeQuiz(storedQuiz ? { ...(content || {}), ...storedQuiz } : content)
    if (!quiz) throw new Error(`Quiz ${quizNumber} not found in quiz.json`)
 
    delete quiz.userAnswers
@@ -569,9 +577,10 @@ export const seedQuizzes = async () => {
 
       for (const quiz of QUIZ_LIST) {
          const existing = await store.get(quiz.quizNumber);
+         const content = normalizeQuiz(quiz);
          const merged = existing
-             ? { ...quiz, userAnswers: existing.userAnswers, draftAnswers: existing.draftAnswers }
-             : quiz;
+             ? { ...content, userAnswers: existing.userAnswers, draftAnswers: existing.draftAnswers }
+             : content;
          await store.put(merged);
       }
 
