@@ -15,6 +15,7 @@ import {  slideUp, fadeIn, expandParent, expandChild } from "@/lib/animations/en
 import { TbFaceIdError } from "react-icons/tb";
 import { IoIosArrowBack } from 'react-icons/io';
 import { IoCloseOutline } from "react-icons/io5";
+import { FiRotateCcw } from "react-icons/fi";
 import { toast } from 'sonner';
 
 
@@ -105,6 +106,29 @@ function QuizContent({ userId }) {
                 )
             )
 
+            toast.success('The Quiz Restarted.')
+        } catch (error) {
+            toast.error('Could not reset progress')
+            console.error(error)
+        }
+    }
+
+    const restartActiveQuiz = async () => {
+        if (!targetQuiz || isSubmitting) return
+
+        try {
+            await restartQuizProgress(targetQuiz.quizNumber)
+            setAnswers({})
+            setCurrentQuestionIndex(0)
+            setIsChecked(false)
+            setTargetQuiz(prev => prev ? { ...prev, userAnswers: undefined, draftAnswers: {} } : prev)
+            setQuiz(prevQuiz =>
+                prevQuiz.map(item =>
+                    item.quizNumber === targetQuiz.quizNumber
+                        ? { ...item, userAnswers: undefined, draftAnswers: {} }
+                        : item
+                )
+            )
             toast.success('The Quiz Restarted.')
         } catch (error) {
             toast.error('Could not reset progress')
@@ -625,17 +649,29 @@ function QuizContent({ userId }) {
                             </div>
                         </motion.div>
 
-                        <button
-                            className='primary-btn w-full'
-                            onClick={handleCheckOrNext}
-                            disabled={isSubmitting}
-                        >
-                            {!isChecked
-                                ? 'CHECK'
-                                : isLastQuestion
-                                    ? 'FINISH'
-                                    : 'NEXT'}
-                        </button>
+                        <div className='w-full flex items-center gap-3'>
+                            <button
+                                type='button'
+                                className='secondary-btn size-12 shrink-0 flex items-center justify-center'
+                                onClick={restartActiveQuiz}
+                                disabled={isSubmitting}
+                                aria-label='Restart quiz from the first question'
+                                title='Restart quiz'
+                            >
+                                <FiRotateCcw size={20} />
+                            </button>
+                            <button
+                                className='primary-btn w-full'
+                                onClick={handleCheckOrNext}
+                                disabled={isSubmitting}
+                            >
+                                {!isChecked
+                                    ? 'CHECK'
+                                    : isLastQuestion
+                                        ? 'FINISH'
+                                        : 'NEXT'}
+                            </button>
+                        </div>
                     </motion.div>
             }
 
