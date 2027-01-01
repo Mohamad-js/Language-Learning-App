@@ -7621,7 +7621,7 @@
             }
          },
          {
-            "theme": 5,
+            "theme": 2,
             "quizNumber":  8,
             "quizTitle": "Ask More!",
             "featuring": "Wh-Question Forms",
@@ -8738,7 +8738,7 @@
             }
          },
          {
-            "theme": 6,
+            "theme": 3,
             "quizNumber":  9,
             "quizTitle": "Fake Questions",
             "featuring": "Indirect Question",
@@ -9856,7 +9856,7 @@
             }
          },
          {
-            "theme": 1,
+            "theme": 4,
             "quizNumber":  10,
             "quizTitle": "Sentence Puzzle",
             "featuring": "Parts of Speech",
@@ -10993,7 +10993,7 @@
             }
          },
          {
-            "theme": 2,
+            "theme": 5,
             "quizNumber":  11,
             "quizTitle": "Let's Gossip!",
             "featuring": "Object Pronouns",
@@ -12110,7 +12110,7 @@
             }
          },
          {
-            "theme": 3,
+            "theme": 6,
             "quizNumber":  12,
             "quizTitle": "Whose cat is it?",
             "featuring": "Possessive Adj & Pro",
@@ -12826,7 +12826,7 @@
             }
          },
          {
-            "theme": 4,
+            "theme": 1,
             "quizNumber":  13,
             "quizTitle": "Going Incognito!",
             "featuring": "Indefinite Pronouns",
@@ -13542,7 +13542,7 @@
             }
          },
          {
-            "theme": 5,
+            "theme": 2,
             "quizNumber":  14,
             "quizTitle": "Time to be Selfish!",
             "featuring": "Reflexive Pronouns",
@@ -14259,7 +14259,7 @@
             }
          },
          {
-            "theme": 6,
+            "theme": 3,
             "quizNumber":  15,
             "quizTitle": "Verbs need some help!",
             "featuring": "Modals",
@@ -14976,7 +14976,7 @@
             }
          },
          {
-            "theme": 1,
+            "theme": 4,
             "quizNumber": 16,
             "quizTitle": "How objects can fool you!",
             "featuring": "Double-Object Verbs",
@@ -15692,7 +15692,7 @@
             }
          },
          {
-            "theme": 2,
+            "theme": 5,
             "quizNumber": 17,
             "quizTitle": "Where is my cat?",
             "featuring": "Prepositions of Place",
@@ -16409,7 +16409,7 @@
             }
          },
          {
-            "theme": 3,
+            "theme": 6,
             "quizNumber": 18,
             "quizTitle": "Timing is everything",
             "featuring": "Prepositions of Time",
@@ -17126,7 +17126,7 @@
             }
          },
          {
-            "theme": 4,
+            "theme": 1,
             "quizNumber": 19,
             "quizTitle": "Now or Never!",
             "featuring": "Adverbs of Frequency",
@@ -17843,7 +17843,7 @@
             }
          },
          {
-            "theme": 5,
+            "theme": 2,
             "quizNumber": 20,
             "quizTitle": "Just add -ly",
             "featuring": "Adverbs of Manner",
@@ -18560,7 +18560,7 @@
             }
          },
          {
-            "theme": 6,
+            "theme": 3,
             "quizNumber": 21,
             "quizTitle": "Simple But Useful",
             "featuring": "Present Simple",
@@ -19277,7 +19277,7 @@
             }
          },
          {
-            "theme": 1,
+            "theme": 4,
             "quizNumber":  22,
             "quizTitle": "Live at the Moment",
             "featuring": "Present Continuous",
@@ -19994,7 +19994,7 @@
             }
          },
          {
-            "theme": 1,
+            "theme": 5,
             "quizNumber":  23,
             "quizTitle": "Tense Usage 1",
             "featuring": "Present Simple & Continuous",
@@ -21211,7 +21211,7 @@
             }
          },
          {
-            "theme": 2,
+            "theme": 6,
             "quizNumber":  24,
             "quizTitle": "The Will-Power",
             "featuring": "Future Simple",
@@ -22668,7 +22668,7 @@
             }
          },
          {
-            "theme": 3,
+            "theme": 1,
             "quizNumber":  25,
             "quizTitle": "Dive in Future",
             "featuring": "Will vs Present Simple vs Present Continuous for Future",
@@ -23885,7 +23885,7 @@
             }
          },
          {
-            "theme": 4,
+            "theme": 2,
             "quizNumber":  26,
             "quizTitle": "Predicting Things in Future",
             "featuring": "Will vs Going to",
@@ -25102,7 +25102,7 @@
             }
          },
          {
-            "theme": 5,
+            "theme": 3,
             "quizNumber":  27,
             "quizTitle": "The Story behind Connectors 1",
             "featuring": "Connectors: that / which",
@@ -25117,7 +25117,7 @@
             }
          },
          {
-            "theme": 6,
+            "theme": 4,
             "quizNumber":  28,
             "quizTitle": "The Story behind Connectors 2",
             "featuring": "Human Connectors",
@@ -25132,7 +25132,7 @@
             }
          },
          {
-            "theme": 1,
+            "theme": 5,
             "quizNumber":  29,
             "quizTitle": "The Story behind Connectors 3",
             "featuring": "Connectors: when / where",
@@ -25147,7 +25147,7 @@
             }
          },
          {
-            "theme": 2,
+            "theme": 6,
             "quizNumber":  30,
             "quizTitle": "The Story behind Connectors 4",
             "featuring": "Connectors: what",
@@ -25162,7 +25162,7 @@
             }
          },
          {
-            "theme": 3,
+            "theme": 6,
             "quizNumber":  31,
             "quizTitle": "Mastering the Connectors",
             "featuring": "Removing Connectors",
@@ -25177,7 +25177,7 @@
             }
          },
          {
-            "theme": 4,
+            "theme": 1,
             "quizNumber":  32,
             "quizTitle": "Talking about Past",
             "featuring": "Past Simple",
