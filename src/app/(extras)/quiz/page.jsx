@@ -652,7 +652,7 @@ function QuizContent({ userId }) {
                         <div className='w-full flex items-center gap-3'>
                             <button
                                 type='button'
-                                className='secondary-btn size-12 shrink-0 flex items-center justify-center'
+                                className='secondary-btn shrink-0 flex items-center justify-center'
                                 onClick={restartActiveQuiz}
                                 disabled={isSubmitting}
                                 aria-label='Restart quiz from the first question'
@@ -660,6 +660,7 @@ function QuizContent({ userId }) {
                             >
                                 <FiRotateCcw size={20} />
                             </button>
+
                             <button
                                 className='primary-btn w-full'
                                 onClick={handleCheckOrNext}
